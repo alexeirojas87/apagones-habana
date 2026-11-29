@@ -1,13 +1,4 @@
 {
- "113271": {
-  "fecha": "2026-11-22T03:17:31+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [],
-  "extracto": "🛑⚡️Consumidores del municipio Plaza , Cerro y Centro Habana , se detectó una AVERÍA PRIMARIA que afecta el servicio en el siguiente circuito: P325 (P327 y P324)"
- },
  "115071": {
   "fecha": "2026-11-26T00:59:00+00:00",
   "tipo_llm": "afectacion",

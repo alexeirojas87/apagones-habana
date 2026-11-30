@@ -61,5 +61,16 @@
    "S515"
   ],
   "extracto": "🚨📣Reiteramos a la población que a partir de las 03:41 PM se afecta el servicio eléctrico por déficit de generación en el siguiente circuito: 👉S513/S515: Carrete"
+ },
+ "117132": {
+  "fecha": "2026-11-30T02:13:59+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Aclaramos a la población que a partir de las 09:21PM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325(P327, P324):Alrededores de Calle"
  }
 }

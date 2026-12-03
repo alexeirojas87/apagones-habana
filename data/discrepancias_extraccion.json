@@ -353,5 +353,32 @@
   ],
   "solo_regex": [],
   "extracto": "‼️Consumidores del municipio Boyeros,a partir de la 1:05 pm por disparo del circuito se encuentra afectado el servicio eléctrico en los siguientes circuitos: 👉S"
+ },
+ "118729": {
+  "fecha": "2026-12-03T17:35:13+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "L315"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 12:10 PM se afectó el servicio eléctrico por déficit de generación en siguientes circuitos: L315: Avenida 21 des"
+ },
+ "118728": {
+  "fecha": "2026-12-03T17:34:08+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "A815"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨Consumidores de los municipios Diez de Octubre y Arroyo Naranjo a partir de 12:47 se detectó una avería primaria y una secundaria en los siguientes cuadrantes "
+ },
+ "118709": {
+  "fecha": "2026-12-03T16:25:51+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "S515"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:24 PM se afectan 142 MW distribuidos en 66 circuitos de distribución. A continuación, "
  }
 }

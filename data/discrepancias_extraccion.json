@@ -83,5 +83,45 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 1:14 AM se afecta el servicio eléctrico por déficit de generación en el siguiente circuito: 👉A1218: (A1223): Cua"
+ },
+ "118596": {
+  "fecha": "2026-12-03T10:00:33+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A980"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:00 AM se afectan 215 MW distribuidos en 93 circuitos de distribución. A continuación, "
+ },
+ "118503": {
+  "fecha": "2026-12-03T01:06:59+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A425"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:02 PM se afectan 302 MW distribuidos en 117 circuitos de distribución. A continuación,"
+ },
+ "118502": {
+  "fecha": "2026-12-03T00:58:57+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 8:56 PM queda restablecido el servicio eléctrico en el siguiente circuito: 👉A1218: (A1223): Cuadrante en calle 2"
+ },
+ "118497": {
+  "fecha": "2026-12-03T00:32:46+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "OP304",
+   "OP318",
+   "OP320",
+   "OP411",
+   "OP424"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de la 08:32 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉OP 318, OP320, OP424, OP304, OP41"
  }
 }

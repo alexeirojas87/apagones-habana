@@ -316,5 +316,33 @@
   ],
   "solo_regex": [],
   "extracto": "✅📉Restablecido el servicio eléctrico a los clientes por Disparo Automático por Frecuencia (DAF) a las 11:07am en los siguientes circuitos . 👉OP424,OP411:Soterra"
+ },
+ "118697": {
+  "fecha": "2026-12-03T15:48:32+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "SF584"
+  ],
+  "solo_regex": [],
+  "extracto": "⭕️🛑Consumidores de los municipios Playa, debido a una AVERÍA PRIMARIA se afectó el servicio eléctrico en la siguiente dirección: 👉11B / 230 y 232. 🛑⭕️"
+ },
+ "118690": {
+  "fecha": "2026-12-03T15:32:15+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "OP304",
+   "OP320"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📉Restablecido el servicio eléctrico a los clientes por Disparo Automático por Frecuencia (DAF) a las 11:31am en los siguientes circuitos . 👉OP304,OP320:Soterra"
+ },
+ "118689": {
+  "fecha": "2026-12-03T15:31:59+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 11:00 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉A500: Calle 130 desde avenida 25"
  }
 }

@@ -1,13 +1,4 @@
 {
- "115087": {
-  "fecha": "2026-11-26T01:35:04+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [],
-  "solo_regex": [
-   "A1455"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 09:28 PM queda restablecido el servicio eléctrico en el siguiente circuito: 👉GC11/A1455: Reparto Garrido, Alrede"
- },
  "115133": {
   "fecha": "2026-11-26T02:26:40+00:00",
   "tipo_llm": "afectacion",

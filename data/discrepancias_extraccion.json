@@ -430,5 +430,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 2:56 PM, se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉1246: Avenida 5"
+ },
+ "118804": {
+  "fecha": "2026-12-03T21:14:04+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "PZ7"
+  ],
+  "solo_regex": [],
+  "extracto": "🛑⚡️Consumidores del municipio Plaza, se detectó AVERÍA SECUNDARIA por TRANSFORMADOR DAÑADO en: 👉Calle 4 entre Línea y 11 .🛑⚡️"
  }
 }

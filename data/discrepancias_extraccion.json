@@ -287,5 +287,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 09:40 AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP 9: Alrededores de calles Águ"
+ },
+ "118642": {
+  "fecha": "2026-12-03T13:30:42+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "D1055",
+   "MB910"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:28 AM se afectan 197 MW distribuidos en 89 circuitos de distribución. A continuación, "
  }
 }

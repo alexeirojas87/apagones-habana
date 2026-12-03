@@ -421,5 +421,14 @@
    "OP325"
   ],
   "extracto": "🚨📣Informamos a la población que a partir de las 02:40 PM, se afecta el servicio eléctrico por déficit de generación en el siguiente circuito: 👉PZ19:Calles 21 de"
+ },
+ "118764": {
+  "fecha": "2026-12-03T19:02:54+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 2:56 PM, se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉1246: Avenida 5"
  }
 }

@@ -621,5 +621,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a partir de las 11:31 AM en el circuito L323✅"
+ },
+ "119183": {
+  "fecha": "2026-12-04T16:35:31+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "OP402"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito OP402 a partir de las 12:34 PM✅"
  }
 }

@@ -439,5 +439,14 @@
   ],
   "solo_regex": [],
   "extracto": "🛑⚡️Consumidores del municipio Plaza, se detectó AVERÍA SECUNDARIA por TRANSFORMADOR DAÑADO en: 👉Calle 4 entre Línea y 11 .🛑⚡️"
+ },
+ "118842": {
+  "fecha": "2026-12-03T23:33:40+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 06:38 PM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉A1218: (A1223): Cu"
  }
 }

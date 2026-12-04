@@ -502,5 +502,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 06:15 AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP 9: Alrededores de calles Águ"
+ },
+ "118972": {
+  "fecha": "2026-12-04T10:44:16+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG315"
+  ],
+  "solo_regex": [],
+  "extracto": "🟢Consumidores del municipio Boyeros,a partir de las 06:36 AM queda restablecido el servicio eléctrico afectado por disparo en los siguientes circuitos: 👉SG313: "
+ },
+ "118971": {
+  "fecha": "2026-12-04T10:43:17+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "SG315"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio Boyeros,a partir de las 06:31 AM por disparo del circuito se encuentra afectado el servicio eléctrico en los siguientes circuitos: "
  }
 }

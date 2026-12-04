@@ -699,5 +699,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos perteneciente al circuito PZ20 a partir de las 4:50 PM✅"
+ },
+ "119333": {
+  "fecha": "2026-12-04T23:02:29+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1440"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1440 a partir de las 6:54 PM✅"
  }
 }

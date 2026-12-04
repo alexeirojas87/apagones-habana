@@ -448,5 +448,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 06:38 PM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉A1218: (A1223): Cu"
+ },
+ "118861": {
+  "fecha": "2026-12-04T00:20:22+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 08:10 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉L315: Avenida 21 desde calle 84 "
  }
 }

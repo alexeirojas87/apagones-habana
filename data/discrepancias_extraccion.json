@@ -630,5 +630,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito OP402 a partir de las 12:34 PM✅"
+ },
+ "119214": {
+  "fecha": "2026-12-04T17:39:51+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "C13"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito C13 a partir de las 1:38 PM✅"
+ },
+ "119211": {
+  "fecha": "2026-12-04T17:32:45+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG316"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito SG316 a partir de las 1:18 PM✅"
  }
 }

@@ -603,5 +603,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes a los circuitos H446 y A980 a partir de las 10:59 AM✅"
+ },
+ "119159": {
+  "fecha": "2026-12-04T15:50:18+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1244"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a partir de las 11:42 AM en el circuito 1244✅"
+ },
+ "119149": {
+  "fecha": "2026-12-04T15:32:17+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L323"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a partir de las 11:31 AM en el circuito L323✅"
  }
 }

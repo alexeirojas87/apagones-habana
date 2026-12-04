@@ -457,5 +457,18 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 08:10 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉L315: Avenida 21 desde calle 84 "
+ },
+ "118885": {
+  "fecha": "2026-12-04T02:20:17+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P324",
+   "P325",
+   "P327"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 10:20 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉P322: Alrededores de calles Siti"
  }
 }

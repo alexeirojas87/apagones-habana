@@ -708,5 +708,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1440 a partir de las 6:54 PM✅"
+ },
+ "119339": {
+  "fecha": "2026-12-04T23:43:30+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "PG970"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔📣 Consumidores del municipio Arroyo Naranjo, de manera temporal se encuentra transferida la carga de los Hospitales Julio Trigo y Ángel Arturo Aballí al circui"
  }
 }

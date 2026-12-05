@@ -774,5 +774,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes a los circuitos A1006 y A1007 a partir de las 10:30 PM✅"
+ },
+ "119437": {
+  "fecha": "2026-12-05T03:57:07+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L323"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito L323 a partir de las 11:54 PM✅"
  }
 }

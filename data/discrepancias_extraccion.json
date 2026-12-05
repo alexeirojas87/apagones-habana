@@ -1,13 +1,4 @@
 {
- "116308": {
-  "fecha": "2026-11-28T02:03:32+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "OP321"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨 Estimados clientes: Recordamos que tal y como fue informado en días anteriores, debido a una falla en el circuito OP321 que tiene averiado su interruptor, se "
- },
  "117097": {
   "fecha": "2026-11-29T23:50:46+00:00",
   "tipo_llm": "afectacion",
@@ -754,5 +745,24 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito PG970 a partir de las 9:13 PM✅"
+ },
+ "119399": {
+  "fecha": "2026-12-05T02:30:40+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1007",
+   "PG970"
+  ],
+  "solo_regex": [],
+  "extracto": "📣Informamos a los clientes pertenecientes al municipio Arroyo Naranjo que se normaliza el esquema del circuito A1007 de la Subestación Apolo siendo reparada la "
+ },
+ "119397": {
+  "fecha": "2026-12-05T02:28:07+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG970"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito PG970 a partir de las 10:27 PM✅"
  }
 }

@@ -764,5 +764,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito PG970 a partir de las 10:27 PM✅"
+ },
+ "119400": {
+  "fecha": "2026-12-05T02:32:42+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1006",
+   "A1007"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes a los circuitos A1006 y A1007 a partir de las 10:30 PM✅"
  }
 }

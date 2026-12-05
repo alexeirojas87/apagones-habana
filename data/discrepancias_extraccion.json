@@ -822,5 +822,15 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:14 PM se afectan 83 MW distribuidos en 33 circuitos de distribución. A continuación, s"
+ },
+ "119703": {
+  "fecha": "2026-12-05T19:40:13+00:00",
+  "tipo_llm": "otro",
+  "solo_llm": [
+   "P326",
+   "P329"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔📣Reiteramos a los clientes de los municipios Centro Habana y Plaza pertenecientes al circuito P326 que se encuentra transferida temporalmente la carga al circu"
  }
 }

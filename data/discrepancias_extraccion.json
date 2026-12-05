@@ -736,5 +736,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico y aislada la zona a los clientes pertenecientes al circuito PG970 a partir de las 8:07 PM (queda afectado desde Oriente a Ca"
+ },
+ "119371": {
+  "fecha": "2026-12-05T01:20:08+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "PG970"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Aislada la zona a los clientes pertenecientes al circuito PG970 a partir de las 8:07 PM (queda afectado desde Oriente a Calzada de Bejucal, Capri y toda la cal"
+ },
+ "119369": {
+  "fecha": "2026-12-05T01:14:01+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG970"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito PG970 a partir de las 9:13 PM✅"
  }
 }

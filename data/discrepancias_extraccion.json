@@ -1,13 +1,4 @@
 {
- "116274": {
-  "fecha": "2026-11-28T00:18:38+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "PZ16"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔📣Informamos a los clientes de los municipios Plaza/Cerro pertenecientes al circuito PZ16, se ha transferido temporalmente la carga al circuito C14 del siguient"
- },
  "116308": {
   "fecha": "2026-11-28T02:03:32+00:00",
   "tipo_llm": "afectacion",
@@ -717,5 +708,33 @@
   ],
   "solo_regex": [],
   "extracto": "🔔📣 Consumidores del municipio Arroyo Naranjo, de manera temporal se encuentra transferida la carga de los Hospitales Julio Trigo y Ángel Arturo Aballí al circui"
+ },
+ "119361": {
+  "fecha": "2026-12-05T00:27:34+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG970"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito PG970 a partir de las 8:26 PM✅"
+ },
+ "119360": {
+  "fecha": "2026-12-05T00:19:10+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1006",
+   "A1007"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito por sobrecarga pertenecientes a los circuitos A1006 y A1007 a partir de la"
+ },
+ "119355": {
+  "fecha": "2026-12-05T00:10:18+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG970"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico y aislada la zona a los clientes pertenecientes al circuito PG970 a partir de las 8:07 PM (queda afectado desde Oriente a Ca"
  }
 }

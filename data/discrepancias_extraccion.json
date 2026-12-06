@@ -922,5 +922,18 @@
   ],
   "solo_regex": [],
   "extracto": "🔴⚡️Consumidores del municipio Habana Vieja, a partir de la 12:20 PM por TRABAJOS OPERATIVOS se afecta el servicio eléctrico en los siguientes circuitos: 👉CPP20:"
+ },
+ "120137": {
+  "fecha": "2026-12-06T18:09:15+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "P324",
+   "P325",
+   "P327"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 2:05 PM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325:(P324,P327)Alr"
  }
 }

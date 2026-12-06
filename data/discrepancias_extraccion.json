@@ -935,5 +935,15 @@
    "OP325"
   ],
   "extracto": "🚨📣Informamos a la población que a partir de las 2:05 PM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325:(P324,P327)Alr"
+ },
+ "120150": {
+  "fecha": "2026-12-06T18:35:14+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "CPP10",
+   "CPP9"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 2:33 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP 9: Alrededor"
  }
 }

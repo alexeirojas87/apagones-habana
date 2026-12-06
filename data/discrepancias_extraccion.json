@@ -886,5 +886,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 8:40 AM, se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P322: Alrededor"
+ },
+ "120087": {
+  "fecha": "2026-12-06T13:58:43+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "SR830"
+  ],
+  "solo_regex": [],
+  "extracto": "⚡️🚨Consumidores del municipio 10 de octubre, se detectó una AVERÍA SECUNDARIA por TRANSFORMADOR DAÑADO en la siguiente dirección: 👉Princesa/San Luis y Delicias,"
  }
 }

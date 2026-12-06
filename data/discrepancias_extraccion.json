@@ -904,5 +904,23 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 10:13 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PZ7: Cuadrante "
+ },
+ "120126": {
+  "fecha": "2026-12-06T17:17:03+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP8"
+  ],
+  "solo_regex": [],
+  "extracto": "✅☑️Consumidores del municipio Habana Vieja,a partir de la 12:46 PM queda restablecido el servicio afectado por TRABAJO OPERATIVO en los circuitos: 👉CPP20:Alrede"
+ },
+ "120125": {
+  "fecha": "2026-12-06T17:16:14+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "CPP8"
+  ],
+  "solo_regex": [],
+  "extracto": "🔴⚡️Consumidores del municipio Habana Vieja, a partir de la 12:20 PM por TRABAJOS OPERATIVOS se afecta el servicio eléctrico en los siguientes circuitos: 👉CPP20:"
  }
 }

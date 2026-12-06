@@ -991,5 +991,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 5:19 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉L316: Alrededore"
+ },
+ "120234": {
+  "fecha": "2026-12-06T22:04:57+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1160"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores del municipio Marianao, a partir de la 6:03 PM quedó restablecido el servicio eléctrico afectado por avería primaria en el siguiente circuito comp"
  }
 }

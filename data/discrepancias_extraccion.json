@@ -877,5 +877,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 4:31 am quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉AL56: Zonas: 13; 15; 16; 17; 18; "
+ },
+ "120050": {
+  "fecha": "2026-12-06T12:43:57+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "PZ5"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 8:40 AM, se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P322: Alrededor"
  }
 }

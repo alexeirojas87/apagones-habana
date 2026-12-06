@@ -859,5 +859,14 @@
   ],
   "solo_regex": [],
   "extracto": "🛑⚡Consumidores del municipio Habana del Este, a partir de las 12:35 AM, por disparo de los circuitos se afecta el servicio eléctrico en los siguientes circuitos"
+ },
+ "119902": {
+  "fecha": "2026-12-06T05:42:06+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "D1055"
+  ],
+  "solo_regex": [],
+  "extracto": "✅✔Consumidores del municipio Habana del Este, a partir de las 1:25 AM, queda restablecido el disparo de los circuitos se afecta el servicio en los siguientes ci"
  }
 }

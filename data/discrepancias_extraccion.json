@@ -850,5 +850,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔📣Informamos a los clientes del municipio Cerro pertenecientes al circuito C15 que se normaliza el esquema del circuito C15: sus clientes vuelven a recibir el s"
+ },
+ "119898": {
+  "fecha": "2026-12-06T04:55:56+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "D1055"
+  ],
+  "solo_regex": [],
+  "extracto": "🛑⚡Consumidores del municipio Habana del Este, a partir de las 12:35 AM, por disparo de los circuitos se afecta el servicio eléctrico en los siguientes circuitos"
  }
 }

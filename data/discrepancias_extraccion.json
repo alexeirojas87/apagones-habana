@@ -895,5 +895,14 @@
   ],
   "solo_regex": [],
   "extracto": "⚡️🚨Consumidores del municipio 10 de octubre, se detectó una AVERÍA SECUNDARIA por TRANSFORMADOR DAÑADO en la siguiente dirección: 👉Princesa/San Luis y Delicias,"
+ },
+ "120099": {
+  "fecha": "2026-12-06T14:18:45+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "PZ13"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 10:13 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PZ7: Cuadrante "
  }
 }

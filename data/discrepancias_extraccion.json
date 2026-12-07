@@ -1214,5 +1214,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 2:00 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP 9: Alrededor"
+ },
+ "120592": {
+  "fecha": "2026-12-07T18:39:41+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "300"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores de los municipios Lisa, a partir de las 02:10 PM, quedó restablecida la Avería Primaria que afectaba el servicio eléctrico en la siguiente: 👉300 /"
  }
 }

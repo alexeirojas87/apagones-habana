@@ -1195,5 +1195,14 @@
    "OP325"
   ],
   "extracto": "✅Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 12:02 PM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325 "
+ },
+ "120557": {
+  "fecha": "2026-12-07T16:47:55+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "P327"
+  ],
+  "solo_regex": [],
+  "extracto": "🔴⚡️Consumidores de los municipios Plaza y Centro Habana, a las 12:40 PM, se detectó una avería primaria por líneas partidas en: 👉 Calle Desague entre Infanta y "
  }
 }

@@ -1061,5 +1061,17 @@
    "OP325"
   ],
   "extracto": "🚨📣Informamos a la población que a partir de las 2:02 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P325(P327,P324):"
+ },
+ "120372": {
+  "fecha": "2026-12-07T07:05:05+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "CPP17",
+   "CPP20",
+   "CPP8",
+   "CPP9"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:05 AM se afectan 226 MW distribuidos en 92 circuitos de distribución. A continuación, "
  }
 }

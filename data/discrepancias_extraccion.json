@@ -1126,5 +1126,15 @@
   ],
   "solo_regex": [],
   "extracto": "🚨Consumidores del municipio Boyeros, a partir de las 9:40 am se encuentran afectados por Vía libre de emergencia por poda el siguiente cuadrante perteneciente a"
+ },
+ "120479": {
+  "fecha": "2026-12-07T14:33:23+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP10",
+   "CPP9"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 10:32 AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP 9: Alrededores de calles Águ"
  }
 }

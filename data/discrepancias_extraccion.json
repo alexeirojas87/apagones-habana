@@ -1021,5 +1021,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 7:51 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP 9: Alrededores de calles Águi"
+ },
+ "120277": {
+  "fecha": "2026-12-07T00:03:39+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PZ19"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 8:01 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉P314: Alrededores de calles Xifre"
  }
 }

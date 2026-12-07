@@ -1204,5 +1204,15 @@
   ],
   "solo_regex": [],
   "extracto": "🔴⚡️Consumidores de los municipios Plaza y Centro Habana, a las 12:40 PM, se detectó una avería primaria por líneas partidas en: 👉 Calle Desague entre Infanta y "
+ },
+ "120580": {
+  "fecha": "2026-12-07T18:01:22+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "CPP10",
+   "CPP9"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 2:00 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP 9: Alrededor"
  }
 }

@@ -1082,5 +1082,31 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 3:29 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉 S 512: Calzada de Güines desde La R"
+ },
+ "120401": {
+  "fecha": "2026-12-07T10:17:59+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P324",
+   "P325",
+   "P327"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 6:06 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325 (P327,P324): Alrededores de cal"
+ },
+ "120397": {
+  "fecha": "2026-12-07T10:09:49+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "CPP10",
+   "CPP17",
+   "CPP20",
+   "CPP8",
+   "CPP9"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:05 AM se afectan 271 MW distribuidos en 121 circuitos de distribución. A continuación,"
  }
 }

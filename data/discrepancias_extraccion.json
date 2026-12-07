@@ -1149,5 +1149,29 @@
    "OP325"
   ],
   "extracto": "‼️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 11:15 AM, por disparo del circuito se afecta el servicio eléctrico en el siguient"
+ },
+ "120513": {
+  "fecha": "2026-12-07T15:49:03+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P324",
+   "P325",
+   "P327"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Consumidores del municipio Centro Habana, Cerro y Plaza, a partir de las 11:30am queda restablecido el servicio eléctrico en: 👉P325 (P327)(P324): Desagüe desd"
+ },
+ "120514": {
+  "fecha": "2026-12-07T15:49:03+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "‼️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 11:37 AM, por disparo del circuito se afecta el servicio eléctrico en el siguient"
  }
 }

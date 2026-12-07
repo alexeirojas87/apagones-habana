@@ -1243,5 +1243,24 @@
    "OP325"
   ],
   "extracto": "✅Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 2:59 PM quedó restablecido el servicio eléctrico afectado por avería primaria en e"
+ },
+ "120663": {
+  "fecha": "2026-12-07T21:18:40+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "OP319"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔📣Informamos a los clientes del municipio Centro Habana pertenecientes al circuito OP319 que se normaliza el esquema del circuito OP319: sus clientes vuelven a "
+ },
+ "120551": {
+  "fecha": "2026-12-07T16:34:45+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A1380",
+   "S515"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:33 PM se afectan 171 MW distribuidos en 76 circuitos de distribución. A continuación, "
  }
 }

@@ -1607,5 +1607,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito SF584 a partir de las 3:43 PM ✅"
+ },
+ "121116": {
+  "fecha": "2026-12-08T20:03:16+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1245"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico afectado por trabajos operativos a los clientes pertenecientes al circuito 1245 a partir de las 4:00 PM✅"
  }
 }

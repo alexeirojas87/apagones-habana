@@ -1410,5 +1410,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito SG313 a partir de las 8:17 AM✅"
+ },
+ "120907": {
+  "fecha": "2026-12-08T13:10:35+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1380"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 9:06 AM se afectan 232 MW distribuidos en 109 circuitos de distribución. A continuación, "
+ },
+ "120901": {
+  "fecha": "2026-12-08T13:04:18+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP10"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 9:02 am queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP9: Alrededores de calles Águil"
  }
 }

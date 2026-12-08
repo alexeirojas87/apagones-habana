@@ -1428,5 +1428,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 9:02 am queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP9: Alrededores de calles Águil"
+ },
+ "120923": {
+  "fecha": "2026-12-08T13:36:19+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1247"
+  ],
+  "solo_regex": [],
+  "extracto": "✅ Restablecido el servicio eléctrico a partir de las 9:32AM por TRABAJOS OPERATIVOS en el siguiente circuito: 👉1247✅"
  }
 }

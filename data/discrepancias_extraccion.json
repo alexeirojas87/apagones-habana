@@ -1616,5 +1616,24 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico afectado por trabajos operativos a los clientes pertenecientes al circuito 1245 a partir de las 4:00 PM✅"
+ },
+ "121147": {
+  "fecha": "2026-12-08T21:25:34+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1006",
+   "A1007"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico afectado por disparo del circuito a los clientes pertenecientes a los circuitos A1006 y A1007 a partir de las 5:24 PM✅"
+ },
+ "121131": {
+  "fecha": "2026-12-08T21:05:21+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1425"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores del municipio Regla, queda reparada la Avería Primaria que afectaba el servicio eléctrico en el circuito A1425.✅"
  }
 }

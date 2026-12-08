@@ -1437,5 +1437,35 @@
   ],
   "solo_regex": [],
   "extracto": "✅ Restablecido el servicio eléctrico a partir de las 9:32AM por TRABAJOS OPERATIVOS en el siguiente circuito: 👉1247✅"
+ },
+ "120981": {
+  "fecha": "2026-12-08T15:58:57+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "C8",
+   "OP408"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes a los circuitos OP408 y C8 a partir de las 11:57 AM✅"
+ },
+ "120974": {
+  "fecha": "2026-12-08T15:53:48+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP10",
+   "CPP20",
+   "CPP8"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes a los circuitos CPP20, CPP8, CPP10 ✅"
+ },
+ "120969": {
+  "fecha": "2026-12-08T15:50:38+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "H446"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito H446 a partir de las 11:48 AM✅"
  }
 }

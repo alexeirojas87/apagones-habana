@@ -1514,5 +1514,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes a los circuitos D860 y D870 a partir de las 11:59 AM✅"
+ },
+ "121017": {
+  "fecha": "2026-12-08T16:41:09+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "A1425"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨Consumidores del municipio Regla, se localiza Avería por Primario Partido en la calle Carretera Estrada Palma, Casablanca.(A1425)🚨"
+ },
+ "121010": {
+  "fecha": "2026-12-08T16:32:53+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A980"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito A980 a partir de las 12:31 PM ✅"
  }
 }

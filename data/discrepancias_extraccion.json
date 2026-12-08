@@ -1304,5 +1304,16 @@
   ],
   "solo_regex": [],
   "extracto": "‼️Consumidores del municipio Arroyo Naranjo, a partir de las 9:28 PM, por disparo del circuito se afecta el servicio eléctrico en los siguientes circuitos: 👉PG9"
+ },
+ "120762": {
+  "fecha": "2026-12-08T02:28:59+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 10:21 PM se afectó el servicio eléctrico por déficit de generación en en los siguientes circuitos 👉P325: Alreded"
  }
 }

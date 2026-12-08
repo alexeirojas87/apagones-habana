@@ -1467,5 +1467,52 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito H446 a partir de las 11:48 AM✅"
+ },
+ "121007": {
+  "fecha": "2026-12-08T16:27:49+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "2204"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes a los circuitos 2204 y 2204 a partir de las 12:25 PM✅"
+ },
+ "121006": {
+  "fecha": "2026-12-08T16:27:44+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L315"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito: L315 ✅"
+ },
+ "120995": {
+  "fecha": "2026-12-08T16:12:05+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP10",
+   "CPP8"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes a los circuitos CPP8, CPP10 ✅"
+ },
+ "120994": {
+  "fecha": "2026-12-08T16:11:07+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "MB910"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:07 PM se afectan 113 MW distribuidos en 46 circuitos de distribución. A continuación, "
+ },
+ "120989": {
+  "fecha": "2026-12-08T16:05:31+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "D860",
+   "D870"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes a los circuitos D860 y D870 a partir de las 11:59 AM✅"
  }
 }

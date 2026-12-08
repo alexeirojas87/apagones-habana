@@ -1552,5 +1552,42 @@
   ],
   "solo_regex": [],
   "extracto": "✅Concluida la Vía Libre y restablecido el servicio eléctrico a los clientes pertenecientes al circuito SG316 (reparto Sierra Maestra) a partir de las 2:02 PM✅"
+ },
+ "121105": {
+  "fecha": "2026-12-08T19:30:04+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "R456"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito R456, a partir de las 3:15 pm✅"
+ },
+ "121104": {
+  "fecha": "2026-12-08T19:23:20+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1243"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico afectado por la avería en el circuito 1243, a partir de las 3:20PM✅"
+ },
+ "121099": {
+  "fecha": "2026-12-08T19:06:51+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por la vía libre en el A1218, a partir de las 3:04PM✅"
+ },
+ "121083": {
+  "fecha": "2026-12-08T18:53:33+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "D860",
+   "D870"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados pertenecientes a los circuitos D860 y D870 a partir de las 2:45 PM ✅"
  }
 }

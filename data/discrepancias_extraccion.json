@@ -1,13 +1,4 @@
 {
- "117981": {
-  "fecha": "2026-12-01T22:23:46+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [],
-  "solo_regex": [
-   "3228"
-  ],
-  "extracto": "🚨📣Informamos a la población que a partir de las 6:23 pm se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉S515/3228: Reparto "
- },
  "118076": {
   "fecha": "2026-12-02T03:42:29+00:00",
   "tipo_llm": "restablecimiento",
@@ -1651,5 +1642,14 @@
   ],
   "solo_regex": [],
   "extracto": "📉Consumidores de los municipios 10 de Octubre y Arroyo Naranjo, por EMERGENCIA en la GENERACIÓN se interrumpe la rotación de los circuitos de la Subestación APO"
+ },
+ "121166": {
+  "fecha": "2026-12-08T22:04:56+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1565"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico afectado por disparo del circuito a los clientes pertenecientes al circuito A1565 a partir de las 6:00 PM✅"
  }
 }

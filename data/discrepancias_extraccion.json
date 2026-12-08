@@ -1273,5 +1273,36 @@
    "A1430"
   ],
   "extracto": "🚨📣Informamos a la población que a partir de las 6:17 PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉D640: La Concepc"
+ },
+ "120730": {
+  "fecha": "2026-12-07T23:55:27+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 07:36 PM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta"
+ },
+ "120727": {
+  "fecha": "2026-12-07T23:49:48+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1470",
+   "D1100"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores del municipio Arroyo Naranjo, a partir de las 7:47 PM quedó restablecido el servicio eléctrico afectado por disparo en los siguientes circuitos: 👉"
+ },
+ "120723": {
+  "fecha": "2026-12-07T23:37:50+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1470",
+   "D1100"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio Arroyo Naranjo, a partir de las 9:28 PM, por disparo del circuito se afecta el servicio eléctrico en los siguientes circuitos: 👉PG9"
  }
 }

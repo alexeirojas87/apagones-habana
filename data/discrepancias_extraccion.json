@@ -162,45 +162,6 @@
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 5:20 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP 9: Alrededor"
  },
- "118423": {
-  "fecha": "2026-12-02T20:58:05+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P318"
-  ],
-  "solo_regex": [],
-  "extracto": "✅ Restablecido el servicio eléctrico por TRABAJOS OPERATIVOS en los siguientes circuitos: 👉P318, P319(OP321)✅"
- },
- "118410": {
-  "fecha": "2026-12-02T20:37:54+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A960",
-   "C8",
-   "H341",
-   "OP408"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📉Restablecido el servicio eléctrico a los clientes afectados por Disparo Automático por Frecuencia (DAF) en los circuitos OP408,C8,H341 y A960✅📉"
- },
- "118409": {
-  "fecha": "2026-12-02T20:37:06+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "R464"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 4:25 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉 R461:Calle Mace"
- },
- "118406": {
-  "fecha": "2026-12-02T20:32:57+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "AL55"
-  ],
-  "solo_regex": [],
-  "extracto": "🚧✅ Restablecido el servicio eléctrico por Disparo Automático por Frecuencia (DAF) en los siguientes circuitos: 👉AL55:Zonas: 12; 13; 14; 19; 20; 21; 23; 24 y 25 "
- },
  "118646": {
   "fecha": "2026-12-03T13:43:09+00:00",
   "tipo_llm": "restablecimiento",

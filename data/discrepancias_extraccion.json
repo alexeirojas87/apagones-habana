@@ -66,41 +66,6 @@
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de la 08:32 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉OP 318, OP320, OP424, OP304, OP41"
  },
- "118473": {
-  "fecha": "2026-12-02T23:27:11+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 07:05 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉1160: Calle 49 "
- },
- "118470": {
-  "fecha": "2026-12-02T23:20:13+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "OP304",
-   "OP318",
-   "OP320",
-   "OP411",
-   "OP424"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 7:14 PM, se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉OP 318, OP320, "
- },
- "118469": {
-  "fecha": "2026-12-02T23:17:45+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "P324",
-   "P325",
-   "P327"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🚨📣Informamos a la población que a partir de las 06:50 PM, se afecta el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325(P327,P324): "
- },
  "118612": {
   "fecha": "2026-12-03T10:37:46+00:00",
   "tipo_llm": "restablecimiento",
@@ -1666,5 +1631,16 @@
    "OP325"
   ],
   "extracto": "🚨📣Informamos a la población que a partir de las 5:57 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P325: Alrededore"
+ },
+ "121597": {
+  "fecha": "2026-12-09T23:28:17+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1242",
+   "1244",
+   "L316"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico y concluida la Vía Libre que afectaba los circuitos 1242 / L316 / 1244✅"
  }
 }

@@ -132,36 +132,6 @@
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 06:24 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉PZ24: Calles 2 desde 27 hasta 19"
  },
- "118438": {
-  "fecha": "2026-12-02T21:25:45+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 3:49 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta,"
- },
- "118436": {
-  "fecha": "2026-12-02T21:25:07+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "PG940"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de la 5:23 PM, se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PG930: Repartos "
- },
- "118433": {
-  "fecha": "2026-12-02T21:23:55+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "CPP10",
-   "CPP9"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 5:20 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP 9: Alrededor"
- },
  "118646": {
   "fecha": "2026-12-03T13:43:09+00:00",
   "tipo_llm": "restablecimiento",

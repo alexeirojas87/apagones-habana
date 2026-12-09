@@ -1680,5 +1680,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico afectado por trabajos operativos pertenecientes a los circuitos 2203 y 2204 a partir de las 9:07 PM✅"
+ },
+ "121206": {
+  "fecha": "2026-12-09T02:42:36+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1242"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico afectado por trabajos operativos, a partir de las 10:39PM en el circuito 1242✅"
  }
 }

@@ -1660,5 +1660,25 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico afectado por disparo del circuito a los clientes pertenecientes al circuito A1465 a partir de las 7:46 PM✅"
+ },
+ "121193": {
+  "fecha": "2026-12-09T01:11:54+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "2204",
+   "A1545"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico y concluida la Vía Libre que afectaba los circuitos 2204 y A1545 a partir de las 9:10 PM✅"
+ },
+ "121191": {
+  "fecha": "2026-12-09T01:08:21+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "2203",
+   "2204"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico afectado por trabajos operativos pertenecientes a los circuitos 2203 y 2204 a partir de las 9:07 PM✅"
  }
 }

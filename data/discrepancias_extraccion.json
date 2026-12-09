@@ -1,15 +1,4 @@
 {
- "118076": {
-  "fecha": "2026-12-02T03:42:29+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 11:21 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de Calles infanta"
- },
  "118579": {
   "fecha": "2026-12-03T07:09:18+00:00",
   "tipo_llm": "restablecimiento",

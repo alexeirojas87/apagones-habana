@@ -1716,5 +1716,30 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 6:29 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta,"
+ },
+ "121300": {
+  "fecha": "2026-12-09T10:54:39+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A219"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico que se encontraba afectado por disparo del circuito en el A219, a partir de las 6:52AM✅"
+ },
+ "121295": {
+  "fecha": "2026-12-09T10:50:59+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1006",
+   "A1007",
+   "A1008",
+   "A1009",
+   "A465",
+   "D631",
+   "D633",
+   "D634"
+  ],
+  "solo_regex": [],
+  "extracto": "📉Consumidores de los municipios 10 de Octubre y Arroyo Naranjo, por EMERGENCIA en la GENERACIÓN se interrumpe la rotación de los circuitos de la Subestación APO"
  }
 }

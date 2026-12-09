@@ -1678,5 +1678,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico afectado por trabajos operativos, a partir de las 10:39PM en el circuito 1242✅"
+ },
+ "121228": {
+  "fecha": "2026-12-09T05:30:17+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A980"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito A980 a partir de las 1:27 AM ✅"
+ },
+ "121227": {
+  "fecha": "2026-12-09T05:28:35+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP10"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 1:27 am queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP9: Alrededores de calles Águil"
  }
 }

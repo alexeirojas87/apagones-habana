@@ -1741,5 +1741,16 @@
   ],
   "solo_regex": [],
   "extracto": "📉Consumidores de los municipios 10 de Octubre y Arroyo Naranjo, por EMERGENCIA en la GENERACIÓN se interrumpe la rotación de los circuitos de la Subestación APO"
+ },
+ "121496": {
+  "fecha": "2026-12-09T19:30:54+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "H343",
+   "PZ16",
+   "SG316"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:25 PM se afectan 96 MW distribuidos en 41 circuitos de distribución. A continuación, s"
  }
 }

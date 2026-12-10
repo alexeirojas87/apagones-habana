@@ -1,13 +1,4 @@
 {
- "118579": {
-  "fecha": "2026-12-03T07:09:18+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [],
-  "solo_regex": [
-   "PZ24"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 3:00 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉 PZ24(OP329) Calles 2 desde 27 hasta"
- },
  "118596": {
   "fecha": "2026-12-03T10:00:33+00:00",
   "tipo_llm": "afectacion",

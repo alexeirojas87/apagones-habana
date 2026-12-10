@@ -1584,5 +1584,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito L323 a partir de las 5:47 PM✅"
+ },
+ "122036": {
+  "fecha": "2026-12-10T22:25:36+00:00",
+  "tipo_llm": "daf",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚧📉Informamos que a partir de las 6:23 PM, por Disparo Automático por Frecuencia (DAF), se afectó el servicio eléctrico en los siguientes circuitos: 👉A1219(A1218"
+ },
+ "122028": {
+  "fecha": "2026-12-10T22:12:51+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A425"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:12 PM se afectan 282 MW distribuidos en 120 circuitos de distribución. A continuación,"
  }
 }

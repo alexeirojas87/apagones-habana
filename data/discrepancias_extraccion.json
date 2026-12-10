@@ -8,15 +8,6 @@
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 3:00 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉 PZ24(OP329) Calles 2 desde 27 hasta"
  },
- "118564": {
-  "fecha": "2026-12-03T06:20:31+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "PG930"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 2:15 AM, se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉PG930:Repartos: Av"
- },
  "118596": {
   "fecha": "2026-12-03T10:00:33+00:00",
   "tipo_llm": "afectacion",

@@ -1,26 +1,4 @@
 {
- "118763": {
-  "fecha": "2026-12-03T18:59:29+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "PG930"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 2:56 PM, se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉PG930:Repartos: Av"
- },
- "118758": {
-  "fecha": "2026-12-03T18:40:23+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "P324",
-   "P325",
-   "P327"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🚨📣Informamos a la población que a partir de las 02:40 PM, se afecta el servicio eléctrico por déficit de generación en el siguiente circuito: 👉PZ19:Calles 21 de"
- },
  "118764": {
   "fecha": "2026-12-03T19:02:54+00:00",
   "tipo_llm": "afectacion",

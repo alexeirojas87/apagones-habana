@@ -1,13 +1,4 @@
 {
- "118724": {
-  "fecha": "2026-12-03T17:11:19+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "SG315"
-  ],
-  "solo_regex": [],
-  "extracto": "‼️Consumidores del municipio Boyeros,a partir de la 1:05 pm por disparo del circuito se encuentra afectado el servicio eléctrico en los siguientes circuitos: 👉S"
- },
  "118729": {
   "fecha": "2026-12-03T17:35:13+00:00",
   "tipo_llm": "afectacion",

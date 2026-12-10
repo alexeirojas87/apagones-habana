@@ -1,13 +1,4 @@
 {
- "118804": {
-  "fecha": "2026-12-03T21:14:04+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "PZ7"
-  ],
-  "solo_regex": [],
-  "extracto": "🛑⚡️Consumidores del municipio Plaza, se detectó AVERÍA SECUNDARIA por TRANSFORMADOR DAÑADO en: 👉Calle 4 entre Línea y 11 .🛑⚡️"
- },
  "118842": {
   "fecha": "2026-12-03T23:33:40+00:00",
   "tipo_llm": "afectacion",
@@ -1564,5 +1555,16 @@
   ],
   "solo_regex": [],
   "extracto": "🟢✔️Consumidores del municipio Arroyo Naranjo, queda reparada la AVERÍA SECUNDARIA por TRANSFORMADOR DAÑADO que afectaba las siguientes direcciones: 👉4ta/Rosales"
+ },
+ "121990": {
+  "fecha": "2026-12-10T21:26:59+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🔴⚡️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 5:22 PM, por TRABAJOS OPERATIVOS se afecta el servicio eléctrico en los siguient"
  }
 }

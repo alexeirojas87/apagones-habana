@@ -1566,5 +1566,23 @@
    "OP325"
   ],
   "extracto": "🔴⚡️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 5:22 PM, por TRABAJOS OPERATIVOS se afecta el servicio eléctrico en los siguient"
+ },
+ "122019": {
+  "fecha": "2026-12-10T21:53:03+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "A1042"
+  ],
+  "solo_regex": [],
+  "extracto": "📣🚧Consumidores del municipio Cotorro a partir de las 5: 20 pm ,se afecta el servicio eléctrico por Avería por 33 kv en el siguiente circuito: 👉A 1042:Alturas de"
+ },
+ "122017": {
+  "fecha": "2026-12-10T21:48:42+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L323"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito L323 a partir de las 5:47 PM✅"
  }
 }

@@ -1602,5 +1602,23 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:12 PM se afectan 282 MW distribuidos en 120 circuitos de distribución. A continuación,"
+ },
+ "122062": {
+  "fecha": "2026-12-10T23:18:33+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "OP329"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores de los municipios Habana Vieja, Cerro y Centro Habana, a partir de las 7:15 PM quedó restablecido el servicio eléctrico en los siguientes circuito"
+ },
+ "122058": {
+  "fecha": "2026-12-10T23:05:46+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "OP325"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio Habana Vieja, a partir de las 6:57 PM, por disparo del circuito se afecta el servicio eléctrico en los siguientes circuitos: 👉OP304"
  }
 }

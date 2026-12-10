@@ -1642,5 +1642,15 @@
   ],
   "solo_regex": [],
   "extracto": "📌👷‍♂️Consumidores de los municipios Lisa y Playa, por TRABAJOS OPERATIVOS se afecta el servicio eléctrico en el siguiente circuito: 👉(A1218/ A1223): Cuadrante e"
+ },
+ "121656": {
+  "fecha": "2026-12-10T04:07:59+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1380",
+   "A425"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:05 AM se afectan 320 MW distribuidos en 132 circuitos de distribución. A continuación,"
  }
 }

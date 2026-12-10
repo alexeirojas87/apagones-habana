@@ -1,14 +1,4 @@
 {
- "118646": {
-  "fecha": "2026-12-03T13:43:09+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "CPP10",
-   "CPP9"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 09:40 AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP 9: Alrededores de calles Águ"
- },
  "118683": {
   "fecha": "2026-12-03T15:15:20+00:00",
   "tipo_llm": "restablecimiento",

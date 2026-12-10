@@ -26,15 +26,6 @@
   "solo_regex": [],
   "extracto": "🚨Consumidores de los municipios Diez de Octubre y Arroyo Naranjo a partir de 12:47 se detectó una avería primaria y una secundaria en los siguientes cuadrantes "
  },
- "118709": {
-  "fecha": "2026-12-03T16:25:51+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "S515"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:24 PM se afectan 142 MW distribuidos en 66 circuitos de distribución. A continuación, "
- },
  "118749": {
   "fecha": "2026-12-03T18:27:01+00:00",
   "tipo_llm": "afectacion",
@@ -1559,5 +1550,15 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:22 AM se afectan 190 MW distribuidos en 88 circuitos de distribución. A continuación, "
+ },
+ "121876": {
+  "fecha": "2026-12-10T16:04:50+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "C8",
+   "OP408"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por Disparo del Circuito pertenecientes a los circuitos: OP408 / C8 .✅"
  }
 }

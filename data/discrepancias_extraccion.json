@@ -1,23 +1,4 @@
 {
- "118683": {
-  "fecha": "2026-12-03T15:15:20+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "OP321"
-  ],
-  "solo_regex": [],
-  "extracto": "📣🔔Reiteramos a la poblacion que el circuito OP321 ya tiene su interruptor, por tanto se normaliza su esquema. ⚠️ Manténgase informado(a) a través de los canales"
- },
- "118681": {
-  "fecha": "2026-12-03T15:08:31+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "OP411",
-   "OP424"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📉Restablecido el servicio eléctrico a los clientes por Disparo Automático por Frecuencia (DAF) a las 11:07am en los siguientes circuitos . 👉OP424,OP411:Soterra"
- },
  "118697": {
   "fecha": "2026-12-03T15:48:32+00:00",
   "tipo_llm": "averia",

@@ -1,13 +1,4 @@
 {
- "119333": {
-  "fecha": "2026-12-04T23:02:29+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1440"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1440 a partir de las 6:54 PM✅"
- },
  "119339": {
   "fecha": "2026-12-04T23:43:30+00:00",
   "tipo_llm": "afectacion",
@@ -1692,5 +1683,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:02 PM se afectan 228 MW distribuidos en 95 circuitos de distribución. A continuación, "
+ },
+ "122642": {
+  "fecha": "2026-12-11T23:30:39+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "AL53"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔📣Informamos a los clientes del municipio Habana del Este pertenecientes al circuito AL53 que se normaliza el esquema del circuito AL53: sus clientes vuelven a "
  }
 }

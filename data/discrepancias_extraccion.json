@@ -1,13 +1,4 @@
 {
- "119183": {
-  "fecha": "2026-12-04T16:35:31+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "OP402"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito OP402 a partir de las 12:34 PM✅"
- },
  "119214": {
   "fecha": "2026-12-04T17:39:51+00:00",
   "tipo_llm": "restablecimiento",
@@ -1685,5 +1676,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 10:11 AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP9: Alrededores de calles Águi"
+ },
+ "122474": {
+  "fecha": "2026-12-11T16:44:01+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A425",
+   "A490"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:43 PM se afectan 64 MW distribuidos en 31 circuitos de distribución. A continuación, s"
  }
 }

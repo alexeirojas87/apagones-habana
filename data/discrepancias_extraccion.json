@@ -1704,5 +1704,15 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 9:23 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉2073: Calle 256 "
+ },
+ "122370": {
+  "fecha": "2026-12-11T13:35:58+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A1380",
+   "S515"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:34 AM se afectan 170 MW distribuidos en 75 circuitos de distribución. A continuación, "
  }
 }

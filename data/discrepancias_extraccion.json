@@ -1,13 +1,4 @@
 {
- "118937": {
-  "fecha": "2026-12-04T07:05:15+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "C10"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 03:05 AM queda restablecido el servicio eléctrico en los siguientes circuito:s 👉C7: Alrededores del cuadrante de"
- },
  "118970": {
   "fecha": "2026-12-04T10:28:51+00:00",
   "tipo_llm": "restablecimiento",

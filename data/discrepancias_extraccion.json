@@ -1637,5 +1637,16 @@
   ],
   "solo_regex": [],
   "extracto": "⚡️📣 ¡ Atención ! Clientes de la capital: A continuación relacionamos los circuitos que durante la semana del 11 de diciembre al 18 de diciembre a partir de las "
+ },
+ "122159": {
+  "fecha": "2026-12-11T04:12:38+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P324",
+   "P325",
+   "P327"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 12:09 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉P322:Alrededores de calles Sitio"
  }
 }

@@ -1686,5 +1686,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:43 PM se afectan 64 MW distribuidos en 31 circuitos de distribución. A continuación, s"
+ },
+ "122484": {
+  "fecha": "2026-12-11T17:19:42+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG970"
+  ],
+  "solo_regex": [],
+  "extracto": "📣✅Consumidores del municipio Arroyo Naranjo,a partir de las 11:05am se restableció el servicio eléctrico en el siguiente reparto perteneciente al circuito PG970"
  }
 }

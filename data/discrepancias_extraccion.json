@@ -1682,5 +1682,15 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 05:37 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP9: Alrededor"
+ },
+ "122611": {
+  "fecha": "2026-12-11T22:04:25+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "D1055",
+   "MB910"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:02 PM se afectan 228 MW distribuidos en 95 circuitos de distribución. A continuación, "
  }
 }

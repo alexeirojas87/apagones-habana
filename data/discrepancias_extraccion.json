@@ -1,13 +1,4 @@
 {
- "119306": {
-  "fecha": "2026-12-04T20:57:32+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "PZ20"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos perteneciente al circuito PZ20 a partir de las 4:50 PM✅"
- },
  "119333": {
   "fecha": "2026-12-04T23:02:29+00:00",
   "tipo_llm": "restablecimiento",

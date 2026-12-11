@@ -1618,5 +1618,15 @@
    "A1219"
   ],
   "extracto": "✅📉Restablecido el servicio eléctrico a los clientes por Disparo Automático por Frecuencia (DAF) en el siguiente circuito: 👉A1219(A1218): Avenida 25 desde 146 y "
+ },
+ "122134": {
+  "fecha": "2026-12-11T03:11:02+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "1175",
+   "1246"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio Playa, a partir de las 11:10 PM, por Trabajos Operativos se afectó el servicio eléctrico en el siguiente circuito: 👉1246(1175):Aven"
  }
 }

@@ -1,14 +1,4 @@
 {
- "119136": {
-  "fecha": "2026-12-04T15:09:21+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A980",
-   "H446"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes a los circuitos H446 y A980 a partir de las 10:59 AM✅"
- },
  "119159": {
   "fecha": "2026-12-04T15:50:18+00:00",
   "tipo_llm": "restablecimiento",

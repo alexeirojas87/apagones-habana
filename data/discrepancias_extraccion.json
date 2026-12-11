@@ -1714,5 +1714,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:34 AM se afectan 170 MW distribuidos en 75 circuitos de distribución. A continuación, "
+ },
+ "122396": {
+  "fecha": "2026-12-11T14:11:02+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP10"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 10:11 AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP9: Alrededores de calles Águi"
  }
 }

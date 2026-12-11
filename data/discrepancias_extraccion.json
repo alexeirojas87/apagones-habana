@@ -1678,5 +1678,24 @@
   ],
   "solo_regex": [],
   "extracto": "✅📉Restablecido el servicio eléctrico a los clientes por Disparo Automático por Frecuencia (DAF) en el siguiente circuito: 👉A1219(A1218): Avenida 25 desde 146 y "
+ },
+ "122199": {
+  "fecha": "2026-12-11T06:00:15+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PZ2",
+   "PZ3"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 1:58 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉PZ1: Cuadrantes calle Línea hasta ca"
+ },
+ "122197": {
+  "fecha": "2026-12-11T05:51:00+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "SR820"
+  ],
+  "solo_regex": [],
+  "extracto": "📣Informamos a la población que a partir de las 1:28 am se afectan por Disparo del circuito los circuitos siguientes: 👉SR830: Reparto Delicias. 👉SR840: Centro de"
  }
 }

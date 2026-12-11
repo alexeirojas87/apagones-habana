@@ -1602,5 +1602,25 @@
   ],
   "solo_regex": [],
   "extracto": "‼️Consumidores del municipio Habana Vieja, a partir de las 6:57 PM, por disparo del circuito se afecta el servicio eléctrico en los siguientes circuitos: 👉OP304"
+ },
+ "122117": {
+  "fecha": "2026-12-11T01:56:45+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "R461"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📉Informamos que a partir de las 9:53 PM quedó restablecido el servicio eléctrico a los clientes afectados por Disparo Automático por Frecuencia (DAF) en el sig"
+ },
+ "122109": {
+  "fecha": "2026-12-11T01:25:11+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A425",
+   "A490",
+   "S514"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:23 PM se afectan 323 MW distribuidos en 133 circuitos de distribución. A continuación,"
  }
 }

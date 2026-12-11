@@ -1712,5 +1712,43 @@
   ],
   "solo_regex": [],
   "extracto": "🚧📉Informamos que a partir de las 3:48 AM, por Disparo Automático por Frecuencia (DAF), se afectó el servicio eléctrico en los siguientes circuitos: 👉R461: Calle"
+ },
+ "122244": {
+  "fecha": "2026-12-11T08:22:23+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📉Restablecido el servicio eléctrico a los clientes por Disparo Automático por Frecuencia (DAF) en el siguiente circuito: 👉(A1218/ A1223): Cuadrante en calle 23"
+ },
+ "122243": {
+  "fecha": "2026-12-11T08:20:22+00:00",
+  "tipo_llm": "daf",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "🚧📉Informamos que a partir de las 12:53 AM, por Disparo Automático por Frecuencia (DAF), se afectó el servicio eléctrico en el siguiente circuito: 👉(A1218/ A1223"
+ },
+ "122242": {
+  "fecha": "2026-12-11T08:16:25+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP10"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 4:14 AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP9: Alrededores de calles Águil"
+ },
+ "122241": {
+  "fecha": "2026-12-11T08:07:29+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "R464"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📉Restablecido el servicio eléctrico a los clientes por Disparo Automático por Frecuencia (DAF) en los siguientes circuitos: 👉 GC14: Guiteras, Bahía. 👉R461: Cal"
  }
 }

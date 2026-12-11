@@ -1628,5 +1628,14 @@
   ],
   "solo_regex": [],
   "extracto": "‼️Consumidores del municipio Playa, a partir de las 11:10 PM, por Trabajos Operativos se afectó el servicio eléctrico en el siguiente circuito: 👉1246(1175):Aven"
+ },
+ "122151": {
+  "fecha": "2026-12-11T04:00:04+00:00",
+  "tipo_llm": "daf",
+  "solo_llm": [
+   "L317"
+  ],
+  "solo_regex": [],
+  "extracto": "⚡️📣 ¡ Atención ! Clientes de la capital: A continuación relacionamos los circuitos que durante la semana del 11 de diciembre al 18 de diciembre a partir de las "
  }
 }

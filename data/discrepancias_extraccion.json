@@ -1635,5 +1635,23 @@
   ],
   "solo_regex": [],
   "extracto": "📣✅Consumidores del municipio Arroyo Naranjo,a partir de las 11:05am se restableció el servicio eléctrico en el siguiente reparto perteneciente al circuito PG970"
+ },
+ "122536": {
+  "fecha": "2026-12-11T19:44:06+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "D1055",
+   "GC18",
+   "GC19",
+   "H341",
+   "MB910",
+   "R453",
+   "R454",
+   "S513",
+   "S516",
+   "SF583"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:42 PM se afectan 56 MW distribuidos en 24 circuitos de distribución. A continuación, s"
  }
 }

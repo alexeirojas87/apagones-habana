@@ -1,17 +1,4 @@
 {
- "118885": {
-  "fecha": "2026-12-04T02:20:17+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P324",
-   "P325",
-   "P327"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 10:20 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉P322: Alrededores de calles Siti"
- },
  "118930": {
   "fecha": "2026-12-04T06:21:00+00:00",
   "tipo_llm": "deficit",
@@ -1622,5 +1609,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:23 PM se afectan 323 MW distribuidos en 133 circuitos de distribución. A continuación,"
+ },
+ "122123": {
+  "fecha": "2026-12-11T02:01:01+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [],
+  "solo_regex": [
+   "A1219"
+  ],
+  "extracto": "✅📉Restablecido el servicio eléctrico a los clientes por Disparo Automático por Frecuencia (DAF) en el siguiente circuito: 👉A1219(A1218): Avenida 25 desde 146 y "
  }
 }

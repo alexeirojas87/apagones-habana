@@ -1,13 +1,4 @@
 {
- "119041": {
-  "fecha": "2026-12-04T13:22:26+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "A425"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:05 AM se afectan 199 MW distribuidos en 86 circuitos de distribución. A continuación, "
- },
  "119110": {
   "fecha": "2026-12-04T14:34:23+00:00",
   "tipo_llm": "restablecimiento",
@@ -1704,5 +1695,14 @@
   ],
   "solo_regex": [],
   "extracto": "⚡️📣 ¡ Atención ! Clientes de la capital: A continuación relacionamos los circuitos que durante la semana del 11 de diciembre al 18 de diciembre a partir de las "
+ },
+ "122363": {
+  "fecha": "2026-12-11T13:25:36+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 9:23 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉2073: Calle 256 "
  }
 }

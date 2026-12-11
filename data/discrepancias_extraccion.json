@@ -1,24 +1,4 @@
 {
- "119242": {
-  "fecha": "2026-12-04T18:21:59+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218",
-   "A1219"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📉Restablecido el servicio eléctrico a los clientes afectados por Disparo Automático por Frecuencia (DAF) pertenecientes a los circuitos A1219 y A1218 a partir "
- },
- "119241": {
-  "fecha": "2026-12-04T18:20:57+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "2203",
-   "2204"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📉Restablecido el servicio eléctrico a los clientes afectados por Disparo Automático por Frecuencia (DAF) pertenecientes a los circuitos 2203 y 2204 a partir de"
- },
  "119255": {
   "fecha": "2026-12-04T18:40:45+00:00",
   "tipo_llm": "restablecimiento",

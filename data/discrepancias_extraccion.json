@@ -1703,5 +1703,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 02:53 AM, se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PG980: Reparto"
+ },
+ "122232": {
+  "fecha": "2026-12-11T07:49:54+00:00",
+  "tipo_llm": "daf",
+  "solo_llm": [
+   "R464"
+  ],
+  "solo_regex": [],
+  "extracto": "🚧📉Informamos que a partir de las 3:48 AM, por Disparo Automático por Frecuencia (DAF), se afectó el servicio eléctrico en los siguientes circuitos: 👉R461: Calle"
  }
 }

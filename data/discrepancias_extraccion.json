@@ -1664,5 +1664,23 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de la 05:21 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P314 : Alrededor"
+ },
+ "122606": {
+  "fecha": "2026-12-11T21:53:34+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [],
+  "solo_regex": [
+   "A1219"
+  ],
+  "extracto": "🚨‼️Informamos a la población que a partir de las 05:48 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉1247: Calle 28"
+ },
+ "122594": {
+  "fecha": "2026-12-11T21:38:41+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "CPP10"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 05:37 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP9: Alrededor"
  }
 }

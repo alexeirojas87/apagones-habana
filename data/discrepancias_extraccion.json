@@ -1,17 +1,4 @@
 {
- "118930": {
-  "fecha": "2026-12-04T06:21:00+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "P324",
-   "P325",
-   "P327"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🚨📣Informamos a la población que a partir de las 02:20 AM, se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PZ1: Cuadrante"
- },
  "118937": {
   "fecha": "2026-12-04T07:05:15+00:00",
   "tipo_llm": "restablecimiento",
@@ -1697,5 +1684,15 @@
   ],
   "solo_regex": [],
   "extracto": "📣Informamos a la población que a partir de las 1:28 am se afectan por Disparo del circuito los circuitos siguientes: 👉SR830: Reparto Delicias. 👉SR840: Centro de"
+ },
+ "122200": {
+  "fecha": "2026-12-11T06:03:12+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SR820",
+   "SR850"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 1:57 AM quedó restablecido el servicio eléctrico en los siguientes circuitos que se afectaban por Disparo del Ci"
  }
 }

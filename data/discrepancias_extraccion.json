@@ -1,14 +1,4 @@
 {
- "119012": {
-  "fecha": "2026-12-04T12:22:42+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218",
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 8:20AM queda restablecido el servicio eléctrico en el siguiente circuito: 👉(A1218/ A1223): Cuadrante en calle 23"
- },
  "119041": {
   "fecha": "2026-12-04T13:22:26+00:00",
   "tipo_llm": "deficit",
@@ -1696,5 +1686,23 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 07:37 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP9: Alrededor"
+ },
+ "122320": {
+  "fecha": "2026-12-11T12:13:35+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "GC17"
+  ],
+  "solo_regex": [],
+  "extracto": "🔴⚡️Consumidores del municipio Habana del Este, a partir de las 05:52 AM, se detectó una AVERÍA PRIMARIA que afecta el servicio eléctrico en el siguiente reparto"
+ },
+ "122315": {
+  "fecha": "2026-12-11T12:07:07+00:00",
+  "tipo_llm": "daf",
+  "solo_llm": [
+   "L317"
+  ],
+  "solo_regex": [],
+  "extracto": "⚡️📣 ¡ Atención ! Clientes de la capital: A continuación relacionamos los circuitos que durante la semana del 11 de diciembre al 18 de diciembre a partir de las "
  }
 }

@@ -1649,5 +1649,15 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 04:49 AM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta"
+ },
+ "122827": {
+  "fecha": "2026-12-12T10:26:04+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Reiteramos a la población que a partir de las 05:30 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉SF583: Reparto El Roble. Cuadran"
  }
 }

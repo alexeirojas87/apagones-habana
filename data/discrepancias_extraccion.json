@@ -1,23 +1,4 @@
 {
- "119399": {
-  "fecha": "2026-12-05T02:30:40+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1007",
-   "PG970"
-  ],
-  "solo_regex": [],
-  "extracto": "📣Informamos a los clientes pertenecientes al municipio Arroyo Naranjo que se normaliza el esquema del circuito A1007 de la Subestación Apolo siendo reparada la "
- },
- "119397": {
-  "fecha": "2026-12-05T02:28:07+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "PG970"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito PG970 a partir de las 10:27 PM✅"
- },
  "119400": {
   "fecha": "2026-12-05T02:32:42+00:00",
   "tipo_llm": "restablecimiento",

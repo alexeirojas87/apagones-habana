@@ -1,22 +1,4 @@
 {
- "119751": {
-  "fecha": "2026-12-05T21:10:44+00:00",
-  "tipo_llm": "otro",
-  "solo_llm": [
-   "C16"
-  ],
-  "solo_regex": [],
-  "extracto": "📣🔔Informamos a los clientes pertenecientes al circuito C15 que se encuentra transferida temporalmente la carga al circuito C16 en los siguientes cuadrantes: 👉C1"
- },
- "119750": {
-  "fecha": "2026-12-05T21:10:00+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "C15"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔📣Informamos a los clientes del municipio Cerro pertenecientes al circuito C15 que se normaliza el esquema del circuito C15: sus clientes vuelven a recibir el s"
- },
  "119898": {
   "fecha": "2026-12-06T04:55:56+00:00",
   "tipo_llm": "afectacion",
@@ -1815,5 +1797,14 @@
    "A1470"
   ],
   "extracto": "‼️Consumidores del municipio Arroyo Naranjo, por disparo del circuito por posible avería se afecta el servicio eléctrico a partir de las 4:33 PM en el siguiente"
+ },
+ "123078": {
+  "fecha": "2026-12-12T21:03:06+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "2075"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por la avería por puente partido pertenecientes al circuito 2075 a partir de las 5:02 PM✅"
  }
 }

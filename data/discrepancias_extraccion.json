@@ -1760,5 +1760,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1008 a partir de las 1:32 PM✅"
+ },
+ "123012": {
+  "fecha": "2026-12-12T18:02:08+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1008"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1008 a partir de las 2:00 PM✅"
  }
 }

@@ -1,14 +1,4 @@
 {
- "119695": {
-  "fecha": "2026-12-05T19:16:00+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A425",
-   "GC7"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:14 PM se afectan 83 MW distribuidos en 33 circuitos de distribución. A continuación, s"
- },
  "119703": {
   "fecha": "2026-12-05T19:40:13+00:00",
   "tipo_llm": "otro",
@@ -1787,5 +1777,16 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito por posible avería pertenecientes al circuito A1008 a partir de las 2:42 P"
+ },
+ "123037": {
+  "fecha": "2026-12-12T19:15:29+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 3:15PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P322: Alrededores"
  }
 }

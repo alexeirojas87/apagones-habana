@@ -1,24 +1,4 @@
 {
- "119458": {
-  "fecha": "2026-12-05T04:59:59+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 12:56 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta"
- },
- "119446": {
-  "fecha": "2026-12-05T04:37:36+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📉Restablecido el servicio eléctrico a los clientes por Disparo Automático por Frecuencia (DAF) a partir de las 12:36 AM en los siguientes circuitos: 👉A1219; A1"
- },
  "119468": {
   "fecha": "2026-12-05T05:26:58+00:00",
   "tipo_llm": "restablecimiento",
@@ -1647,5 +1627,25 @@
   ],
   "solo_regex": [],
   "extracto": "📌👷‍♂️Consumidores del municipio, a partir de las 11:48por TRABAJOS OPERATIVOS se restablece el servicio eléctrico en el siguiente circuito: 👉(A1218/ A1223): Cua"
+ },
+ "122750": {
+  "fecha": "2026-12-12T04:35:21+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 12:34 AM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325: Alrededores "
+ },
+ "122749": {
+  "fecha": "2026-12-12T04:35:06+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 12:32 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): A"
  }
 }

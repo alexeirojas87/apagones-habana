@@ -1628,5 +1628,24 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 11:30 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP9: Alrededores de calles Águi"
+ },
+ "122742": {
+  "fecha": "2026-12-12T04:28:35+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 12:24 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉1242:Cuadrante de Avenida 25 desde "
+ },
+ "122728": {
+  "fecha": "2026-12-12T04:14:06+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "📌👷‍♂️Consumidores del municipio, a partir de las 11:48por TRABAJOS OPERATIVOS se restablece el servicio eléctrico en el siguiente circuito: 👉(A1218/ A1223): Cua"
  }
 }

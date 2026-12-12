@@ -1,13 +1,4 @@
 {
- "119339": {
-  "fecha": "2026-12-04T23:43:30+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "PG970"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔📣 Consumidores del municipio Arroyo Naranjo, de manera temporal se encuentra transferida la carga de los Hospitales Julio Trigo y Ángel Arturo Aballí al circui"
- },
  "119361": {
   "fecha": "2026-12-05T00:27:34+00:00",
   "tipo_llm": "restablecimiento",

@@ -1659,5 +1659,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Reiteramos a la población que a partir de las 05:30 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉SF583: Reparto El Roble. Cuadran"
+ },
+ "122850": {
+  "fecha": "2026-12-12T11:05:42+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [],
+  "solo_regex": [
+   "A1219"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 07:04 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉1175: Calle 82 "
  }
 }

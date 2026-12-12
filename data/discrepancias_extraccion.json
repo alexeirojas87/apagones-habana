@@ -1788,5 +1788,32 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos A1006 y A1007 a partir de las 4:27PM✅"
+ },
+ "123075": {
+  "fecha": "2026-12-12T20:43:34+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L315"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito por posible avería pertenecientes al circuito L315 a partir de las 4:43 PM"
+ },
+ "123074": {
+  "fecha": "2026-12-12T20:42:31+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "2205"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos en las líneas pertenecientes al circuito 2205 a partir de las 4:41 PM✅"
+ },
+ "123073": {
+  "fecha": "2026-12-12T20:35:47+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [],
+  "solo_regex": [
+   "A1470"
+  ],
+  "extracto": "‼️Consumidores del municipio Arroyo Naranjo, por disparo del circuito por posible avería se afecta el servicio eléctrico a partir de las 4:33 PM en el siguiente"
  }
 }

@@ -1,13 +1,4 @@
 {
- "119437": {
-  "fecha": "2026-12-05T03:57:07+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "L323"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito L323 a partir de las 11:54 PM✅"
- },
  "119458": {
   "fecha": "2026-12-05T04:59:59+00:00",
   "tipo_llm": "restablecimiento",
@@ -1628,5 +1619,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Consumidores del Municipio Arroyo Naranjo ,a partir de las 8:00 pm se encuentran afectados por una avería primaria en el siguiente reparto perteneciente al ci"
+ },
+ "122723": {
+  "fecha": "2026-12-12T03:31:36+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP10"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 11:30 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP9: Alrededores de calles Águi"
  }
 }

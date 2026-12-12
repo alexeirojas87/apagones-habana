@@ -1,32 +1,4 @@
 {
- "119361": {
-  "fecha": "2026-12-05T00:27:34+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "PG970"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito PG970 a partir de las 8:26 PM✅"
- },
- "119360": {
-  "fecha": "2026-12-05T00:19:10+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1006",
-   "A1007"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito por sobrecarga pertenecientes a los circuitos A1006 y A1007 a partir de la"
- },
- "119355": {
-  "fecha": "2026-12-05T00:10:18+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "PG970"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico y aislada la zona a los clientes pertenecientes al circuito PG970 a partir de las 8:07 PM (queda afectado desde Oriente a Ca"
- },
  "119371": {
   "fecha": "2026-12-05T01:20:08+00:00",
   "tipo_llm": "afectacion",
@@ -1683,5 +1655,16 @@
   ],
   "solo_regex": [],
   "extracto": "🔔📣Informamos a los clientes del municipio Habana del Este pertenecientes al circuito AL53 que se normaliza el esquema del circuito AL53: sus clientes vuelven a "
+ },
+ "122666": {
+  "fecha": "2026-12-12T00:23:07+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 8:21 PM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta,"
  }
 }

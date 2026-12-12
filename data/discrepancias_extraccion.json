@@ -1778,5 +1778,15 @@
    "OP325"
   ],
   "extracto": "🚨📣Informamos a la población que a partir de las 3:15PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P322: Alrededores"
+ },
+ "123068": {
+  "fecha": "2026-12-12T20:28:49+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1006",
+   "A1007"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos A1006 y A1007 a partir de las 4:27PM✅"
  }
 }

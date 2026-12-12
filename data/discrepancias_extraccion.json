@@ -1638,5 +1638,16 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 12:32 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): A"
+ },
+ "122807": {
+  "fecha": "2026-12-12T08:49:47+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 04:49 AM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta"
  }
 }

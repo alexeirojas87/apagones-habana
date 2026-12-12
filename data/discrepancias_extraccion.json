@@ -1666,5 +1666,14 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 8:21 PM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta,"
+ },
+ "122669": {
+  "fecha": "2026-12-12T00:32:54+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "A845"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Consumidores del Municipio Arroyo Naranjo ,a partir de las 8:00 pm se encuentran afectados por una avería primaria en el siguiente reparto perteneciente al ci"
  }
 }

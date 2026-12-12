@@ -1806,5 +1806,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por la avería por puente partido pertenecientes al circuito 2075 a partir de las 5:02 PM✅"
+ },
+ "123097": {
+  "fecha": "2026-12-12T21:38:36+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "PG970"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔📣 Consumidores del municipio Arroyo Naranjo, de manera temporal se encuentra transferida la carga de los Hospitales Julio Trigo y Ángel Arturo Aballí al circui"
  }
 }

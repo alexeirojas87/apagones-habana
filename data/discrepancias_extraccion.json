@@ -1,13 +1,4 @@
 {
- "120189": {
-  "fecha": "2026-12-06T20:08:29+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "1247"
-  ],
-  "solo_regex": [],
-  "extracto": "📣🚨Consumidores del municipio Playa , a partir de las 4:06 PM por Avería Primaria se encuentra afectado una parte del siguiente circuito: 👉1247(1160): Calle 28 d"
- },
  "120213": {
   "fecha": "2026-12-06T21:30:33+00:00",
   "tipo_llm": "afectacion",
@@ -1848,5 +1839,16 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:15 PM se afectan 141 MW distribuidos en 59 circuitos de distribución. A continuación, "
+ },
+ "123464": {
+  "fecha": "2026-12-13T20:29:22+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 4:28 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P322: Alrededore"
  }
 }

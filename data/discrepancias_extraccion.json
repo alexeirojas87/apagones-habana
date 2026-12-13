@@ -1907,5 +1907,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅Concluida la Vía Libre y restablecido el servicio eléctrico a los clientes pertenecientes al circuito PG970 y A1470 a partir de las 8:42 PM✅"
+ },
+ "123157": {
+  "fecha": "2026-12-13T01:05:50+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A1380",
+   "A980"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:02 PM se afectan 313 MW distribuidos en 129 circuitos de distribución. A continuación,"
  }
 }

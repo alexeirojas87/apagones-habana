@@ -1,22 +1,4 @@
 {
- "120213": {
-  "fecha": "2026-12-06T21:30:33+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "PZ13"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 5:27 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PZ7: Cuadrante d"
- },
- "120206": {
-  "fecha": "2026-12-06T21:21:24+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "1247"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 5:19 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉L316: Alrededore"
- },
  "120234": {
   "fecha": "2026-12-06T22:04:57+00:00",
   "tipo_llm": "restablecimiento",

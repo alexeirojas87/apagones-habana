@@ -1,13 +1,4 @@
 {
- "120099": {
-  "fecha": "2026-12-06T14:18:45+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "PZ13"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 10:13 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PZ7: Cuadrante "
- },
  "120126": {
   "fecha": "2026-12-06T17:17:03+00:00",
   "tipo_llm": "restablecimiento",

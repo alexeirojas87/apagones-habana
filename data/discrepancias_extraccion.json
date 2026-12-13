@@ -1,13 +1,4 @@
 {
- "120234": {
-  "fecha": "2026-12-06T22:04:57+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "1160"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Consumidores del municipio Marianao, a partir de la 6:03 PM quedó restablecido el servicio eléctrico afectado por avería primaria en el siguiente circuito comp"
- },
  "120243": {
   "fecha": "2026-12-06T22:41:24+00:00",
   "tipo_llm": "afectacion",

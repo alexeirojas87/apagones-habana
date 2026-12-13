@@ -1,23 +1,4 @@
 {
- "120170": {
-  "fecha": "2026-12-06T19:03:58+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "1175",
-   "1246",
-   "A820",
-   "A960",
-   "AL56",
-   "C8",
-   "D1055",
-   "D836",
-   "MB910",
-   "OP408",
-   "PZ24"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:01 PM se afectan 127 MW distribuidos en 52 circuitos de distribución. A continuación, "
- },
  "120189": {
   "fecha": "2026-12-06T20:08:29+00:00",
   "tipo_llm": "averia",
@@ -1858,5 +1839,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 2:30 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉A1219(A1218): Avenida 25 desde 14"
+ },
+ "123433": {
+  "fecha": "2026-12-13T19:17:52+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A980"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:15 PM se afectan 141 MW distribuidos en 59 circuitos de distribución. A continuación, "
  }
 }

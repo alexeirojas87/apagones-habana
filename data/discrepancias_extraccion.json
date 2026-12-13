@@ -1,13 +1,4 @@
 {
- "120050": {
-  "fecha": "2026-12-06T12:43:57+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "PZ5"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 8:40 AM, se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P322: Alrededor"
- },
  "120087": {
   "fecha": "2026-12-06T13:58:43+00:00",
   "tipo_llm": "averia",

@@ -1,13 +1,4 @@
 {
- "120087": {
-  "fecha": "2026-12-06T13:58:43+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "SR830"
-  ],
-  "solo_regex": [],
-  "extracto": "⚡️🚨Consumidores del municipio 10 de octubre, se detectó una AVERÍA SECUNDARIA por TRANSFORMADOR DAÑADO en la siguiente dirección: 👉Princesa/San Luis y Delicias,"
- },
  "120099": {
   "fecha": "2026-12-06T14:18:45+00:00",
   "tipo_llm": "deficit",

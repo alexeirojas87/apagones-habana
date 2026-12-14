@@ -1715,5 +1715,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 10:33 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉A1219(A1218): Avenida 25 desde 1"
+ },
+ "123666": {
+  "fecha": "2026-12-14T12:14:21+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "MB920"
+  ],
+  "solo_regex": [],
+  "extracto": "📣🛑Consumidores del municipio Habana del Este , se localizó una AVERÍA PRIMARIA que afecta el servicio en una parte del circuito MB920: 👉 Calle 3ra desde 4ta has"
  }
 }

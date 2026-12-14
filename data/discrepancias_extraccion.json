@@ -1880,5 +1880,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 3:29 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉Pz9: Timba, call"
+ },
+ "123972": {
+  "fecha": "2026-12-14T20:04:03+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 4:03 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Av"
  }
 }

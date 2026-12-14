@@ -1,15 +1,4 @@
 {
- "120698": {
-  "fecha": "2026-12-07T22:22:06+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "1430"
-  ],
-  "solo_regex": [
-   "A1430"
-  ],
-  "extracto": "🚨📣Informamos a la población que a partir de las 6:17 PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉D640: La Concepc"
- },
  "120730": {
   "fecha": "2026-12-07T23:55:27+00:00",
   "tipo_llm": "restablecimiento",
@@ -1957,5 +1946,33 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 5: 27 PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉Pz14: Calles 14"
+ },
+ "124083": {
+  "fecha": "2026-12-14T22:18:45+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "GC14"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 6:16 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉GC13: Mambí, Gar"
+ },
+ "124082": {
+  "fecha": "2026-12-14T22:18:35+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A425"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:17 PM se afectan 270 MW distribuidos en 107 circuitos de distribución. A continuación,"
+ },
+ "124073": {
+  "fecha": "2026-12-14T22:09:13+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG313",
+   "SG315"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a partir de las 6:07 PM a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 .✅"
  }
 }

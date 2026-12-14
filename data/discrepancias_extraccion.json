@@ -1,13 +1,4 @@
 {
- "120455": {
-  "fecha": "2026-12-07T13:26:42+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A820"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨Consumidores del municipio Boyeros, a partir de las 9:21 am se encuentran afectados por Vía libre de emergencia por poda los siguientes repartos pertenecientes"
- },
  "120461": {
   "fecha": "2026-12-07T13:56:13+00:00",
   "tipo_llm": "afectacion",
@@ -1724,5 +1715,23 @@
   ],
   "solo_regex": [],
   "extracto": "📣🛑Consumidores del municipio Habana del Este , se localizó una AVERÍA PRIMARIA que afecta el servicio en una parte del circuito MB920: 👉 Calle 3ra desde 4ta has"
+ },
+ "123694": {
+  "fecha": "2026-12-14T13:26:42+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PZ9"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 9:23 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉PZ1: Cuadrantes calle Línea hasta"
+ },
+ "123687": {
+  "fecha": "2026-12-14T13:10:54+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 09:10 AM se afecta el servicio eléctrico por déficit de generación en el siguiente circuito: 👉A1223(A1218): Cuad"
  }
 }

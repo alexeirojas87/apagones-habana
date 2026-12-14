@@ -1,14 +1,4 @@
 {
- "120580": {
-  "fecha": "2026-12-07T18:01:22+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "CPP10",
-   "CPP9"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 2:00 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP 9: Alrededor"
- },
  "120592": {
   "fecha": "2026-12-07T18:39:41+00:00",
   "tipo_llm": "restablecimiento",
@@ -1729,5 +1719,51 @@
   ],
   "solo_regex": [],
   "extracto": "‼️Consumidores del municipio Habana del Este, a partir de las 12:56 PM, por disparo del circuito se afecta el servicio eléctrico en el siguiente circuito: 👉AL52"
+ },
+ "123858": {
+  "fecha": "2026-12-14T17:58:07+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1470"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio Arroyo Naranjo, por disparo del circuito en la subestación se afecta el servicio eléctrico en los siguientes circuitos: 👉PG940: Rep"
+ },
+ "123857": {
+  "fecha": "2026-12-14T17:57:50+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [],
+  "solo_regex": [
+   "A1218"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 1:52 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉L315: Avenida 21 desde calle 84 h"
+ },
+ "123853": {
+  "fecha": "2026-12-14T17:53:57+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "H343"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes de San Miguel del Padrón partir de las 1:51 PM afectados por disparo del circuito pertenecientes al circuito "
+ },
+ "123846": {
+  "fecha": "2026-12-14T17:45:42+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG313",
+   "SG315"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a partir de las 1:44 PM a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 .✅"
+ },
+ "123832": {
+  "fecha": "2026-12-14T17:34:03+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "GC18"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio Habana del Este , a partir de la 1:30 PM, por disparo del circuito se afecta el servicio eléctrico en el siguiente circuito: 👉GC 18"
  }
 }

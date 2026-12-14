@@ -1,13 +1,4 @@
 {
- "120592": {
-  "fecha": "2026-12-07T18:39:41+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "300"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Consumidores de los municipios Lisa, a partir de las 02:10 PM, quedó restablecida la Avería Primaria que afectaba el servicio eléctrico en la siguiente: 👉300 /"
- },
  "120643": {
   "fecha": "2026-12-07T20:01:28+00:00",
   "tipo_llm": "deficit",
@@ -1821,5 +1812,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a partir de las 2:05 PM a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 .✅"
+ },
+ "123904": {
+  "fecha": "2026-12-14T18:36:07+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG313",
+   "SG315"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a partir de las 2:35 PM a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 .✅"
  }
 }

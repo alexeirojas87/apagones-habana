@@ -1765,5 +1765,61 @@
   ],
   "solo_regex": [],
   "extracto": "‼️Consumidores del municipio Habana del Este , a partir de la 1:30 PM, por disparo del circuito se afecta el servicio eléctrico en el siguiente circuito: 👉GC 18"
+ },
+ "123895": {
+  "fecha": "2026-12-14T18:27:22+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "🟢✅Consumidores de los municipios Playa, a partir de las 02:25 PM, queda restablecido el servicio eléctrico que se afectaba por disparo del circuito : 👉A1218(A12"
+ },
+ "123894": {
+  "fecha": "2026-12-14T18:26:46+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🟢✅Consumidores de los municipios Playa, a partir de las 02:25 PM, queda restablecido el servicio eléctrico que se afectaba por disparo del circuito : 👉A1219(A12"
+ },
+ "123893": {
+  "fecha": "2026-12-14T18:24:42+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨⚡️Consumidores del municipio Playa, a partir de las 2:22 pm se encuentra el CIRCUITO DISPARAD afectando el siguiente circuito: 👉A1218(A1223): Avenida 25 desde "
+ },
+ "123887": {
+  "fecha": "2026-12-14T18:18:50+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG313",
+   "SG315"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a partir de las 2:17 PM a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 .✅"
+ },
+ "123881": {
+  "fecha": "2026-12-14T18:12:08+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨⚡️Consumidores del municipio Playa, a partir de las 2:11 pm se encuentra el CIRCUITO DISPARADO por posible AVERÍA afectando el siguiente circuito: 👉A1219(A1218"
+ },
+ "123871": {
+  "fecha": "2026-12-14T18:06:46+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG313",
+   "SG315"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a partir de las 2:05 PM a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 .✅"
  }
 }

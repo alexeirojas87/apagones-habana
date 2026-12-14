@@ -1,26 +1,4 @@
 {
- "120544": {
-  "fecha": "2026-12-07T16:14:16+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P322"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 12:10 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉P314: Alrededores de calles Xifr"
- },
- "120536": {
-  "fecha": "2026-12-07T16:06:23+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P324",
-   "P325",
-   "P327"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 12:02 PM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325 "
- },
  "120557": {
   "fecha": "2026-12-07T16:47:55+00:00",
   "tipo_llm": "averia",
@@ -1722,5 +1700,25 @@
   ],
   "solo_regex": [],
   "extracto": "🔴⚡️Consumidores del municipio Centro Habana, a partir de las 10:42 AM, por TRABAJOS OPERATIVOS se afecta el servicio eléctrico en los siguientes circuitos y una"
+ },
+ "123781": {
+  "fecha": "2026-12-14T16:26:46+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG313",
+   "SG315"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a partir de las 12:24 PM a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 .✅"
+ },
+ "123776": {
+  "fecha": "2026-12-14T16:21:37+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP9",
+   "OP404"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores de los municipios Centro Habana y Habana Vieja , a partir de las 12.21 PM quedó restablecido el servicio eléctrico afectado por TRABAJOS OPERATIVO"
  }
 }

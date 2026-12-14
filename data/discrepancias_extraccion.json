@@ -1,13 +1,4 @@
 {
- "120663": {
-  "fecha": "2026-12-07T21:18:40+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "OP319"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔📣Informamos a los clientes del municipio Centro Habana pertenecientes al circuito OP319 que se normaliza el esquema del circuito OP319: sus clientes vuelven a "
- },
  "120698": {
   "fecha": "2026-12-07T22:22:06+00:00",
   "tipo_llm": "afectacion",
@@ -1920,5 +1911,14 @@
   ],
   "solo_regex": [],
   "extracto": "🟢✅Consumidores de los municipios Playa, a partir de las 04:34 PM, queda restablecido el servicio eléctrico que se afectaba por disparo del circuito : 👉A1218(A12"
+ },
+ "124023": {
+  "fecha": "2026-12-14T21:22:35+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores del municipio Lisa, a partir de las 5:17 PM quedó restablecido el servicio eléctrico que se afectaba por disparo del circuito por posible averia :"
  }
 }

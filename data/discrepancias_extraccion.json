@@ -1,24 +1,4 @@
 {
- "121065": {
-  "fecha": "2026-12-08T18:05:30+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🚨📣Informamos a la población que a partir de las 2:05 PM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325: Alrededores d"
- },
- "121063": {
-  "fecha": "2026-12-08T18:04:27+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SG316"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Concluida la Vía Libre y restablecido el servicio eléctrico a los clientes pertenecientes al circuito SG316 (reparto Sierra Maestra) a partir de las 2:02 PM✅"
- },
  "121105": {
   "fecha": "2026-12-08T19:30:04+00:00",
   "tipo_llm": "restablecimiento",

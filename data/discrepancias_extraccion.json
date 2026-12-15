@@ -26,16 +26,6 @@
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por la vía libre en el A1218, a partir de las 3:04PM✅"
  },
- "121083": {
-  "fecha": "2026-12-08T18:53:33+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "D860",
-   "D870"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados pertenecientes a los circuitos D860 y D870 a partir de las 2:45 PM ✅"
- },
  "121115": {
   "fecha": "2026-12-08T19:54:51+00:00",
   "tipo_llm": "restablecimiento",
@@ -1937,5 +1927,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 01:19 PM se afectan 139 MW distribuidos en 53 circuitos de distribución. A continuación, "
+ },
+ "124495": {
+  "fecha": "2026-12-15T18:36:31+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨‼️Consumidores del municipio Playa, a partir de las 02:20 PM se afecto el servicio eléctrico por disparo del circuito por POSIBLE AVERÌA en los siguientes circ"
  }
 }

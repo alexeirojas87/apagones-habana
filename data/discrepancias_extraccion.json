@@ -1,35 +1,4 @@
 {
- "120730": {
-  "fecha": "2026-12-07T23:55:27+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 07:36 PM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta"
- },
- "120727": {
-  "fecha": "2026-12-07T23:49:48+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1470",
-   "D1100"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Consumidores del municipio Arroyo Naranjo, a partir de las 7:47 PM quedó restablecido el servicio eléctrico afectado por disparo en los siguientes circuitos: 👉"
- },
- "120723": {
-  "fecha": "2026-12-07T23:37:50+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1470",
-   "D1100"
-  ],
-  "solo_regex": [],
-  "extracto": "‼️Consumidores del municipio Arroyo Naranjo, a partir de las 9:28 PM, por disparo del circuito se afecta el servicio eléctrico en los siguientes circuitos: 👉PG9"
- },
  "120762": {
   "fecha": "2026-12-08T02:28:59+00:00",
   "tipo_llm": "afectacion",
@@ -2002,5 +1971,16 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a las 6:55 PM a los clientes de San Miguel del Padrón afectados por Trabajos Operativos en el siguiente circuito H442 .✅"
+ },
+ "124125": {
+  "fecha": "2026-12-14T23:42:22+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 7:37 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PZ13: Zapata des"
  }
 }

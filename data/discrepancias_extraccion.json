@@ -1,22 +1,4 @@
 {
- "121115": {
-  "fecha": "2026-12-08T19:54:51+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1547"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico afectado por disparo del circuito a los clientes pertenecientes al circuito A1547 a partir de las 3:50 PM✅"
- },
- "121110": {
-  "fecha": "2026-12-08T19:44:30+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SF584"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito SF584 a partir de las 3:43 PM ✅"
- },
  "121116": {
   "fecha": "2026-12-08T20:03:16+00:00",
   "tipo_llm": "restablecimiento",

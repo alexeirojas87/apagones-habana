@@ -2025,5 +2025,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:02 AM se afectan 230 MW distribuidos en 97 circuitos de distribución. A continuación, "
+ },
+ "124155": {
+  "fecha": "2026-12-15T01:14:08+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A425"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:13 PM se afectan 279 MW distribuidos en 110 circuitos de distribución. A continuación,"
  }
 }

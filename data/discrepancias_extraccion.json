@@ -1,13 +1,4 @@
 {
- "120859": {
-  "fecha": "2026-12-08T10:03:52+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "C8"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:02 AM se afectan 285 MW distribuidos en 135 circuitos de distribución. A continuación,"
- },
  "120877": {
   "fecha": "2026-12-08T11:07:29+00:00",
   "tipo_llm": "restablecimiento",
@@ -2023,5 +2014,16 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:13 PM se afectan 279 MW distribuidos en 110 circuitos de distribución. A continuación,"
+ },
+ "124275": {
+  "fecha": "2026-12-15T10:14:40+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 6:09 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉P325: Alrededores de calles Infan"
  }
 }

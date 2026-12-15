@@ -1,13 +1,4 @@
 {
- "121116": {
-  "fecha": "2026-12-08T20:03:16+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "1245"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico afectado por trabajos operativos a los clientes pertenecientes al circuito 1245 a partir de las 4:00 PM✅"
- },
  "121147": {
   "fecha": "2026-12-08T21:25:34+00:00",
   "tipo_llm": "restablecimiento",

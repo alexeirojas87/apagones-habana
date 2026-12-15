@@ -1982,5 +1982,27 @@
    "OP325"
   ],
   "extracto": "🚨📣Informamos a la población que a partir de las 7:37 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PZ13: Zapata des"
+ },
+ "124150": {
+  "fecha": "2026-12-15T01:07:45+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 9:04 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉P325: Alrededores de calles Infan"
+ },
+ "124145": {
+  "fecha": "2026-12-15T01:04:40+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP17",
+   "CPP19",
+   "CPP20"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 9:00 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉OP307(CPP17, CPP19): Habana Vieja"
  }
 }

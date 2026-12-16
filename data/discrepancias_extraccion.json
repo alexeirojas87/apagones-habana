@@ -1896,5 +1896,24 @@
   ],
   "solo_regex": [],
   "extracto": "🚧👷‍♂️Informamos a los clientes del municipio Playa pertenecientes al circuito 1160, que a partir de las 12:56 AM se ha transferido temporalmente la carga al cir"
+ },
+ "124837": {
+  "fecha": "2026-12-16T07:17:33+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [],
+  "solo_regex": [
+   "D1055"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 03:15 AM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉MB910/D1055: Justi"
+ },
+ "124835": {
+  "fecha": "2026-12-16T07:13:47+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "D1050",
+   "MB930"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:11 AM se afectan 150 MW distribuidos en 67 circuitos de distribución. A continuación, "
  }
 }

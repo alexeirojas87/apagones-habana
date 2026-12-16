@@ -1943,5 +1943,42 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito SG313 a partir de las 9:58 AM✅"
+ },
+ "125009": {
+  "fecha": "2026-12-16T14:29:28+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218",
+   "A1219"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 10:27AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉(A1219/A1218): A"
+ },
+ "125006": {
+  "fecha": "2026-12-16T14:26:23+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A815"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A815 a partir de las 10:26 AM✅"
+ },
+ "125004": {
+  "fecha": "2026-12-16T14:19:09+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1247"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito 1247 a partir de las 10:17AM✅"
+ },
+ "124999": {
+  "fecha": "2026-12-16T14:07:02+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SF583"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito SF583 a partir de las 10:01AM✅"
  }
 }

@@ -1,15 +1,4 @@
 {
- "121597": {
-  "fecha": "2026-12-09T23:28:17+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "1242",
-   "1244",
-   "L316"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico y concluida la Vía Libre que afectaba los circuitos 1242 / L316 / 1244✅"
- },
  "121628": {
   "fecha": "2026-12-10T01:30:41+00:00",
   "tipo_llm": "deficit",

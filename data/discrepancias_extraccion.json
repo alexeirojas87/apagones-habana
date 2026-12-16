@@ -1,15 +1,4 @@
 {
- "121576": {
-  "fecha": "2026-12-09T21:58:34+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🚨📣Informamos a la población que a partir de las 5:57 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P325: Alrededore"
- },
  "121597": {
   "fecha": "2026-12-09T23:28:17+00:00",
   "tipo_llm": "restablecimiento",
@@ -2121,5 +2110,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨‼️Consumidores del municipio Cerro, a partir de las 5:18 PM se afectó el servicio eléctrico por avería secundaria por transformador dañado en la siguiente dire"
+ },
+ "125182": {
+  "fecha": "2026-12-16T21:49:33+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1008"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1008 a partir de las 5:19 PM✅"
  }
 }

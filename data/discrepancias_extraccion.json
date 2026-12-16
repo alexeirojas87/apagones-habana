@@ -1,22 +1,4 @@
 {
- "121228": {
-  "fecha": "2026-12-09T05:30:17+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A980"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos pertenecientes al circuito A980 a partir de las 1:27 AM ✅"
- },
- "121227": {
-  "fecha": "2026-12-09T05:28:35+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "CPP10"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 1:27 am queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP9: Alrededores de calles Águil"
- },
  "121268": {
   "fecha": "2026-12-09T09:31:56+00:00",
   "tipo_llm": "deficit",
@@ -1905,5 +1887,14 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 11:57 PM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta"
+ },
+ "124799": {
+  "fecha": "2026-12-16T05:16:16+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "1247"
+  ],
+  "solo_regex": [],
+  "extracto": "🚧👷‍♂️Informamos a los clientes del municipio Playa pertenecientes al circuito 1160, que a partir de las 12:56 AM se ha transferido temporalmente la carga al cir"
  }
 }

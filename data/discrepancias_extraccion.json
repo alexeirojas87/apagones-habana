@@ -1907,5 +1907,23 @@
    "S514"
   ],
   "extracto": "🚨📣Informamos a la población que a partir de las 08:14 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A490/S514: Calz"
+ },
+ "124950": {
+  "fecha": "2026-12-16T12:50:09+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 8:49AM queda restablecido el servicio eléctrico en el siguiente circuito: 👉A1219(A1218): Avenida 25 desde 146 y "
+ },
+ "124938": {
+  "fecha": "2026-12-16T12:36:17+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG313"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito por posible avería pertenecientes al circuito SG313 a partir de las 8:00 A"
  }
 }

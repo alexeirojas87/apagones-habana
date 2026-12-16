@@ -2047,5 +2047,32 @@
   ],
   "solo_regex": [],
   "extracto": "🚨Consumidores del municipio Boyeros, se ha localizado avería secundaria por transformador dañado a partir de las 12:54 PM afectando el servicio eléctrico en cal"
+ },
+ "125078": {
+  "fecha": "2026-12-16T17:29:05+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "PZ2"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨‼️Consumidores del municipio Plaza, a partir de las 1:27 PM se afecto el servicio eléctrico por avería secundaria por transformador dañado en la siguiente dire"
+ },
+ "125077": {
+  "fecha": "2026-12-16T17:26:07+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A815"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A815 a partir de las 1:24 PM✅"
+ },
+ "125074": {
+  "fecha": "2026-12-16T17:20:57+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1008"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Reparada la avería primaria y restablecido el servicio eléctrico en el circuito A1008 a partir de las 1:18 PM✅"
  }
 }

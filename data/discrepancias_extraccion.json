@@ -2112,5 +2112,14 @@
   ],
   "solo_regex": [],
   "extracto": "‼️Consumidores del municipio Playa, a partir de las 4:04PM se afecta el servicio eléctrico por manipulaciones en las líneas en el siguiente circuito: 👉(1244 /12"
+ },
+ "125168": {
+  "fecha": "2026-12-16T21:21:02+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "C10"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨‼️Consumidores del municipio Cerro, a partir de las 5:18 PM se afectó el servicio eléctrico por avería secundaria por transformador dañado en la siguiente dire"
  }
 }

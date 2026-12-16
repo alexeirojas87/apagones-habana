@@ -1989,5 +1989,36 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito SG315 a partir de las 10:36 AM✅"
+ },
+ "125038": {
+  "fecha": "2026-12-16T15:48:05+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1217"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1217 a partir de las 11:47AM✅"
+ },
+ "125036": {
+  "fecha": "2026-12-16T15:43:34+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 11:41 AM quedó restablecido el servicio eléctrico afectado por mantenimiento en la"
+ },
+ "125031": {
+  "fecha": "2026-12-16T15:30:59+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🔴⚡️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 11:28 AM, por Mantenimiento en las lineas se afecta el servicio eléctrico en el "
  }
 }

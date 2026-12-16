@@ -1898,5 +1898,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:02 AM se afectan 141 MW distribuidos en 60 circuitos de distribución. A continuación, "
+ },
+ "124936": {
+  "fecha": "2026-12-16T12:15:12+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [],
+  "solo_regex": [
+   "S514"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 08:14 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A490/S514: Calz"
  }
 }

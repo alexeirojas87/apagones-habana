@@ -2083,5 +2083,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅Reparada la avería primaria y restablecido el servicio eléctrico en el circuito A1008 a partir de las 2:03 PM✅"
+ },
+ "125116": {
+  "fecha": "2026-12-16T19:35:48+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 3:34PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Ave"
  }
 }

@@ -1925,5 +1925,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito por posible avería pertenecientes al circuito SG313 a partir de las 8:00 A"
+ },
+ "124974": {
+  "fecha": "2026-12-16T13:25:36+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG313"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito SG313 a partir de las 9:24 AM✅"
  }
 }

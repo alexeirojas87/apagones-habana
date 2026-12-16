@@ -1868,5 +1868,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:14 PM se afectan 249 MW distribuidos en 101 circuitos de distribución. A continuación,"
+ },
+ "124707": {
+  "fecha": "2026-12-16T00:45:33+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🟢✅Consumidores de los municipios Playa, a partir de las 08:43 PM, queda restablecido el servicio eléctrico que se afectaba por disparo del circuito por POSIBLE "
  }
 }

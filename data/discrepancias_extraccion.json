@@ -1,14 +1,4 @@
 {
- "121876": {
-  "fecha": "2026-12-10T16:04:50+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "C8",
-   "OP408"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por Disparo del Circuito pertenecientes a los circuitos: OP408 / C8 .✅"
- },
  "121918": {
   "fecha": "2026-12-10T17:50:46+00:00",
   "tipo_llm": "restablecimiento",
@@ -2265,5 +2255,14 @@
    "OP325"
   ],
   "extracto": "🔴⚡️Consumidores del municipio Cerro, a partir de las 11:40 AM, por trabajos de mantenimiento se afecta el servicio eléctrico en el siguiente circuito completo: "
+ },
+ "125517": {
+  "fecha": "2026-12-17T16:06:50+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅ Consumidores del municipio Playa , a partir de las 12:05 PM quedó restablecido el servicio eléctrico afectado por disparo del circuito en : 👉A1219(A1218): Ave"
  }
 }

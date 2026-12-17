@@ -2162,5 +2162,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Reparada la avería primaria y restablecido el servicio eléctrico en el circuito M2044 a partir de las 10:00 PM✅"
+ },
+ "125293": {
+  "fecha": "2026-12-17T03:27:08+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SF583"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Reparada la avería primaria y restablecido el servicio eléctrico en el circuito SF583 a partir de las 11:24PM✅"
+ },
+ "125286": {
+  "fecha": "2026-12-17T03:10:59+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PZ1"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito PZ1 a partir de las 11:07PM✅"
  }
 }

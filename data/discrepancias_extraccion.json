@@ -1,15 +1,4 @@
 {
- "121990": {
-  "fecha": "2026-12-10T21:26:59+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🔴⚡️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 5:22 PM, por TRABAJOS OPERATIVOS se afecta el servicio eléctrico en los siguient"
- },
  "122019": {
   "fecha": "2026-12-10T21:53:03+00:00",
   "tipo_llm": "averia",
@@ -2246,5 +2235,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 3:00 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1217: Reparto V"
+ },
+ "125647": {
+  "fecha": "2026-12-17T21:22:26+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "2205"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico ,a partir de las 5:19 PM ,a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito 2205 ✅"
  }
 }

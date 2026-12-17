@@ -1,35 +1,4 @@
 {
- "121918": {
-  "fecha": "2026-12-10T17:50:46+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de la 1:48 PM quedó restablecido el servicio eléctrico afectado por TRABAJOS OPERATIVOS e"
- },
- "121917": {
-  "fecha": "2026-12-10T17:48:44+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "NET10"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📉Restablecido el servicio eléctrico a los clientes por Disparo Automático por Frecuencia (DAF) en el siguiente circuito: 👉 NET 10✅📉"
- },
- "121910": {
-  "fecha": "2026-12-10T17:37:59+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🔴⚡️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de la 1:35 PM, por TRABAJOS OPERATIVOS se afecta el servicio eléctrico en el siguiente "
- },
  "121933": {
   "fecha": "2026-12-10T18:20:44+00:00",
   "tipo_llm": "afectacion",

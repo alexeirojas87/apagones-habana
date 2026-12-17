@@ -1,13 +1,4 @@
 {
- "121988": {
-  "fecha": "2026-12-10T20:57:52+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1695"
-  ],
-  "solo_regex": [],
-  "extracto": "🟢✔️Consumidores del municipio Arroyo Naranjo, queda reparada la AVERÍA SECUNDARIA por TRANSFORMADOR DAÑADO que afectaba las siguientes direcciones: 👉4ta/Rosales"
- },
  "121990": {
   "fecha": "2026-12-10T21:26:59+00:00",
   "tipo_llm": "afectacion",

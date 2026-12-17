@@ -2117,5 +2117,15 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:21 PM se afectan 300 MW distribuidos en 125 circuitos de distribución. A continuación,"
+ },
+ "125234": {
+  "fecha": "2026-12-17T00:03:41+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "D632",
+   "D633"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes a los circuitos D632 y D633 a partir de las 8:02 PM✅"
  }
 }

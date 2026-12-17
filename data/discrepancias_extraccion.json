@@ -2201,5 +2201,27 @@
   ],
   "solo_regex": [],
   "extracto": "✅ Consumidores del municipio Playa , a partir de las 12:05 PM quedó restablecido el servicio eléctrico afectado por disparo del circuito en : 👉A1219(A1218): Ave"
+ },
+ "125590": {
+  "fecha": "2026-12-17T18:38:43+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🔴⚡️Consumidores del municipio Cerro, a partir de las 2:37 PM, por trabajos de manipulación en las líneas se afecta el servicio eléctrico en el siguiente circuit"
+ },
+ "125588": {
+  "fecha": "2026-12-17T18:37:41+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "S514"
+  ],
+  "solo_regex": [
+   "A490"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 2:36 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉A490(S514): Reparto Diezmero, Veracr"
  }
 }

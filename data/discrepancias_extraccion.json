@@ -2243,5 +2243,27 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 10:59 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉(A1218/A1223): Repartos Los Avionci"
+ },
+ "125514": {
+  "fecha": "2026-12-17T15:48:45+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅Consumidores del municipio Cerro, a partir de las 11:48 AM quedó restablecido el servicio eléctrico afectado por trabajos de mantenimiento en el siguiente circ"
+ },
+ "125511": {
+  "fecha": "2026-12-17T15:40:15+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🔴⚡️Consumidores del municipio Cerro, a partir de las 11:40 AM, por trabajos de mantenimiento se afecta el servicio eléctrico en el siguiente circuito completo: "
  }
 }

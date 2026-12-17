@@ -2223,5 +2223,46 @@
    "A490"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 2:36 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉A490(S514): Reparto Diezmero, Veracr"
+ },
+ "125614": {
+  "fecha": "2026-12-17T19:19:25+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 3:18 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P322: Alrededore"
+ },
+ "125608": {
+  "fecha": "2026-12-17T19:08:37+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 3:08 PM, se afecta el servicio eléctrico por déficit de generación en el siguiente circuito: 👉(A1218/A1223): Rep"
+ },
+ "125601": {
+  "fecha": "2026-12-17T19:02:34+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅Consumidores del municipio Cerro, a partir de las 3:01 PM quedó restablecido el servicio eléctrico afectado por trabajos de manipulación en las líneas en el si"
+ },
+ "125600": {
+  "fecha": "2026-12-17T19:02:18+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 3:00 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1217: Reparto V"
  }
 }

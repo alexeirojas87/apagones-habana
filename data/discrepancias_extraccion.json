@@ -2180,5 +2180,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 12:03AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉(A1218/A1223): Repartos Los Avion"
+ },
+ "125334": {
+  "fecha": "2026-12-17T04:54:53+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "T41",
+   "T44"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas perteneciente a los circuito T41 y T44 a partir de las 12:53 AM✅"
  }
 }

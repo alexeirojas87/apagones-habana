@@ -1,14 +1,4 @@
 {
- "121656": {
-  "fecha": "2026-12-10T04:07:59+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1380",
-   "A425"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:05 AM se afectan 320 MW distribuidos en 132 circuitos de distribución. A continuación,"
- },
  "121749": {
   "fecha": "2026-12-10T11:08:22+00:00",
   "tipo_llm": "restablecimiento",
@@ -2180,5 +2170,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito PZ1 a partir de las 11:07PM✅"
+ },
+ "125316": {
+  "fecha": "2026-12-17T04:03:17+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 12:03AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉(A1218/A1223): Repartos Los Avion"
  }
 }

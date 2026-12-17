@@ -1,15 +1,4 @@
 {
- "121628": {
-  "fecha": "2026-12-10T01:30:41+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "A1380",
-   "A425",
-   "A490"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:30 PM se afectan 311 MW distribuidos en 125 circuitos de distribución. A continuación,"
- },
  "121631": {
   "fecha": "2026-12-10T01:36:26+00:00",
   "tipo_llm": "restablecimiento",
@@ -2127,5 +2116,25 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes a los circuitos D632 y D633 a partir de las 8:02 PM✅"
+ },
+ "125251": {
+  "fecha": "2026-12-17T01:18:34+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "S514"
+  ],
+  "solo_regex": [
+   "A490"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 08:52 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉A490(S514): Reparto Diezmero, Verac"
+ },
+ "125248": {
+  "fecha": "2026-12-17T01:05:47+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A815"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A815 a partir de las 9:00 PM✅"
  }
 }

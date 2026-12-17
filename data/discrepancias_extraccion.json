@@ -1,22 +1,4 @@
 {
- "122036": {
-  "fecha": "2026-12-10T22:25:36+00:00",
-  "tipo_llm": "daf",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🚧📉Informamos que a partir de las 6:23 PM, por Disparo Automático por Frecuencia (DAF), se afectó el servicio eléctrico en los siguientes circuitos: 👉A1219(A1218"
- },
- "122028": {
-  "fecha": "2026-12-10T22:12:51+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A425"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:12 PM se afectan 282 MW distribuidos en 120 circuitos de distribución. A continuación,"
- },
  "122062": {
   "fecha": "2026-12-10T23:18:33+00:00",
   "tipo_llm": "restablecimiento",
@@ -2226,5 +2208,30 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico ,a partir de las 5:19 PM ,a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito 2205 ✅"
+ },
+ "125672": {
+  "fecha": "2026-12-17T22:27:30+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1006",
+   "A1007",
+   "A1008",
+   "A1009",
+   "A465",
+   "D631",
+   "D633",
+   "D634"
+  ],
+  "solo_regex": [],
+  "extracto": "📉Consumidores de los municipios 10 de Octubre y Arroyo Naranjo, por EMERGENCIA en la GENERACIÓN se interrumpe la rotación de los circuitos de la Subestación APO"
+ },
+ "125666": {
+  "fecha": "2026-12-17T22:06:36+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A980"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:04 PM se afectan 291 MW distribuidos en 117circuitos de distribución. A continuación, "
  }
 }

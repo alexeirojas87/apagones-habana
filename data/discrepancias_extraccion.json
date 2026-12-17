@@ -2206,5 +2206,23 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:16 AM se afectan 224 MW distribuidos en 107 circuitos de distribución. A continuación,"
+ },
+ "125496": {
+  "fecha": "2026-12-17T14:59:53+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio Playa, a partir de las 10:56 AM, por disparo del circuito se afecta el servicio eléctrico en el siguiente circuito: 👉A1219(A1218): "
+ },
+ "125492": {
+  "fecha": "2026-12-17T14:55:15+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 10:53 AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉A1217: Reparto Versalles, Amplia"
  }
 }

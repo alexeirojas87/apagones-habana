@@ -8,18 +8,6 @@
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 9:59AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP9: Alrededores de calles Águila"
  },
- "121794": {
-  "fecha": "2026-12-10T13:26:57+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "CPP10",
-   "CPP20",
-   "CPP8",
-   "CPP9"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:22 AM se afectan 190 MW distribuidos en 88 circuitos de distribución. A continuación, "
- },
  "121876": {
   "fecha": "2026-12-10T16:04:50+00:00",
   "tipo_llm": "restablecimiento",
@@ -2218,5 +2206,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 5:34AM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉L315: Avenida 21 "
+ },
+ "125465": {
+  "fecha": "2026-12-17T13:19:36+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A1380"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:16 AM se afectan 224 MW distribuidos en 107 circuitos de distribución. A continuación,"
  }
 }

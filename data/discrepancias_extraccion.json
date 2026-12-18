@@ -1,14 +1,4 @@
 {
- "122370": {
-  "fecha": "2026-12-11T13:35:58+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "A1380",
-   "S515"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:34 AM se afectan 170 MW distribuidos en 75 circuitos de distribución. A continuación, "
- },
  "122396": {
   "fecha": "2026-12-11T14:11:02+00:00",
   "tipo_llm": "restablecimiento",
@@ -2119,5 +2109,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito 1244 a partir de las 9:09 AM✅"
+ },
+ "125896": {
+  "fecha": "2026-12-18T13:58:35+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "H342"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito H342 a partir de las 9:57 AM✅"
  }
 }

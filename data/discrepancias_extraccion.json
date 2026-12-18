@@ -1,33 +1,4 @@
 {
- "122536": {
-  "fecha": "2026-12-11T19:44:06+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "D1055",
-   "GC18",
-   "GC19",
-   "H341",
-   "MB910",
-   "R453",
-   "R454",
-   "S513",
-   "S516",
-   "SF583"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:42 PM se afectan 56 MW distribuidos en 24 circuitos de distribución. A continuación, s"
- },
- "122541": {
-  "fecha": "2026-12-11T20:03:21+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🚨📣Informamos a la población que a partir de las 04:00 PM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325: Alrededores "
- },
  "122584": {
   "fecha": "2026-12-11T21:23:25+00:00",
   "tipo_llm": "afectacion",
@@ -2218,5 +2189,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:13 PM se afectan 87 MW distribuidos en 35 circuitos de distribución. A continuación, s"
+ },
+ "126087": {
+  "fecha": "2026-12-18T19:49:17+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "A1075"
+  ],
+  "solo_regex": [],
+  "extracto": "🔴⚡️ Consumidores del municipio Guanabacoa ,se localiza AVERÍA PRIMARIA que afecta una parte del siguiente circuito (A1075): 👉 Avenida Monumental Km 13 ½ . Escue"
  }
 }

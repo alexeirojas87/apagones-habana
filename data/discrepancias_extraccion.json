@@ -1,13 +1,4 @@
 {
- "122484": {
-  "fecha": "2026-12-11T17:19:42+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "PG970"
-  ],
-  "solo_regex": [],
-  "extracto": "📣✅Consumidores del municipio Arroyo Naranjo,a partir de las 11:05am se restableció el servicio eléctrico en el siguiente reparto perteneciente al circuito PG970"
- },
  "122536": {
   "fecha": "2026-12-11T19:44:06+00:00",
   "tipo_llm": "deficit",
@@ -2183,5 +2174,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 12:45PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉A1219(A1218): Avenida 25 desde 146 y"
+ },
+ "126009": {
+  "fecha": "2026-12-18T17:11:42+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG314"
+  ],
+  "solo_regex": [],
+  "extracto": "📣✅Restablecido el servicio eléctrico a partir de las 1:11 PM,en los siguientes circuitos que se encontraban afectados por mantenimiento en las líneas: 👉SG312:Al"
+ },
+ "126008": {
+  "fecha": "2026-12-18T17:09:53+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "SG314"
+  ],
+  "solo_regex": [],
+  "extracto": "🔴⚡️Informamos a la población que a partir de las 1:09 PM, por mantenimiento en las líneas se afecta el servicio eléctrico en los siguientes circuitos: 👉SG312:Al"
  }
 }

@@ -2192,5 +2192,16 @@
   ],
   "solo_regex": [],
   "extracto": "🔴⚡️Informamos a la población que a partir de las 1:09 PM, por mantenimiento en las líneas se afecta el servicio eléctrico en los siguientes circuitos: 👉SG312:Al"
+ },
+ "126059": {
+  "fecha": "2026-12-18T18:13:32+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 2:11 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PZ13: Zapata des"
  }
 }

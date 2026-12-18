@@ -1,13 +1,4 @@
 {
- "122177": {
-  "fecha": "2026-12-11T04:54:11+00:00",
-  "tipo_llm": "daf",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🚧📉Informamos que a partir de las 12:53 AM, por Disparo Automático por Frecuencia (DAF), se afectó el servicio eléctrico en el siguiente circuito: 👉A1219(A1218):"
- },
  "122189": {
   "fecha": "2026-12-11T05:30:03+00:00",
   "tipo_llm": "restablecimiento",
@@ -2174,5 +2165,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:06 PM se afectan 291 MW distribuidos en 112 circuitos de distribución. A continuación,"
+ },
+ "125746": {
+  "fecha": "2026-12-18T04:46:41+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A980"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:45 AM se afectan 310 MW distribuidos en 130 circuitos de distribución. A continuación,"
  }
 }

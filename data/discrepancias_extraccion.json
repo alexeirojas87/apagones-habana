@@ -2203,5 +2203,20 @@
    "OP325"
   ],
   "extracto": "🚨📣Informamos a la población que a partir de las 2:11 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PZ13: Zapata des"
+ },
+ "126073": {
+  "fecha": "2026-12-18T19:13:39+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A1380",
+   "C10",
+   "GC18",
+   "GC19",
+   "P318",
+   "P325",
+   "PZ13"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:13 PM se afectan 87 MW distribuidos en 35 circuitos de distribución. A continuación, s"
  }
 }

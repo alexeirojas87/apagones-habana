@@ -1,13 +1,4 @@
 {
- "122299": {
-  "fecha": "2026-12-11T11:38:55+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "CPP10"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 07:37 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP9: Alrededor"
- },
  "122320": {
   "fecha": "2026-12-11T12:13:35+00:00",
   "tipo_llm": "averia",
@@ -2090,5 +2081,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 6:06 AM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉L323: Cuadrante "
+ },
+ "125849": {
+  "fecha": "2026-12-18T11:58:21+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "SG315"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio Boyeros, por disparo del circuito se afecta el servicio eléctrico a partir de las 7:55 AM en los siguientes circuitos: 👉SG313: Alre"
  }
 }

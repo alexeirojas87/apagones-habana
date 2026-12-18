@@ -8,17 +8,6 @@
   "solo_regex": [],
   "extracto": "✅📉Informamos que a partir de las 9:53 PM quedó restablecido el servicio eléctrico a los clientes afectados por Disparo Automático por Frecuencia (DAF) en el sig"
  },
- "122109": {
-  "fecha": "2026-12-11T01:25:11+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A425",
-   "A490",
-   "S514"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:23 PM se afectan 323 MW distribuidos en 133 circuitos de distribución. A continuación,"
- },
  "122123": {
   "fecha": "2026-12-11T02:01:01+00:00",
   "tipo_llm": "restablecimiento",
@@ -2224,5 +2213,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 08:38 PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1042: Alturas "
+ },
+ "125703": {
+  "fecha": "2026-12-18T01:07:39+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A980"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:06 PM se afectan 291 MW distribuidos en 112 circuitos de distribución. A continuación,"
  }
 }

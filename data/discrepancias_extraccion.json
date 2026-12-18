@@ -1,13 +1,4 @@
 {
- "122642": {
-  "fecha": "2026-12-11T23:30:39+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "AL53"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔📣Informamos a los clientes del municipio Habana del Este pertenecientes al circuito AL53 que se normaliza el esquema del circuito AL53: sus clientes vuelven a "
- },
  "122666": {
   "fecha": "2026-12-12T00:23:07+00:00",
   "tipo_llm": "restablecimiento",

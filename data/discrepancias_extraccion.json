@@ -1,13 +1,4 @@
 {
- "122363": {
-  "fecha": "2026-12-11T13:25:36+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 9:23 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉2073: Calle 256 "
- },
  "122370": {
   "fecha": "2026-12-11T13:35:58+00:00",
   "tipo_llm": "deficit",
@@ -2082,5 +2073,51 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito SG313 y SG315 a partir de las 8:01 AM✅"
+ },
+ "125877": {
+  "fecha": "2026-12-18T13:24:08+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP10"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 9:22 AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉CPP9: Alrededores de calles Águil"
+ },
+ "125876": {
+  "fecha": "2026-12-18T13:23:43+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1244"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito 1244 a partir de las 9:22 AM✅"
+ },
+ "125874": {
+  "fecha": "2026-12-18T13:22:17+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de la 9:20 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉(A1218/A1223): Repartos Los Avioncito"
+ },
+ "125871": {
+  "fecha": "2026-12-18T13:10:45+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A425"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:10 AM se afectan 220 MW distribuidos en 105 circuitos de distribución. A continuación,"
+ },
+ "125870": {
+  "fecha": "2026-12-18T13:10:24+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1244"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito 1244 a partir de las 9:09 AM✅"
  }
 }

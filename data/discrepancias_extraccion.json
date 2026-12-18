@@ -1,23 +1,4 @@
 {
- "122199": {
-  "fecha": "2026-12-11T06:00:15+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "PZ2",
-   "PZ3"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 1:58 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉PZ1: Cuadrantes calle Línea hasta ca"
- },
- "122197": {
-  "fecha": "2026-12-11T05:51:00+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "SR820"
-  ],
-  "solo_regex": [],
-  "extracto": "📣Informamos a la población que a partir de las 1:28 am se afectan por Disparo del circuito los circuitos siguientes: 👉SR830: Reparto Delicias. 👉SR840: Centro de"
- },
  "122200": {
   "fecha": "2026-12-11T06:03:12+00:00",
   "tipo_llm": "restablecimiento",
@@ -2153,5 +2134,15 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:45 AM se afectan 310 MW distribuidos en 130 circuitos de distribución. A continuación,"
+ },
+ "125762": {
+  "fecha": "2026-12-18T05:32:44+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de la 1:31 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉1160: Calle 49 desde calles 26 y 2"
  }
 }

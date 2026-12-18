@@ -1,14 +1,4 @@
 {
- "122474": {
-  "fecha": "2026-12-11T16:44:01+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "A425",
-   "A490"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:43 PM se afectan 64 MW distribuidos en 31 circuitos de distribución. A continuación, s"
- },
  "122484": {
   "fecha": "2026-12-11T17:19:42+00:00",
   "tipo_llm": "restablecimiento",
@@ -2184,5 +2174,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito SF581 a partir de las 12:00 PM✅"
+ },
+ "125998": {
+  "fecha": "2026-12-18T16:48:54+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 12:45PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉A1219(A1218): Avenida 25 desde 146 y"
  }
 }

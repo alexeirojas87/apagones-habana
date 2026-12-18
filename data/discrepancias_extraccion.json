@@ -2198,5 +2198,16 @@
   ],
   "solo_regex": [],
   "extracto": "🔴⚡️ Consumidores del municipio Guanabacoa ,se localiza AVERÍA PRIMARIA que afecta una parte del siguiente circuito (A1075): 👉 Avenida Monumental Km 13 ½ . Escue"
+ },
+ "126106": {
+  "fecha": "2026-12-18T20:50:14+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "C14",
+   "P317",
+   "PZ24"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 4:45 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P322: Alrededore"
  }
 }

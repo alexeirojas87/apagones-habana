@@ -1,14 +1,4 @@
 {
- "122200": {
-  "fecha": "2026-12-11T06:03:12+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SR820",
-   "SR850"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 1:57 AM quedó restablecido el servicio eléctrico en los siguientes circuitos que se afectaban por Disparo del Ci"
- },
  "122209": {
   "fecha": "2026-12-11T06:56:26+00:00",
   "tipo_llm": "restablecimiento",

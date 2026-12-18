@@ -2080,5 +2080,24 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 4:43 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉P317: 25 y K. 👉P325: Alrededores "
+ },
+ "125822": {
+  "fecha": "2026-12-18T10:26:33+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 6:25 AM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Av"
+ },
+ "125813": {
+  "fecha": "2026-12-18T10:07:04+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 6:06 AM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉L323: Cuadrante "
  }
 }

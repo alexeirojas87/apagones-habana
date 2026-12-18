@@ -1,13 +1,4 @@
 {
- "122232": {
-  "fecha": "2026-12-11T07:49:54+00:00",
-  "tipo_llm": "daf",
-  "solo_llm": [
-   "R464"
-  ],
-  "solo_regex": [],
-  "extracto": "🚧📉Informamos que a partir de las 3:48 AM, por Disparo Automático por Frecuencia (DAF), se afectó el servicio eléctrico en los siguientes circuitos: 👉R461: Calle"
- },
  "122244": {
   "fecha": "2026-12-11T08:22:23+00:00",
   "tipo_llm": "restablecimiento",

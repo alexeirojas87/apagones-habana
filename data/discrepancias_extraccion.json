@@ -1,13 +1,4 @@
 {
- "122963": {
-  "fecha": "2026-12-12T16:00:00+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "2202"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico en el circuito 2202, excepto Reparto La Guayaba a partir de las 11:44AM✅"
- },
  "122965": {
   "fecha": "2026-12-12T16:12:35+00:00",
   "tipo_llm": "restablecimiento",

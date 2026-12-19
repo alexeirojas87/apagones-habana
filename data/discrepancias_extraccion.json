@@ -1,22 +1,4 @@
 {
- "123007": {
-  "fecha": "2026-12-12T17:43:36+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1008"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1008 a partir de las 1:42 PM✅"
- },
- "123005": {
-  "fecha": "2026-12-12T17:33:04+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1008"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1008 a partir de las 1:32 PM✅"
- },
  "123012": {
   "fecha": "2026-12-12T18:02:08+00:00",
   "tipo_llm": "restablecimiento",
@@ -2181,5 +2163,14 @@
   ],
   "solo_regex": [],
   "extracto": "‼️Consumidores del municipio Lisa, a partir de las 09:59 AM por disparo del circuito se afecta el servicio eléctrico en los siguientes circuitos: 👉A1218(A1223):"
+ },
+ "126524": {
+  "fecha": "2026-12-19T17:54:22+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "1243"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️👷‍♂️Consumidores del municipio Playa, a partir de las 01:49 PM se afecto el servicio eléctrico por disparo del circuito por POSIBLE AVERÌA en los siguientes c"
  }
 }

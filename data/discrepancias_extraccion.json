@@ -1,13 +1,4 @@
 {
- "122965": {
-  "fecha": "2026-12-12T16:12:35+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "2075"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a partir de las 12:10PM afectado por disparo del circuito en el 2075✅"
- },
  "122987": {
   "fecha": "2026-12-12T16:56:18+00:00",
   "tipo_llm": "restablecimiento",

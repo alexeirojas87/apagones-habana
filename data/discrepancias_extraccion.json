@@ -1,32 +1,4 @@
 {
- "123119": {
-  "fecha": "2026-12-12T22:23:18+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "2075"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por el disparo por posible avería pertenecientes al circuito 2075 a partir de las 6:21 PM✅"
- },
- "123118": {
-  "fecha": "2026-12-12T22:20:09+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1380",
-   "A980"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:17 PM se afectan 293 MW distribuidos en 122 circuitos de distribución. A continuación,"
- },
- "123109": {
-  "fecha": "2026-12-12T22:03:07+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1007"
-  ],
-  "solo_regex": [],
-  "extracto": "📉📣Informamos a los clientes de los municipios Diez de Octubre y Arroyo Naranjo pertenecientes a la SUBESTACIÓN APOLO, que en el proceso de rotación se encuentra"
- },
  "123123": {
   "fecha": "2026-12-12T22:39:26+00:00",
   "tipo_llm": "afectacion",

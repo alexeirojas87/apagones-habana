@@ -2203,5 +2203,23 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:10 PM se afectan 233 MW distribuidos en 89 circuitos de distribución. A continuación, "
+ },
+ "126229": {
+  "fecha": "2026-12-19T03:07:20+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "L315"
+  ],
+  "solo_regex": [],
+  "extracto": "🔴⚡️ Consumidores del municipio Playa, a partir de las 11:07 PM se localiza AVERÍA PRIMARIA que afecta una parte del siguiente circuito (L315): 👉 29 e/ 66A y 68."
+ },
+ "126226": {
+  "fecha": "2026-12-19T03:01:15+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PZ15"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de la 10:59PM quedó restablecido el servicio eléctrico en los siguientes circuitos. 👉1248: Avenida del Río desde calle "
  }
 }

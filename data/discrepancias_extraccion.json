@@ -1,14 +1,4 @@
 {
- "122827": {
-  "fecha": "2026-12-12T10:26:04+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218",
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Reiteramos a la población que a partir de las 05:30 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉SF583: Reparto El Roble. Cuadran"
- },
  "122850": {
   "fecha": "2026-12-12T11:05:42+00:00",
   "tipo_llm": "afectacion",
@@ -2209,5 +2199,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 4:43AM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Ave"
+ },
+ "126251": {
+  "fecha": "2026-12-19T04:04:22+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "C8"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:02 AM se afectan 251 MW distribuidos en 99 circuitos de distribución. A continuación, "
  }
 }

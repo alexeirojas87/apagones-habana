@@ -1,18 +1,4 @@
 {
- "123123": {
-  "fecha": "2026-12-12T22:39:26+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1008",
-   "A1009",
-   "A465",
-   "D631",
-   "D633",
-   "D634"
-  ],
-  "solo_regex": [],
-  "extracto": "📉Consumidores de los municipios 10 de Octubre y Arroyo Naranjo, por EMERGENCIA en la GENERACIÓN se interrumpe la rotación de los circuitos de la Subestación APO"
- },
  "123156": {
   "fecha": "2026-12-13T00:57:11+00:00",
   "tipo_llm": "restablecimiento",

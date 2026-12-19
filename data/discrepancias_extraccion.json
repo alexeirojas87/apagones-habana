@@ -1,22 +1,4 @@
 {
- "122889": {
-  "fecha": "2026-12-12T13:09:00+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1380"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:07 AM se afectan 232 MW distribuidos en 111 circuitos de distribución. A continuación,"
- },
- "122888": {
-  "fecha": "2026-12-12T13:05:56+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SF581"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico afectado por trabajos operativos en el circuito SF581, a partir de las 9:00AM✅"
- },
  "122915": {
   "fecha": "2026-12-12T13:40:35+00:00",
   "tipo_llm": "restablecimiento",
@@ -2218,5 +2200,15 @@
   ],
   "solo_regex": [],
   "extracto": "🟢✅Restablecido el servicio eléctrico a los Consumidores de los Municipios Playa, Lisa que a partir de las 08:36 AM que se encontraban afectados por disparo del "
+ },
+ "126394": {
+  "fecha": "2026-12-19T13:16:39+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A1380",
+   "S515"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:15 AM se afectan 246 MW distribuidos en 104 circuitos de distribución. A continuación,"
  }
 }

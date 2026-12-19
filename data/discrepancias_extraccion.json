@@ -1,15 +1,4 @@
 {
- "122807": {
-  "fecha": "2026-12-12T08:49:47+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 04:49 AM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta"
- },
  "122827": {
   "fecha": "2026-12-12T10:26:04+00:00",
   "tipo_llm": "restablecimiento",
@@ -2211,5 +2200,14 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 4:09 AM quedó restablecido el servicio eléctrico afectado en el siguiente circuito: 👉P325/P327,P324: Alrededores"
+ },
+ "126323": {
+  "fecha": "2026-12-19T08:46:27+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 4:43AM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Ave"
  }
 }

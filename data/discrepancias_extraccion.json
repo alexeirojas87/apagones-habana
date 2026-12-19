@@ -1,22 +1,4 @@
 {
- "123024": {
-  "fecha": "2026-12-12T18:57:20+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1008"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por trabajos operativos en las lineas pertenecientes al circuito A1008 a partir de las 2:56 PM✅"
- },
- "123019": {
-  "fecha": "2026-12-12T18:43:27+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1008"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito por posible avería pertenecientes al circuito A1008 a partir de las 2:42 P"
- },
  "123037": {
   "fecha": "2026-12-12T19:15:29+00:00",
   "tipo_llm": "afectacion",
@@ -2163,5 +2145,16 @@
   ],
   "solo_regex": [],
   "extracto": "‼️👷‍♂️Consumidores del municipio Playa, a partir de las 01:49 PM se afecto el servicio eléctrico por disparo del circuito por POSIBLE AVERÌA en los siguientes c"
+ },
+ "126543": {
+  "fecha": "2026-12-19T18:40:27+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 2:38 PM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325: Alrededores d"
  }
 }

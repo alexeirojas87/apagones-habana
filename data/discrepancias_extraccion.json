@@ -2200,5 +2200,16 @@
   ],
   "solo_regex": [],
   "extracto": "🔴⚡️Consumidores del municipio Plaza, a partir de la 1:22 AM, por Mantenimiento en lineas se afecta el servicio eléctrico en el siguiente circuito completo: Pz24"
+ },
+ "126319": {
+  "fecha": "2026-12-19T08:09:37+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 4:09 AM quedó restablecido el servicio eléctrico afectado en el siguiente circuito: 👉P325/P327,P324: Alrededores"
  }
 }

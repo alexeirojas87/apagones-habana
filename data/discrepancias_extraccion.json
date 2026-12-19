@@ -1,13 +1,4 @@
 {
- "122915": {
-  "fecha": "2026-12-12T13:40:35+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "2075"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico afectado por disparo por sobrecarga en el circuito 2075, a partir de las 9:40AM✅"
- },
  "122963": {
   "fecha": "2026-12-12T16:00:00+00:00",
   "tipo_llm": "restablecimiento",
@@ -2210,5 +2201,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:15 AM se afectan 246 MW distribuidos en 104 circuitos de distribución. A continuación,"
+ },
+ "126412": {
+  "fecha": "2026-12-19T13:59:35+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de la 09:52 AM, quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉1241: Avenida 1ra desde calle 38"
  }
 }

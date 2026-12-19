@@ -1,23 +1,4 @@
 {
- "122742": {
-  "fecha": "2026-12-12T04:28:35+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 12:24 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉1242:Cuadrante de Avenida 25 desde "
- },
- "122728": {
-  "fecha": "2026-12-12T04:14:06+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218",
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "📌👷‍♂️Consumidores del municipio, a partir de las 11:48por TRABAJOS OPERATIVOS se restablece el servicio eléctrico en el siguiente circuito: 👉(A1218/ A1223): Cua"
- },
  "122750": {
   "fecha": "2026-12-12T04:35:21+00:00",
   "tipo_llm": "afectacion",
@@ -2212,5 +2193,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de la 10:59PM quedó restablecido el servicio eléctrico en los siguientes circuitos. 👉1248: Avenida del Río desde calle "
+ },
+ "126259": {
+  "fecha": "2026-12-19T04:13:27+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L315"
+  ],
+  "solo_regex": [],
+  "extracto": "✅⚡️ Consumidores del municipio Playa, a partir de las 12:07 AM se restableció el servicio eléctrico que se afectaba por AVERÍA PRIMARIA en una parte del siguien"
+ },
+ "126256": {
+  "fecha": "2026-12-19T04:08:23+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P317"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 12:08 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉C14: Alrededores de calles Washi"
  }
 }

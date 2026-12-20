@@ -2129,5 +2129,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de la 1:15PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉A1202: Reparto Sexto Congreso, call"
+ },
+ "126978": {
+  "fecha": "2026-12-20T17:48:01+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "C15",
+   "C16"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimientos en las líneas pertenecientes a los circuitos C16 y C15 a partir de las 1:38PM✅"
  }
 }

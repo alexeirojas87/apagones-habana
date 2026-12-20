@@ -2054,5 +2054,14 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 03:50 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta"
+ },
+ "126862": {
+  "fecha": "2026-12-20T11:59:32+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio Playa, a partir de las 7:57AM se afecta el servicio eléctrico por mantenimiento en las líneas en el siguiente circuito: 👉A1218(A122"
  }
 }

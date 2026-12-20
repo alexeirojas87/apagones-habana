@@ -2111,5 +2111,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Concluida la Vía Libre y restablecido el servicio eléctrico a los clientes pertenecientes al circuito D1100 y A1470 a partir de las 12:39 PM✅"
+ },
+ "126966": {
+  "fecha": "2026-12-20T17:16:01+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "2075"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimientos en las líneas pertenecientes al circuito 2075 a partir de las 1:14PM✅"
+ },
+ "126965": {
+  "fecha": "2026-12-20T17:15:30+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de la 1:15PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉A1202: Reparto Sexto Congreso, call"
  }
 }

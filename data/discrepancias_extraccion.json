@@ -1,13 +1,4 @@
 {
- "123413": {
-  "fecha": "2026-12-13T18:30:54+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 2:30 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉A1219(A1218): Avenida 25 desde 14"
- },
  "123433": {
   "fecha": "2026-12-13T19:17:52+00:00",
   "tipo_llm": "afectacion",
@@ -2139,5 +2130,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimientos en las líneas pertenecientes a los circuitos C16 y C15 a partir de las 1:38PM✅"
+ },
+ "126987": {
+  "fecha": "2026-12-20T18:24:41+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG313",
+   "SG315"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 a partir de las 2:23 PM✅"
  }
 }

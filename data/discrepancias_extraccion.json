@@ -2140,5 +2140,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 a partir de las 2:23 PM✅"
+ },
+ "126993": {
+  "fecha": "2026-12-20T18:38:35+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG313"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito SG313 a partir de las 2:38 PM✅"
+ },
+ "126992": {
+  "fecha": "2026-12-20T18:37:39+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "C16"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimientos en las líneas pertenecientes al circuito C16 a partir de las 2:36PM✅"
  }
 }

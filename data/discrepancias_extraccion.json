@@ -2063,5 +2063,15 @@
   ],
   "solo_regex": [],
   "extracto": "‼️Consumidores del municipio Playa, a partir de las 7:57AM se afecta el servicio eléctrico por mantenimiento en las líneas en el siguiente circuito: 👉A1218(A122"
+ },
+ "126864": {
+  "fecha": "2026-12-20T12:16:07+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito A1218/A1223 a partir de las 8:15 AM✅"
  }
 }

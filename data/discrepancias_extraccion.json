@@ -2073,5 +2073,24 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito A1218/A1223 a partir de las 8:15 AM✅"
+ },
+ "126885": {
+  "fecha": "2026-12-20T13:00:31+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 9:00AM se afecta el servicio eléctrico por déficit de generación en el siguiente circuito: 👉A1219(A1218): Avenid"
+ },
+ "126879": {
+  "fecha": "2026-12-20T12:48:41+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG312",
+   "SG314"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG312 y SG314 a partir de las 8:48 AM✅"
  }
 }

@@ -2078,5 +2078,25 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 04:45 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉1160: Calle 49 "
+ },
+ "126672": {
+  "fecha": "2026-12-20T00:01:26+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 8:00 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta,"
+ },
+ "126653": {
+  "fecha": "2026-12-19T22:42:32+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "D1050"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:41 PM se afectan 269 MW distribuidos en 108 circuitos de distribución. A continuación,"
  }
 }

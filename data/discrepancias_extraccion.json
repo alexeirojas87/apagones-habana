@@ -2123,5 +2123,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 11:43PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉A1202: Reparto Sexto Congreso, ca"
+ },
+ "127303": {
+  "fecha": "2026-12-21T15:16:15+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅ Consumidores del municipio Playa , queda restablecido el servicio en el siguiente circuito : 👉A1219(A1218): Avenida 25 desde 146 y 150 hasta avenida 23(Barand"
+ },
+ "127302": {
+  "fecha": "2026-12-21T15:14:42+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "📣🚨Consumidores del municipio Playa a partir de las 11:13 AM por TRABAJOS DE MANTENIMIENTO se afecta el servicio eléctrico en el siguiente circuito: 👉A1219(A1218"
  }
 }

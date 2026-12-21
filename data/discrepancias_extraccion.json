@@ -1,23 +1,4 @@
 {
- "124114": {
-  "fecha": "2026-12-14T23:22:31+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SG313",
-   "SG315"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a partir de las 7:22 PM a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 .✅"
- },
- "124105": {
-  "fecha": "2026-12-14T23:01:42+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "H442"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a las 6:55 PM a los clientes de San Miguel del Padrón afectados por Trabajos Operativos en el siguiente circuito H442 .✅"
- },
  "124125": {
   "fecha": "2026-12-14T23:42:22+00:00",
   "tipo_llm": "deficit",

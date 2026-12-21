@@ -1,13 +1,4 @@
 {
- "123972": {
-  "fecha": "2026-12-14T20:04:03+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 4:03 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Av"
- },
  "124004": {
   "fecha": "2026-12-14T20:53:10+00:00",
   "tipo_llm": "restablecimiento",
@@ -1964,5 +1955,16 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 3:34PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Ave"
+ },
+ "127389": {
+  "fecha": "2026-12-21T20:11:52+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 4:11 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P325: Alrededore"
  }
 }

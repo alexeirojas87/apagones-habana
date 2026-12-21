@@ -1,13 +1,4 @@
 {
- "124023": {
-  "fecha": "2026-12-14T21:22:35+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Consumidores del municipio Lisa, a partir de las 5:17 PM quedó restablecido el servicio eléctrico que se afectaba por disparo del circuito por posible averia :"
- },
  "124063": {
   "fecha": "2026-12-14T21:56:29+00:00",
   "tipo_llm": "afectacion",

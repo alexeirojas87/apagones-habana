@@ -2186,5 +2186,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 10:04PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Av"
+ },
+ "127163": {
+  "fecha": "2026-12-21T03:43:40+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📣Informamos a la población que a partir de las 11:43PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉A1202: Reparto Sexto Congreso, ca"
  }
 }

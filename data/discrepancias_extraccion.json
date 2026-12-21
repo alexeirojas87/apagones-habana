@@ -1,22 +1,4 @@
 {
- "123694": {
-  "fecha": "2026-12-14T13:26:42+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "PZ9"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 9:23 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉PZ1: Cuadrantes calle Línea hasta"
- },
- "123687": {
-  "fecha": "2026-12-14T13:10:54+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 09:10 AM se afecta el servicio eléctrico por déficit de generación en el siguiente circuito: 👉A1223(A1218): Cuad"
- },
  "123706": {
   "fecha": "2026-12-14T13:53:50+00:00",
   "tipo_llm": "restablecimiento",

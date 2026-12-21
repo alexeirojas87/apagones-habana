@@ -1,13 +1,4 @@
 {
- "124102": {
-  "fecha": "2026-12-14T22:53:52+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "PZ10"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a las 6:52 PM a los clientes afectados por disparo del circuito por posible averia pertenecientes a al circuito Pz10 .✅"
- },
  "124114": {
   "fecha": "2026-12-14T23:22:31+00:00",
   "tipo_llm": "restablecimiento",

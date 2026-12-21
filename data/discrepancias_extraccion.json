@@ -1,24 +1,4 @@
 {
- "123781": {
-  "fecha": "2026-12-14T16:26:46+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SG313",
-   "SG315"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a partir de las 12:24 PM a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 .✅"
- },
- "123776": {
-  "fecha": "2026-12-14T16:21:37+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "CPP9",
-   "OP404"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Consumidores de los municipios Centro Habana y Habana Vieja , a partir de las 12.21 PM quedó restablecido el servicio eléctrico afectado por TRABAJOS OPERATIVO"
- },
  "123817": {
   "fecha": "2026-12-14T17:19:28+00:00",
   "tipo_llm": "restablecimiento",

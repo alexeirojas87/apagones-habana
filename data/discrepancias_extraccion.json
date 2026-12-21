@@ -2186,5 +2186,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por el disparo del circuito por posible avería pertenecientes al circuito L316 a partir de las 9:24"
+ },
+ "127136": {
+  "fecha": "2026-12-21T02:07:26+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 10:04PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Av"
  }
 }

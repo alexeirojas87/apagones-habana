@@ -1,32 +1,4 @@
 {
- "123959": {
-  "fecha": "2026-12-14T19:36:42+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "CPP10"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 3:33 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP9: Alrededore"
- },
- "123955": {
-  "fecha": "2026-12-14T19:33:44+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SG313",
-   "SG315"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a partir de las 3:30 PM a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 .✅"
- },
- "123954": {
-  "fecha": "2026-12-14T19:33:38+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "PZ1"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 3:29 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉Pz9: Timba, call"
- },
  "123972": {
   "fecha": "2026-12-14T20:04:03+00:00",
   "tipo_llm": "afectacion",
@@ -1963,5 +1935,34 @@
   ],
   "solo_regex": [],
   "extracto": "⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:12 PM se afectan 14 MW distribuidos en 9 circuitos de distribución. A continuación, se "
+ },
+ "127380": {
+  "fecha": "2026-12-21T19:45:50+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅ Consumidores del municipio Lisa a partir de las 3:44 PM, queda restablecido el servicio en el siguiente circuito : 👉(A1218/A1223): Repartos Los Avioncitos, Cu"
+ },
+ "127376": {
+  "fecha": "2026-12-21T19:41:16+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218",
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio Lisa, a partir de las 12:20 PM, por disparo del circuito se afecta el servicio eléctrico en el siguiente circuito: 👉(A1218/A1223): "
+ },
+ "127373": {
+  "fecha": "2026-12-21T19:34:18+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 3:34PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Ave"
  }
 }

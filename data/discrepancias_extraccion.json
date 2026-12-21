@@ -1,41 +1,4 @@
 {
- "124063": {
-  "fecha": "2026-12-14T21:56:29+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "C14",
-   "OP321"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 5:49 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PZ5: Calles 2 de"
- },
- "124041": {
-  "fecha": "2026-12-14T21:39:45+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "P317"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 5:38 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P318: Alrededore"
- },
- "124039": {
-  "fecha": "2026-12-14T21:36:52+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 5:35 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉L315: Avenida 21"
- },
- "124033": {
-  "fecha": "2026-12-14T21:31:26+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "PZ19"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 5: 27 PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉Pz14: Calles 14"
- },
  "124083": {
   "fecha": "2026-12-14T22:18:45+00:00",
   "tipo_llm": "deficit",

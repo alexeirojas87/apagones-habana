@@ -1,13 +1,4 @@
 {
- "123540": {
-  "fecha": "2026-12-14T02:34:42+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 10:33 PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉A1219(A1218): Avenida 25 desde 1"
- },
  "123666": {
   "fecha": "2026-12-14T12:14:21+00:00",
   "tipo_llm": "averia",

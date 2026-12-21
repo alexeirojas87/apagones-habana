@@ -2177,5 +2177,14 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 7:58 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta,"
+ },
+ "127129": {
+  "fecha": "2026-12-21T01:25:10+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L316"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por el disparo del circuito por posible avería pertenecientes al circuito L316 a partir de las 9:24"
  }
 }

@@ -1,46 +1,4 @@
 {
- "124004": {
-  "fecha": "2026-12-14T20:53:10+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325",
-   "PZ9"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 4:51 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉P325: Alrededores de calles Infan"
- },
- "124002": {
-  "fecha": "2026-12-14T20:51:10+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "S512",
-   "S513",
-   "S515"
-  ],
-  "solo_regex": [],
-  "extracto": "🔴⚡️Consumidores del municipio San Miguel del Padrón, a partir de las 4:30 PM, se detectó una AVERÍA en la SUBESTACIÓN que afecta el servicio eléctrico en los si"
- },
- "123997": {
-  "fecha": "2026-12-14T20:42:53+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SG313",
-   "SG315"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a partir de las 4:42 PM a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 .✅"
- },
- "123992": {
-  "fecha": "2026-12-14T20:34:55+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "🟢✅Consumidores de los municipios Playa, a partir de las 04:34 PM, queda restablecido el servicio eléctrico que se afectaba por disparo del circuito : 👉A1218(A12"
- },
  "124023": {
   "fecha": "2026-12-14T21:22:35+00:00",
   "tipo_llm": "restablecimiento",

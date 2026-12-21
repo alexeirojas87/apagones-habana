@@ -1,13 +1,4 @@
 {
- "123666": {
-  "fecha": "2026-12-14T12:14:21+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "MB920"
-  ],
-  "solo_regex": [],
-  "extracto": "📣🛑Consumidores del municipio Habana del Este , se localizó una AVERÍA PRIMARIA que afecta el servicio en una parte del circuito MB920: 👉 Calle 3ra desde 4ta has"
- },
  "123694": {
   "fecha": "2026-12-14T13:26:42+00:00",
   "tipo_llm": "restablecimiento",

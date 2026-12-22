@@ -1,13 +1,4 @@
 {
- "124460": {
-  "fecha": "2026-12-15T16:54:35+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [],
-  "solo_regex": [
-   "PG920"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 12:53 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉PG920(A1695): Reparto Eléctrico 📌Us"
- },
  "124481": {
   "fecha": "2026-12-15T17:28:06+00:00",
   "tipo_llm": "afectacion",

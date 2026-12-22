@@ -1,24 +1,4 @@
 {
- "124242": {
-  "fecha": "2026-12-15T06:08:39+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [],
-  "solo_regex": [
-   "A1219"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 2:06 AM queda restablecido el servicio eléctrico en el siguiente circuito: 👉A1219(A1218): Avenida 25 desde 146 y"
- },
- "124238": {
-  "fecha": "2026-12-15T06:02:59+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🚨📣Informamos a la población que a partir de las 2:00 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P325: Alrededore"
- },
  "124255": {
   "fecha": "2026-12-15T07:03:53+00:00",
   "tipo_llm": "afectacion",

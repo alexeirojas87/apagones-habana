@@ -1,15 +1,4 @@
 {
- "124164": {
-  "fecha": "2026-12-15T01:37:09+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "S514"
-  ],
-  "solo_regex": [
-   "A490"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 9:31 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉A490(S514): Reparto Diezmero, Veracr"
- },
  "124182": {
   "fecha": "2026-12-15T02:12:17+00:00",
   "tipo_llm": "restablecimiento",
@@ -1810,5 +1799,14 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 8:39 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta,"
+ },
+ "127506": {
+  "fecha": "2026-12-22T01:35:30+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Se le informa a los clientes del municipio Lisa pertenecientes al circuito A1223, que se encontraba transferida su carga temporalmente al circuito A1218 , ya s"
  }
 }

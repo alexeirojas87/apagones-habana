@@ -1,41 +1,4 @@
 {
- "124292": {
-  "fecha": "2026-12-15T10:47:15+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 6:46 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Av"
- },
- "124288": {
-  "fecha": "2026-12-15T10:42:58+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "CPP10"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 6:41 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉CPP9: Alrededore"
- },
- "124284": {
-  "fecha": "2026-12-15T10:41:15+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SG316"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a partir de las 6:38 AM a los clientes afectados por disparo del circuito pertenecientes al circuito SG316 .✅"
- },
- "124280": {
-  "fecha": "2026-12-15T10:32:39+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "C10",
-   "C7"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 6:25 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P314:Alrededores"
- },
  "124460": {
   "fecha": "2026-12-15T16:54:35+00:00",
   "tipo_llm": "restablecimiento",

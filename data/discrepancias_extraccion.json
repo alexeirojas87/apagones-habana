@@ -1760,5 +1760,23 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 08:01 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉GC11(A1455): Re"
+ },
+ "127747": {
+  "fecha": "2026-12-22T13:25:09+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PZ7"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores del municipio Plaza, a las 9:23 AM quedó restablecido el servicio eléctrico afectado por trabajos de mantenimiento en las líneas en el siguiente c"
+ },
+ "127746": {
+  "fecha": "2026-12-22T13:25:05+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [],
+  "solo_regex": [
+   "D1055"
+  ],
+  "extracto": "🚨📣Reiteramos a la población que se mantiene afectado el servicio eléctrico por déficit de generación en el siguiente circuito: 👉D1055(MB910): Justi, Agromar, Ba"
  }
 }

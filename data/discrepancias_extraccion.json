@@ -1,26 +1,4 @@
 {
- "124150": {
-  "fecha": "2026-12-15T01:07:45+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 9:04 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉P325: Alrededores de calles Infan"
- },
- "124145": {
-  "fecha": "2026-12-15T01:04:40+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "CPP17",
-   "CPP19",
-   "CPP20"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 9:00 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉OP307(CPP17, CPP19): Habana Vieja"
- },
  "124164": {
   "fecha": "2026-12-15T01:37:09+00:00",
   "tipo_llm": "restablecimiento",
@@ -107,15 +85,6 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:02 AM se afectan 230 MW distribuidos en 97 circuitos de distribución. A continuación, "
- },
- "124155": {
-  "fecha": "2026-12-15T01:14:08+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "A425"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:13 PM se afectan 279 MW distribuidos en 110 circuitos de distribución. A continuación,"
  },
  "124275": {
   "fecha": "2026-12-15T10:14:40+00:00",

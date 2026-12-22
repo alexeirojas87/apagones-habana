@@ -1787,5 +1787,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Consumidores del municipio Plaza, a las 9:55 AM quedó restablecido el servicio eléctrico afectado por trabajos de mantenimiento en las líneas en el siguiente c"
+ },
+ "127805": {
+  "fecha": "2026-12-22T16:22:37+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG314"
+  ],
+  "solo_regex": [],
+  "extracto": "📣✅Restablecido el servicio eléctrico a partir de las 12:21 PM,en los siguientes circuitos que se encontraban afectados por mantenimiento en las líneas: 👉SG312:A"
+ },
+ "127804": {
+  "fecha": "2026-12-22T16:21:02+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "SG314"
+  ],
+  "solo_regex": [],
+  "extracto": "🔴⚡️Informamos a la población que a partir de las 12:20 PM, por mantenimiento en las líneas se afecta el servicio eléctrico en los siguientes circuitos: 👉SG312:A"
  }
 }

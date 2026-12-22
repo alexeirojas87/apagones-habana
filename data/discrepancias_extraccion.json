@@ -1820,5 +1820,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 7:50 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉A1219(A1218): Avenida 25 desde 14"
+ },
+ "127477": {
+  "fecha": "2026-12-22T00:11:39+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A490",
+   "S514"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 8:10 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉MR450: Reparto M"
  }
 }

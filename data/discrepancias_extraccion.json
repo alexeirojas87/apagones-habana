@@ -1,13 +1,4 @@
 {
- "124495": {
-  "fecha": "2026-12-15T18:36:31+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨‼️Consumidores del municipio Playa, a partir de las 02:20 PM se afecto el servicio eléctrico por disparo del circuito por POSIBLE AVERÌA en los siguientes circ"
- },
  "124516": {
   "fecha": "2026-12-15T19:06:59+00:00",
   "tipo_llm": "deficit",
@@ -1777,5 +1768,16 @@
   ],
   "solo_regex": [],
   "extracto": "🔔📣Informamos a los clientes del municipio Diez de Octubre pertenecientes al circuito D634 que se encuentra transferida temporalmente parte de la carga al circui"
+ },
+ "127857": {
+  "fecha": "2026-12-22T18:35:33+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 2:31 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P325/P327/P324: "
  }
 }

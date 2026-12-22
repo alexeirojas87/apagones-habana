@@ -1778,5 +1778,14 @@
    "D1055"
   ],
   "extracto": "🚨📣Reiteramos a la población que se mantiene afectado el servicio eléctrico por déficit de generación en el siguiente circuito: 👉D1055(MB910): Justi, Agromar, Ba"
+ },
+ "127755": {
+  "fecha": "2026-12-22T13:56:08+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PZ1"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores del municipio Plaza, a las 9:55 AM quedó restablecido el servicio eléctrico afectado por trabajos de mantenimiento en las líneas en el siguiente c"
  }
 }

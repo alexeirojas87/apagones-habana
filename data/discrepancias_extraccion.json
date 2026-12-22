@@ -1788,5 +1788,16 @@
   ],
   "solo_regex": [],
   "extracto": "🔔📣Informamos a los clientes del municipio Diez de Octubre pertenecientes al circuito D631 que se encuentra transferida temporalmente parte de la carga al circui"
+ },
+ "127586": {
+  "fecha": "2026-12-22T05:55:04+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de la 1:55 AM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325: Alrededores de"
  }
 }

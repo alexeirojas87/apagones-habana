@@ -1751,5 +1751,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Se le informa a los clientes del municipio Playa pertenecientes al circuito A1218, que se encontraba transferida su carga temporalmente al circuito A1219, ya s"
+ },
+ "127719": {
+  "fecha": "2026-12-22T12:01:47+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A1455"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 08:01 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉GC11(A1455): Re"
  }
 }

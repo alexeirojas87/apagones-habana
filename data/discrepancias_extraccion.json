@@ -1768,5 +1768,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔴⚡️Informamos a la población que a partir de las 12:20 PM, por mantenimiento en las líneas se afecta el servicio eléctrico en los siguientes circuitos: 👉SG312:A"
+ },
+ "127836": {
+  "fecha": "2026-12-22T18:01:24+00:00",
+  "tipo_llm": "otro",
+  "solo_llm": [
+   "A815"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔📣Informamos a los clientes del municipio Diez de Octubre pertenecientes al circuito D634 que se encuentra transferida temporalmente parte de la carga al circui"
  }
 }

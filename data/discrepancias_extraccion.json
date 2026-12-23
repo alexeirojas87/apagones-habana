@@ -1562,5 +1562,26 @@
    "OP325"
   ],
   "extracto": "✅📣Rectificamos a la población que a partir de las 03:50 PM, quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉PZ24: Calles 2 desde 27 hasta"
+ },
+ "128480": {
+  "fecha": "2026-12-23T22:57:42+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣 Reiteramos a la población que a partir de las 02:31 PM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325: Alrededores"
+ },
+ "128469": {
+  "fecha": "2026-12-23T22:32:25+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A1380",
+   "S515"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:31 PM se afectan 321 MW distribuidos en 134 circuitos de distribución. A continuación,"
  }
 }

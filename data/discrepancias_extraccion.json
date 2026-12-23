@@ -1,22 +1,4 @@
 {
- "125056": {
-  "fecha": "2026-12-16T16:26:55+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 12:26PM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉A1219(A1218): Avenida 25 desde 14"
- },
- "125041": {
-  "fecha": "2026-12-16T16:02:18+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SF583"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito SF583 a partir de las 12:00PM✅"
- },
  "125069": {
   "fecha": "2026-12-16T17:00:38+00:00",
   "tipo_llm": "averia",

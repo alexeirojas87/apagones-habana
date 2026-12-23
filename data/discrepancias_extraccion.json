@@ -1,13 +1,4 @@
 {
- "125168": {
-  "fecha": "2026-12-16T21:21:02+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "C10"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨‼️Consumidores del municipio Cerro, a partir de las 5:18 PM se afectó el servicio eléctrico por avería secundaria por transformador dañado en la siguiente dire"
- },
  "125182": {
   "fecha": "2026-12-16T21:49:33+00:00",
   "tipo_llm": "restablecimiento",
@@ -1547,5 +1538,15 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:46 PM se afectan 106 MW distribuidos en 46 circuitos de distribución. A continuación, "
+ },
+ "128405": {
+  "fecha": "2026-12-23T21:09:35+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "H343",
+   "MR450"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔📣Informamos a los clientes del municipio San Miguel del Padrón, pertenecientes al circuito MR450, que a partir de las 04:59 PM se transferido temporalmente par"
  }
 }

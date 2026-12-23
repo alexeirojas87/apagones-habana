@@ -1,13 +1,4 @@
 {
- "124852": {
-  "fecha": "2026-12-16T07:54:17+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 03:52 AM se afecta el servicio eléctrico por déficit de generación en el siguiente circuito: 👉A1219(A1218): Aven"
- },
  "124869": {
   "fecha": "2026-12-16T09:09:13+00:00",
   "tipo_llm": "afectacion",
@@ -1715,5 +1706,14 @@
    "D634"
   ],
   "extracto": "📉📣Informamos a los clientes de los municipios Diez de Octubre y Arroyo Naranjo pertenecientes a la SUBESTACIÓN APOLO, que en el proceso de rotación se encuentra"
+ },
+ "128115": {
+  "fecha": "2026-12-23T07:07:02+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "D1050"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:06 AM se afectan 118 MW distribuidos en 46 circuitos de distribución. A continuación, "
  }
 }

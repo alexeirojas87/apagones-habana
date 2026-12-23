@@ -1,13 +1,4 @@
 {
- "124760": {
-  "fecha": "2026-12-16T03:23:27+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🟢✅ Consumidores del municipio Playa, a partir de las 11:20 PM queda reparada y restablecida la AVERÍA PRIMARIA que afectaba el siguiente circuito: 👉A1219(A1218)"
- },
  "124765": {
   "fecha": "2026-12-16T03:57:52+00:00",
   "tipo_llm": "restablecimiento",

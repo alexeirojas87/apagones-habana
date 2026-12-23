@@ -1,13 +1,4 @@
 {
- "125194": {
-  "fecha": "2026-12-16T22:22:21+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "A425"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:21 PM se afectan 300 MW distribuidos en 125 circuitos de distribución. A continuación,"
- },
  "125234": {
   "fecha": "2026-12-17T00:03:41+00:00",
   "tipo_llm": "restablecimiento",
@@ -1549,5 +1540,27 @@
   ],
   "solo_regex": [],
   "extracto": "🔔📣Informamos a los clientes del municipio San Miguel del Padrón, pertenecientes al circuito S513, que a partir de las 05:39 PM se transferido temporalmente part"
+ },
+ "128461": {
+  "fecha": "2026-12-23T22:14:06+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 6:12 PM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325: Alrededores d"
+ },
+ "128454": {
+  "fecha": "2026-12-23T22:11:42+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Rectificamos a la población que a partir de las 03:50 PM, quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉PZ24: Calles 2 desde 27 hasta"
  }
 }

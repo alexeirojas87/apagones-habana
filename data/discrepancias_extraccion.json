@@ -1,13 +1,4 @@
 {
- "124936": {
-  "fecha": "2026-12-16T12:15:12+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [],
-  "solo_regex": [
-   "S514"
-  ],
-  "extracto": "🚨📣Informamos a la población que a partir de las 08:14 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A490/S514: Calz"
- },
  "124950": {
   "fecha": "2026-12-16T12:50:09+00:00",
   "tipo_llm": "restablecimiento",

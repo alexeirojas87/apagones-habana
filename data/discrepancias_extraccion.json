@@ -1,13 +1,4 @@
 {
- "124869": {
-  "fecha": "2026-12-16T09:09:13+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 04:55 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1218(A1223): A"
- },
  "124880": {
   "fecha": "2026-12-16T10:05:19+00:00",
   "tipo_llm": "deficit",

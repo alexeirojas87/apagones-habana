@@ -1,13 +1,4 @@
 {
- "124707": {
-  "fecha": "2026-12-16T00:45:33+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🟢✅Consumidores de los municipios Playa, a partir de las 08:43 PM, queda restablecido el servicio eléctrico que se afectaba por disparo del circuito por POSIBLE "
- },
  "124718": {
   "fecha": "2026-12-16T01:22:22+00:00",
   "tipo_llm": "averia",

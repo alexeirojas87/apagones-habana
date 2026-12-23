@@ -1,13 +1,4 @@
 {
- "124718": {
-  "fecha": "2026-12-16T01:22:22+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "RA56"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨‼️Consumidores del municipio Regla, a partir de las 08:21 PM se afecto el servicio eléctrico por avería secundaria por transformador dañado en la siguiente dir"
- },
  "124724": {
   "fecha": "2026-12-16T01:37:50+00:00",
   "tipo_llm": "restablecimiento",
@@ -25,16 +16,6 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 10:33 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉2074: 67 hasta "
- },
- "124716": {
-  "fecha": "2026-12-16T01:18:41+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A425",
-   "A490"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:15 PM se afectan 266 MW distribuidos en 109 circuitos de distribución. A continuación,"
  },
  "124760": {
   "fecha": "2026-12-16T03:23:27+00:00",

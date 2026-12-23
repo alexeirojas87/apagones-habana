@@ -1,13 +1,4 @@
 {
- "125021": {
-  "fecha": "2026-12-16T14:45:19+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SG315"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito SG315 a partir de las 10:36 AM✅"
- },
  "125038": {
   "fecha": "2026-12-16T15:48:05+00:00",
   "tipo_llm": "restablecimiento",

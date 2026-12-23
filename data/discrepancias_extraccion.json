@@ -1694,5 +1694,34 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 11:30 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PG940: Repartos"
+ },
+ "128078": {
+  "fecha": "2026-12-23T04:42:08+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "S515"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores del municipio San Miguel del Padrón, a partir de las 12:36 AM quedó restablecido el servicio eléctrico afectado por mantenimiento en lineas en el "
+ },
+ "128073": {
+  "fecha": "2026-12-23T04:34:15+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "OP408"
+  ],
+  "solo_regex": [
+   "H341"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de la 12:32 AM, quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉H341(D631): Alrededores de calle"
+ },
+ "128069": {
+  "fecha": "2026-12-23T04:31:05+00:00",
+  "tipo_llm": "otro",
+  "solo_llm": [
+   "3228"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔📣Informamos a los clientes del municipio San Miguel del Padrón pertenecientes al circuito S515 que se encuentra transferida temporalmente al circuito 3228 part"
  }
 }

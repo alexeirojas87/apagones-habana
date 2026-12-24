@@ -1487,5 +1487,24 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:01 AM se afectan 28 MW distribuidos en 10 circuitos de distribución. A continuación, s"
+ },
+ "128726": {
+  "fecha": "2026-12-24T14:26:54+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A170",
+   "VC100"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes pertenecientes a los circuitos A170 y VC100 a partir de las 10:25 AM✅"
+ },
+ "128718": {
+  "fecha": "2026-12-24T14:05:52+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "A815"
+  ],
+  "solo_regex": [],
+  "extracto": "📉📣Informamos a los clientes de los municipios Diez de Octubre y Arroyo Naranjo pertenecientes a la Subestación Apolo, que en el proceso de rotación se encuentra"
  }
 }

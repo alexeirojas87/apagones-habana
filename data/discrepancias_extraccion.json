@@ -1497,5 +1497,35 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito PZ16 a partir de las 3:34PM✅"
+ },
+ "128788": {
+  "fecha": "2026-12-24T20:30:07+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1241"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por la avería por puente partido pertenecientes al circuito 1241 a partir de las 4:25PM✅"
+ },
+ "128785": {
+  "fecha": "2026-12-24T20:10:57+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L326"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por la avería por árbol encima de las líneas pertenecientes al circuito L326 a partir de las 4:09PM"
+ },
+ "128784": {
+  "fecha": "2026-12-24T20:07:25+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "2203",
+   "2204",
+   "A820",
+   "D836"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos A820, D836, 2203 y 2204 a partir de las 4:0"
  }
 }

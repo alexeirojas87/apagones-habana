@@ -1,22 +1,4 @@
 {
- "125496": {
-  "fecha": "2026-12-17T14:59:53+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "‼️Consumidores del municipio Playa, a partir de las 10:56 AM, por disparo del circuito se afecta el servicio eléctrico en el siguiente circuito: 👉A1219(A1218): "
- },
- "125492": {
-  "fecha": "2026-12-17T14:55:15+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 10:53 AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉A1217: Reparto Versalles, Amplia"
- },
  "125501": {
   "fecha": "2026-12-17T15:09:05+00:00",
   "tipo_llm": "restablecimiento",
@@ -1506,5 +1488,14 @@
   ],
   "solo_regex": [],
   "extracto": "📉📣Informamos a los clientes de los municipios Diez de Octubre y Arroyo Naranjo pertenecientes a la Subestación Apolo, que en el proceso de rotación se encuentra"
+ },
+ "128729": {
+  "fecha": "2026-12-24T14:39:35+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "D640"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito D640 a partir de las 10:39AM✅"
  }
 }

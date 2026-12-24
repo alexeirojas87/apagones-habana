@@ -1,14 +1,4 @@
 {
- "125334": {
-  "fecha": "2026-12-17T04:54:53+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "T41",
-   "T44"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas perteneciente a los circuito T41 y T44 a partir de las 12:53 AM✅"
- },
  "125336": {
   "fecha": "2026-12-17T05:06:26+00:00",
   "tipo_llm": "restablecimiento",
@@ -1508,5 +1498,16 @@
    "PG970"
   ],
   "extracto": "✅Consumidores del municipio Arroyo Naranjo, a partir de las 8:40 PM, quedó restablecido el servicio eléctrico afectado por manipulación en las líneas en el sigu"
+ },
+ "128568": {
+  "fecha": "2026-12-24T04:52:32+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de la 12:51 AM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325: Alrededores d"
  }
 }

@@ -1,26 +1,4 @@
 {
- "125590": {
-  "fecha": "2026-12-17T18:38:43+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🔴⚡️Consumidores del municipio Cerro, a partir de las 2:37 PM, por trabajos de manipulación en las líneas se afecta el servicio eléctrico en el siguiente circuit"
- },
- "125588": {
-  "fecha": "2026-12-17T18:37:41+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "S514"
-  ],
-  "solo_regex": [
-   "A490"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 2:36 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉A490(S514): Reparto Diezmero, Veracr"
- },
  "125614": {
   "fecha": "2026-12-17T19:19:25+00:00",
   "tipo_llm": "deficit",
@@ -1483,5 +1461,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito 1244 a partir de las 1:57PM✅"
+ },
+ "128763": {
+  "fecha": "2026-12-24T18:45:11+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1218"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1218 a partir de las 2:44PM✅"
+ },
+ "128761": {
+  "fecha": "2026-12-24T18:39:49+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PZ16"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito PZ16 a partir de las 2:35PM✅"
  }
 }

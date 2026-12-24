@@ -1481,5 +1481,20 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 5:16 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta,"
+ },
+ "128643": {
+  "fecha": "2026-12-24T10:01:39+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "A1425",
+   "A1516",
+   "C8",
+   "GC7",
+   "H442",
+   "OP319",
+   "OP408"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:01 AM se afectan 28 MW distribuidos en 10 circuitos de distribución. A continuación, s"
  }
 }

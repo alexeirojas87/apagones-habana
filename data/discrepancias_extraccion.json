@@ -1457,5 +1457,45 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito PZ7 a partir de las 3:09PM✅"
+ },
+ "128781": {
+  "fecha": "2026-12-24T19:59:11+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG940",
+   "PG980"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito en la Subestación pertenecientes a los circuitos PG940 y PG980 a partir de"
+ },
+ "128780": {
+  "fecha": "2026-12-24T19:57:02+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG313",
+   "SG315"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG313 y SG315 partir de las 3:55 PM✅"
+ },
+ "128779": {
+  "fecha": "2026-12-24T19:54:11+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1470",
+   "PG930",
+   "PG970"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito en la Subestación pertenecientes a los circuitos PG930, A1470 y PG970 a pa"
+ },
+ "128773": {
+  "fecha": "2026-12-24T19:36:14+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PZ16"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito PZ16 a partir de las 3:34PM✅"
  }
 }

@@ -1538,5 +1538,14 @@
    "OP325"
   ],
   "extracto": "‼️Consumidores del municipio Cerro Plaza y Centro Habana, a partir de las 4:34PM se afecta el servicio eléctrico por manipulaciones en las líneas en el siguient"
+ },
+ "128798": {
+  "fecha": "2026-12-24T21:43:51+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "OP325"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito OP325 a partir de las 5:41PM✅"
  }
 }

@@ -1474,5 +1474,14 @@
   ],
   "solo_regex": [],
   "extracto": "📉📣Informamos a los clientes de los municipios Diez de Octubre y Arroyo Naranjo pertenecientes a la Subestación Apolo, que en el proceso de rotación se encuentra"
+ },
+ "128756": {
+  "fecha": "2026-12-24T17:59:43+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1244"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito 1244 a partir de las 1:57PM✅"
  }
 }

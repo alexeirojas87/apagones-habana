@@ -1,14 +1,4 @@
 {
- "125397": {
-  "fecha": "2026-12-17T09:35:10+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218",
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 5:34AM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉L315: Avenida 21 "
- },
  "125465": {
   "fecha": "2026-12-17T13:19:36+00:00",
   "tipo_llm": "deficit",

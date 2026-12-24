@@ -1,26 +1,4 @@
 {
- "125514": {
-  "fecha": "2026-12-17T15:48:45+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅Consumidores del municipio Cerro, a partir de las 11:48 AM quedó restablecido el servicio eléctrico afectado por trabajos de mantenimiento en el siguiente circ"
- },
- "125511": {
-  "fecha": "2026-12-17T15:40:15+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🔴⚡️Consumidores del municipio Cerro, a partir de las 11:40 AM, por trabajos de mantenimiento se afecta el servicio eléctrico en el siguiente circuito completo: "
- },
  "125517": {
   "fecha": "2026-12-17T16:06:50+00:00",
   "tipo_llm": "restablecimiento",
@@ -1478,5 +1456,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito D640 a partir de las 10:39AM✅"
+ },
+ "128736": {
+  "fecha": "2026-12-24T15:37:19+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1203"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por la avería por primario partido pertenecientes al circuito A1203 a partir de las 11:35AM✅"
  }
 }

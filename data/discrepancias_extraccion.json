@@ -1,24 +1,4 @@
 {
- "125251": {
-  "fecha": "2026-12-17T01:18:34+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "S514"
-  ],
-  "solo_regex": [
-   "A490"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 08:52 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉A490(S514): Reparto Diezmero, Verac"
- },
- "125248": {
-  "fecha": "2026-12-17T01:05:47+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A815"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A815 a partir de las 9:00 PM✅"
- },
  "125263": {
   "fecha": "2026-12-17T01:49:03+00:00",
   "tipo_llm": "restablecimiento",

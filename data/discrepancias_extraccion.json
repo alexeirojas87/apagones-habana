@@ -1527,5 +1527,25 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos A820, D836, 2203 y 2204 a partir de las 4:0"
+ },
+ "128792": {
+  "fecha": "2026-12-24T20:36:00+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito P325 a partir de las 4:35PM✅"
+ },
+ "128789": {
+  "fecha": "2026-12-24T20:34:34+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "‼️Consumidores del municipio Cerro Plaza y Centro Habana, a partir de las 4:34PM se afecta el servicio eléctrico por manipulaciones en las líneas en el siguient"
  }
 }

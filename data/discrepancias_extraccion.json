@@ -1,29 +1,4 @@
 {
- "125672": {
-  "fecha": "2026-12-17T22:27:30+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1006",
-   "A1007",
-   "A1008",
-   "A1009",
-   "A465",
-   "D631",
-   "D633",
-   "D634"
-  ],
-  "solo_regex": [],
-  "extracto": "📉Consumidores de los municipios 10 de Octubre y Arroyo Naranjo, por EMERGENCIA en la GENERACIÓN se interrumpe la rotación de los circuitos de la Subestación APO"
- },
- "125666": {
-  "fecha": "2026-12-17T22:06:36+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A980"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:04 PM se afectan 291 MW distribuidos en 117circuitos de distribución. A continuación, "
- },
  "125693": {
   "fecha": "2026-12-18T00:40:37+00:00",
   "tipo_llm": "afectacion",

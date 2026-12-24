@@ -1522,5 +1522,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito OP325 a partir de las 5:41PM✅"
+ },
+ "128808": {
+  "fecha": "2026-12-24T23:06:11+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "CPP20"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo pertenecientes al circuito CPP20 a partir de las 7:05PM✅"
  }
 }

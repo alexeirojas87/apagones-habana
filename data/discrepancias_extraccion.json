@@ -1593,5 +1593,14 @@
    "PG970"
   ],
   "extracto": "🔴⚡️Consumidores del municipio Arroyo Naranjo, a partir de las 8:22 PM, por manipulación en las líneas se afecta el servicio eléctrico en los siguientes circuito"
+ },
+ "128509": {
+  "fecha": "2026-12-24T00:45:29+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [],
+  "solo_regex": [
+   "PG970"
+  ],
+  "extracto": "✅Consumidores del municipio Arroyo Naranjo, a partir de las 8:40 PM, quedó restablecido el servicio eléctrico afectado por manipulación en las líneas en el sigu"
  }
 }

@@ -1,15 +1,4 @@
 {
- "125336": {
-  "fecha": "2026-12-17T05:06:26+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 1:05AM queda restablecido el servicio eléctrico en los siguientes circuitos: 👉P322: Alrededores de calles Sitios"
- },
  "125368": {
   "fecha": "2026-12-17T06:39:28+00:00",
   "tipo_llm": "afectacion",

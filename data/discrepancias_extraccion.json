@@ -1,14 +1,4 @@
 {
- "125234": {
-  "fecha": "2026-12-17T00:03:41+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "D632",
-   "D633"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes a los circuitos D632 y D633 a partir de las 8:02 PM✅"
- },
  "125251": {
   "fecha": "2026-12-17T01:18:34+00:00",
   "tipo_llm": "restablecimiento",
@@ -1594,5 +1584,14 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 07:39 PM queda restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta"
+ },
+ "128508": {
+  "fecha": "2026-12-24T00:27:18+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [],
+  "solo_regex": [
+   "PG970"
+  ],
+  "extracto": "🔴⚡️Consumidores del municipio Arroyo Naranjo, a partir de las 8:22 PM, por manipulación en las líneas se afecta el servicio eléctrico en los siguientes circuito"
  }
 }

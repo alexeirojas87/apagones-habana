@@ -1,23 +1,4 @@
 {
- "125501": {
-  "fecha": "2026-12-17T15:09:05+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "✅ Consumidores del municipio Playa , queda restablecido el servicio eléctrico afectado por disparo del circuito en el: 👉A1219(A1218): Avenida 25 desde 146 y 150"
- },
- "125498": {
-  "fecha": "2026-12-17T15:02:25+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218",
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 10:59 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉(A1218/A1223): Repartos Los Avionci"
- },
  "125514": {
   "fecha": "2026-12-17T15:48:45+00:00",
   "tipo_llm": "restablecimiento",

@@ -1456,5 +1456,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por la avería por primario partido pertenecientes al circuito A1203 a partir de las 11:35AM✅"
+ },
+ "128743": {
+  "fecha": "2026-12-24T16:37:44+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PZ1"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito PZ1 a partir de las 12:35PM✅"
  }
 }

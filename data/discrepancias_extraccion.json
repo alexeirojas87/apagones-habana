@@ -1685,5 +1685,26 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito 2073 a partir de las 12:28AM✅"
+ },
+ "128888": {
+  "fecha": "2026-12-25T05:15:40+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1009",
+   "A465",
+   "D633"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos A465, A1009 y D633 a partir de las 1:12 AM✅"
+ },
+ "128887": {
+  "fecha": "2026-12-25T05:14:55+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A980",
+   "H341"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos H341 y A980 a partir de las 1:10 AM✅"
  }
 }

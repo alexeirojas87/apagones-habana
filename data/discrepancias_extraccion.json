@@ -1,22 +1,4 @@
 {
- "126009": {
-  "fecha": "2026-12-18T17:11:42+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SG314"
-  ],
-  "solo_regex": [],
-  "extracto": "📣✅Restablecido el servicio eléctrico a partir de las 1:11 PM,en los siguientes circuitos que se encontraban afectados por mantenimiento en las líneas: 👉SG312:Al"
- },
- "126008": {
-  "fecha": "2026-12-18T17:09:53+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "SG314"
-  ],
-  "solo_regex": [],
-  "extracto": "🔴⚡️Informamos a la población que a partir de las 1:09 PM, por mantenimiento en las líneas se afecta el servicio eléctrico en los siguientes circuitos: 👉SG312:Al"
- },
  "126059": {
   "fecha": "2026-12-18T18:13:32+00:00",
   "tipo_llm": "afectacion",
@@ -1636,5 +1618,26 @@
    "OP325"
   ],
   "extracto": "🔴⚡️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 12:47 PM, por trabajos de manipulación en las líneas se afecta el servicio eléct"
+ },
+ "129070": {
+  "fecha": "2026-12-25T17:17:13+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de la 1:17 PM quedó restablecido el servicio eléctrico afectado por trabajos de manipulac"
+ },
+ "129069": {
+  "fecha": "2026-12-25T17:04:57+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "274",
+   "310"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨⚡️Consumidores del municipio Lisa, a partir de las 1:00 PM, se detectó una AVERÍA PRIMARIA en 274 y 310que afecta el servicio eléctrico en el siguiente cuadran"
  }
 }

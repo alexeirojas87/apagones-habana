@@ -1576,5 +1576,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito CPP20 a partir de las 8:40PM✅"
+ },
+ "128835": {
+  "fecha": "2026-12-25T01:57:55+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG930"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes pertenecientes al circuito PG930 (Repartos Averoff, El Retiro, El Calvario, María Antonia. Cuadrante desde Ca"
+ },
+ "128832": {
+  "fecha": "2026-12-25T01:41:57+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "C10"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes pertenecientes al circuito C10 (parte del reparto Casino Deportivo) a partir de las 9:29PM✅"
  }
 }

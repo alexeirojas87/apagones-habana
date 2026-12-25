@@ -1702,5 +1702,26 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito L323 a partir de las 6:15 AM✅"
+ },
+ "128949": {
+  "fecha": "2026-12-25T11:23:44+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "H446"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito H446 a partir de las 7:23 AM✅"
+ },
+ "128948": {
+  "fecha": "2026-12-25T11:21:00+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG930",
+   "PG940",
+   "PG970",
+   "PG980"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo en la Subestación pertenecientes a los circuitos PG930, PG940, PG970 y PG980 a partir d"
  }
 }

@@ -27,15 +27,6 @@
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:16 PM se afectan 176 MW distribuidos en 74 circuitos de distribución. A continuación, "
  },
- "125984": {
-  "fecha": "2026-12-18T16:01:43+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SF581"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito SF581 a partir de las 12:00 PM✅"
- },
  "125998": {
   "fecha": "2026-12-18T16:48:54+00:00",
   "tipo_llm": "restablecimiento",
@@ -1660,5 +1651,16 @@
   ],
   "solo_regex": [],
   "extracto": "✅Se le informa a los clientes del municipio Playa pertenecientes al circuito L317, que se encontraba transferida su carga temporalmente al circuito L322, ya se "
+ },
+ "129047": {
+  "fecha": "2026-12-25T15:50:32+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 11:50 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325:"
  }
 }

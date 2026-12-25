@@ -1649,5 +1649,41 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes a los circuitos T41 y T44 a partir de las 11:08 PM✅"
+ },
+ "128865": {
+  "fecha": "2026-12-25T04:00:07+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1440"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1440 a partir de las 11:58 PM✅"
+ },
+ "128864": {
+  "fecha": "2026-12-25T03:55:07+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "D631"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito D631 partir de las 11:53 PM✅"
+ },
+ "128863": {
+  "fecha": "2026-12-25T03:48:51+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG316"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimientos en las líneas pertenecientes al circuito SG316 a partir de las 11:46 PM✅"
+ },
+ "128860": {
+  "fecha": "2026-12-25T03:42:48+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1219"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito A1219 a partir de las 11:42PM✅"
  }
 }

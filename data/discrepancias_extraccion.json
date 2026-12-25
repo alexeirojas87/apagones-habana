@@ -1630,5 +1630,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes pertenecientes al circuito PG930 (Repartos Averoff, El Retiro, El Calvario, María Antonia. Cuadrante desde Ca"
+ },
+ "128850": {
+  "fecha": "2026-12-25T02:31:09+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG940"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito PG940 a partir de las 10:30 PM✅"
  }
 }

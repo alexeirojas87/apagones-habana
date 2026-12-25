@@ -1,13 +1,4 @@
 {
- "125693": {
-  "fecha": "2026-12-18T00:40:37+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "S514"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 08:38 PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1042: Alturas "
- },
  "125703": {
   "fecha": "2026-12-18T01:07:39+00:00",
   "tipo_llm": "deficit",
@@ -1549,5 +1540,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes pertenecientes al circuito 2205 ✅"
+ },
+ "128820": {
+  "fecha": "2026-12-25T00:42:17+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1223"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1223 a partir de las 8:41PM✅"
  }
 }

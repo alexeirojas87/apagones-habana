@@ -1,13 +1,4 @@
 {
- "126087": {
-  "fecha": "2026-12-18T19:49:17+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "A1075"
-  ],
-  "solo_regex": [],
-  "extracto": "🔴⚡️ Consumidores del municipio Guanabacoa ,se localiza AVERÍA PRIMARIA que afecta una parte del siguiente circuito (A1075): 👉 Avenida Monumental Km 13 ½ . Escue"
- },
  "126106": {
   "fecha": "2026-12-18T20:50:14+00:00",
   "tipo_llm": "afectacion",

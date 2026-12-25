@@ -1,13 +1,4 @@
 {
- "125998": {
-  "fecha": "2026-12-18T16:48:54+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 12:45PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉A1219(A1218): Avenida 25 desde 146 y"
- },
  "126009": {
   "fecha": "2026-12-18T17:11:42+00:00",
   "tipo_llm": "restablecimiento",
@@ -1634,5 +1625,16 @@
    "OP325"
   ],
   "extracto": "✅Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 11:50 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325:"
+ },
+ "129064": {
+  "fecha": "2026-12-25T16:47:42+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🔴⚡️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 12:47 PM, por trabajos de manipulación en las líneas se afecta el servicio eléct"
  }
 }

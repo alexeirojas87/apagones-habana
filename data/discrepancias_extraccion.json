@@ -1,24 +1,4 @@
 {
- "125954": {
-  "fecha": "2026-12-18T15:14:08+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "S514"
-  ],
-  "solo_regex": [
-   "A490"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 10:28 am quedó restablecido el servicio eléctrico en el siguiente circuito: 👉A490(S514): Reparto Diezmero, Verac"
- },
- "125949": {
-  "fecha": "2026-12-18T15:11:46+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "1248"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Consumidores del municipio Plaza, a partir de las 10:55 AM culmina el Mantenimiento en lineas, se afecta el servicio por deficit de generacion en el siguiente "
- },
  "125989": {
   "fecha": "2026-12-18T16:29:53+00:00",
   "tipo_llm": "restablecimiento",
@@ -1671,5 +1651,14 @@
    "OP325"
   ],
   "extracto": "‼️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 10:15 AM, por disparo del circuito se afecta el servicio eléctrico en el siguient"
+ },
+ "129028": {
+  "fecha": "2026-12-25T15:17:53+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L322"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Se le informa a los clientes del municipio Playa pertenecientes al circuito L317, que se encontraba transferida su carga temporalmente al circuito L322, ya se "
  }
 }

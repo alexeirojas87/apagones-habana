@@ -1678,5 +1678,16 @@
   ],
   "solo_regex": [],
   "extracto": "🔔📣Se le informa a los clientes del municipio Marianao pertenecientes al circuito D1280, que se ha transferido temporalmente la carga al circuito 2076 el siguien"
+ },
+ "129001": {
+  "fecha": "2026-12-25T14:15:48+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "‼️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 10:15 AM, por disparo del circuito se afecta el servicio eléctrico en el siguient"
  }
 }

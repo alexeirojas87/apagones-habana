@@ -1531,5 +1531,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo pertenecientes al circuito CPP20 a partir de las 7:05PM✅"
+ },
+ "128814": {
+  "fecha": "2026-12-24T23:31:59+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1545"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1545 a partir de las 7:30 PM✅"
  }
 }

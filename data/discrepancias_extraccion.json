@@ -1723,5 +1723,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito H446 a partir de las 7:49 AM✅"
+ },
+ "128970": {
+  "fecha": "2026-12-25T12:47:17+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "2076",
+   "D1280"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔📣Se le informa a los clientes del municipio Marianao pertenecientes al circuito D1280, que se ha transferido temporalmente la carga al circuito 2076 el siguien"
  }
 }

@@ -1540,5 +1540,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1545 a partir de las 7:30 PM✅"
+ },
+ "128817": {
+  "fecha": "2026-12-25T00:23:06+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "2205"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes pertenecientes al circuito 2205 ✅"
  }
 }

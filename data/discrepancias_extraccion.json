@@ -1,23 +1,4 @@
 {
- "125822": {
-  "fecha": "2026-12-18T10:26:33+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 6:25 AM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Av"
- },
- "125813": {
-  "fecha": "2026-12-18T10:07:04+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218",
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 6:06 AM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉L323: Cuadrante "
- },
  "125849": {
   "fecha": "2026-12-18T11:58:21+00:00",
   "tipo_llm": "afectacion",
@@ -1712,5 +1693,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1218 a partir de las 2:40AM✅"
+ },
+ "128934": {
+  "fecha": "2026-12-25T10:24:27+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L323"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito L323 a partir de las 6:15 AM✅"
  }
 }

@@ -1,14 +1,4 @@
 {
- "125762": {
-  "fecha": "2026-12-18T05:32:44+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218",
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de la 1:31 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉1160: Calle 49 desde calles 26 y 2"
- },
  "125797": {
   "fecha": "2026-12-18T08:44:25+00:00",
   "tipo_llm": "restablecimiento",
@@ -1706,5 +1696,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos H341 y A980 a partir de las 1:10 AM✅"
+ },
+ "128897": {
+  "fecha": "2026-12-25T05:36:53+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "SG316"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito SG316 a partir de las 1:35 AM✅"
+ },
+ "128896": {
+  "fecha": "2026-12-25T05:35:48+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A465"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A465 a partir de las 1:34 AM✅"
  }
 }

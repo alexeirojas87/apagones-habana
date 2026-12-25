@@ -1594,5 +1594,41 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes pertenecientes al circuito C10 (parte del reparto Casino Deportivo) a partir de las 9:29PM✅"
+ },
+ "128849": {
+  "fecha": "2026-12-25T02:28:08+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1440"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Reparada la avería primaria y restablecido el servicio eléctrico a los clientes pertenecientes al circuito A1440 partir de las 10:26 PM✅"
+ },
+ "128847": {
+  "fecha": "2026-12-25T02:22:00+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PZ16"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo pertenecientes al circuito PZ16 a partir de las 10:19 PM✅"
+ },
+ "128843": {
+  "fecha": "2026-12-25T02:15:35+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "H341"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo por mal tiempo pertenecientes al circuito H341 a partir de las 10:14 PM✅"
+ },
+ "128841": {
+  "fecha": "2026-12-25T02:11:00+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG930"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes pertenecientes al circuito PG930 (Repartos Averoff, El Retiro, El Calvario, María Antonia. Cuadrante desde Ca"
  }
 }

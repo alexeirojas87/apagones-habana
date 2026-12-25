@@ -1,32 +1,4 @@
 {
- "125989": {
-  "fecha": "2026-12-18T16:29:53+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SG314"
-  ],
-  "solo_regex": [],
-  "extracto": "📣✅Restablecido el servicio eléctrico a partir de las 12:22 AM,en los siguientes circuitos que se encontraban afectados por mantenimiento en las líneas: 👉SG312:A"
- },
- "125988": {
-  "fecha": "2026-12-18T16:28:29+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "SG314"
-  ],
-  "solo_regex": [],
-  "extracto": "🔴⚡️Informamos a la población que a partir de las 12:20 AM, por mantenimiento en las líneas se afecta el servicio eléctrico en los siguientes circuitos: 👉SG312:A"
- },
- "125986": {
-  "fecha": "2026-12-18T16:17:03+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "D1050",
-   "D1055"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:16 PM se afectan 176 MW distribuidos en 74 circuitos de distribución. A continuación, "
- },
  "125998": {
   "fecha": "2026-12-18T16:48:54+00:00",
   "tipo_llm": "restablecimiento",

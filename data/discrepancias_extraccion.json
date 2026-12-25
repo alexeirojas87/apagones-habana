@@ -1,13 +1,4 @@
 {
- "125849": {
-  "fecha": "2026-12-18T11:58:21+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "SG315"
-  ],
-  "solo_regex": [],
-  "extracto": "‼️Consumidores del municipio Boyeros, por disparo del circuito se afecta el servicio eléctrico a partir de las 7:55 AM en los siguientes circuitos: 👉SG313: Alre"
- },
  "125851": {
   "fecha": "2026-12-18T12:03:01+00:00",
   "tipo_llm": "restablecimiento",
@@ -1723,5 +1714,24 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo en la Subestación pertenecientes a los circuitos PG930, PG940, PG970 y PG980 a partir d"
+ },
+ "128954": {
+  "fecha": "2026-12-25T11:49:48+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "A980",
+   "H446"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔📣 Informamos a los consumidores del municipio 10 de Octubre que de manera temporal se encuentra transferida la carga del Hospital Materno Hijas de Galicia al c"
+ },
+ "128953": {
+  "fecha": "2026-12-25T11:49:17+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "H446"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito H446 a partir de las 7:49 AM✅"
  }
 }

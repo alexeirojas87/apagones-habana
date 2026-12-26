@@ -1458,5 +1458,14 @@
   ],
   "solo_regex": [],
   "extracto": "🟢✔️Consumidores del municipio Playa, queda restablecida la vía libre por emergencia para reparar puente primario en 1ra y 44 que afectaba el servicio eléctrico "
+ },
+ "129284": {
+  "fecha": "2026-12-26T15:55:12+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [],
+  "solo_regex": [
+   "L322"
+  ],
+  "extracto": "🚨‼️Consumidores del Municipio Playa se encuentran afectados por puente primario partido por impacto de camión en 96A entre 1ra y 3ra afectando el servicio eléct"
  }
 }

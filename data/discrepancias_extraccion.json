@@ -1,22 +1,4 @@
 {
- "126259": {
-  "fecha": "2026-12-19T04:13:27+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "L315"
-  ],
-  "solo_regex": [],
-  "extracto": "✅⚡️ Consumidores del municipio Playa, a partir de las 12:07 AM se restableció el servicio eléctrico que se afectaba por AVERÍA PRIMARIA en una parte del siguien"
- },
- "126256": {
-  "fecha": "2026-12-19T04:08:23+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P317"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de las 12:08 AM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉C14: Alrededores de calles Washi"
- },
  "126278": {
   "fecha": "2026-12-19T05:23:59+00:00",
   "tipo_llm": "afectacion",
@@ -45,15 +27,6 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 4:43AM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Ave"
- },
- "126251": {
-  "fecha": "2026-12-19T04:04:22+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "C8"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:02 AM se afectan 251 MW distribuidos en 99 circuitos de distribución. A continuación, "
  },
  "126354": {
   "fecha": "2026-12-19T10:00:06+00:00",

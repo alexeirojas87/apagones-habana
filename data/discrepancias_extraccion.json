@@ -1,13 +1,4 @@
 {
- "126412": {
-  "fecha": "2026-12-19T13:59:35+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "✅📣Informamos a la población que a partir de la 09:52 AM, quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉1241: Avenida 1ra desde calle 38"
- },
  "126425": {
   "fecha": "2026-12-19T14:17:04+00:00",
   "tipo_llm": "restablecimiento",
@@ -1439,5 +1430,14 @@
   ],
   "solo_regex": [],
   "extracto": "🛑⚡️ Consumidores de los municipios Plaza y Playa, partir de las 10:46 PM se detectó una avería secundaria por transformador dañado en: 👉 Calzada entre 8 y 10. V"
+ },
+ "129261": {
+  "fecha": "2026-12-26T13:54:40+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "GC18"
+  ],
+  "solo_regex": [],
+  "extracto": "✅ Restablecido el servicio eléctrico a las 9:56 am a los consumidores del municipio Habana del Este por Disparo del circuito que afectaba el siguiente circuito "
  }
 }

@@ -1,22 +1,4 @@
 {
- "126425": {
-  "fecha": "2026-12-19T14:17:04+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "🟢✅Restablecido el servicio eléctrico a los Consumidores de los Municipios Playa, Lisa que a partir de las 10:15 AM que se encontraban afectados por disparo del "
- },
- "126416": {
-  "fecha": "2026-12-19T14:02:31+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "‼️Consumidores del municipio Lisa, a partir de las 09:59 AM por disparo del circuito se afecta el servicio eléctrico en los siguientes circuitos: 👉A1218(A1223):"
- },
  "126524": {
   "fecha": "2026-12-19T17:54:22+00:00",
   "tipo_llm": "averia",
@@ -1439,5 +1421,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅ Restablecido el servicio eléctrico a las 9:56 am a los consumidores del municipio Habana del Este por Disparo del circuito que afectaba el siguiente circuito "
+ },
+ "129262": {
+  "fecha": "2026-12-26T14:23:04+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "R454"
+  ],
+  "solo_regex": [],
+  "extracto": "✅ Restablecido el servicio eléctrico a las 10:14 am a los consumidores del municipio Guanabacoa por Disparo del circuito que afectaba el siguiente circuito comp"
  }
 }

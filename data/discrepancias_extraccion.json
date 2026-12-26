@@ -1,13 +1,4 @@
 {
- "126278": {
-  "fecha": "2026-12-19T05:23:59+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "PZ24"
-  ],
-  "solo_regex": [],
-  "extracto": "🔴⚡️Consumidores del municipio Plaza, a partir de la 1:22 AM, por Mantenimiento en lineas se afecta el servicio eléctrico en el siguiente circuito completo: Pz24"
- },
  "126319": {
   "fecha": "2026-12-19T08:09:37+00:00",
   "tipo_llm": "restablecimiento",

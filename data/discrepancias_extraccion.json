@@ -1453,5 +1453,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Consumidores del municipio Playa, por MANTENIMIENTO en las LINEAS, se restableció el servicio eléctrico a partir de la 1:58 PM en los siguientes circuitos: 👉L"
+ },
+ "129351": {
+  "fecha": "2026-12-26T21:52:46+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1470"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores del municipio Arroyo Naranjo, a partir de las 5:48 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉PG970(A1470): Reparto"
  }
 }

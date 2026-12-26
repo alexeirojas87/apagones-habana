@@ -1533,5 +1533,14 @@
   ],
   "solo_regex": [],
   "extracto": "🚨⚡️Consumidores del municipio Lisa, a partir de las 1:00 PM, se detectó una AVERÍA PRIMARIA en 274 y 310que afecta el servicio eléctrico en el siguiente cuadran"
+ },
+ "129184": {
+  "fecha": "2026-12-26T02:46:53+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "1245"
+  ],
+  "solo_regex": [],
+  "extracto": "🛑⚡️ Consumidores de los municipios Plaza y Playa, partir de las 10:46 PM se detectó una avería secundaria por transformador dañado en: 👉 Calzada entre 8 y 10. V"
  }
 }

@@ -1,13 +1,4 @@
 {
- "126524": {
-  "fecha": "2026-12-19T17:54:22+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "1243"
-  ],
-  "solo_regex": [],
-  "extracto": "‼️👷‍♂️Consumidores del municipio Playa, a partir de las 01:49 PM se afecto el servicio eléctrico por disparo del circuito por POSIBLE AVERÌA en los siguientes c"
- },
  "126543": {
   "fecha": "2026-12-19T18:40:27+00:00",
   "tipo_llm": "afectacion",
@@ -1476,5 +1467,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Consumidores del municipio Playa, a partir de las 12:07 PM quedó restablecido el servicio eléctrico afectado por avería primaria en una parte del siguiente cir"
+ },
+ "129305": {
+  "fecha": "2026-12-26T17:52:22+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L317"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Reiteramos a los consumidores del municipio Playa que quedó restablecido el servicio eléctrico en el siguiente circuito: 👉L322(L317): Cuadrante de avenida 3raA"
  }
 }

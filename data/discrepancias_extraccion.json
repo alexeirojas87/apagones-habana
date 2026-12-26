@@ -1,25 +1,4 @@
 {
- "126566": {
-  "fecha": "2026-12-19T19:23:46+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "A1071",
-   "A1075",
-   "A318",
-   "C10",
-   "L317",
-   "L322",
-   "P318",
-   "P325",
-   "PZ1",
-   "PZ13",
-   "PZ19",
-   "PZ5",
-   "SF581"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:22 PM se afectan 112 MW distribuidos en 44 circuitos de distribución. A continuación, "
- },
  "126602": {
   "fecha": "2026-12-19T20:47:22+00:00",
   "tipo_llm": "afectacion",

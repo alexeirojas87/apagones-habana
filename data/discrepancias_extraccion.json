@@ -1430,5 +1430,33 @@
   ],
   "solo_regex": [],
   "extracto": "✅ Restablecido el servicio eléctrico a las 10:14 am a los consumidores del municipio Guanabacoa por Disparo del circuito que afectaba el siguiente circuito comp"
+ },
+ "129273": {
+  "fecha": "2026-12-26T14:51:02+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "L317"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio Playa, a partir de las 10:49 AM, por disparo del circuito se afecta el servicio eléctrico en el siguiente circuito: 👉L322(L317): 9n"
+ },
+ "129272": {
+  "fecha": "2026-12-26T14:50:19+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L317"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores del municipio Playa, a partir de las 10:48 AM quedó restablecido el servicio eléctrico afectado por disparo del circuito en el siguiente circuito:"
+ },
+ "129265": {
+  "fecha": "2026-12-26T14:32:35+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1243",
+   "1244"
+  ],
+  "solo_regex": [],
+  "extracto": "🟢✔️Consumidores del municipio Playa, queda restablecida la vía libre por emergencia para reparar puente primario en 1ra y 44 que afectaba el servicio eléctrico "
  }
 }

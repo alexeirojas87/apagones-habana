@@ -1,15 +1,4 @@
 {
- "126672": {
-  "fecha": "2026-12-20T00:01:26+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 8:00 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta,"
- },
  "126697": {
   "fecha": "2026-12-20T01:22:16+00:00",
   "tipo_llm": "deficit",
@@ -1481,5 +1470,16 @@
   ],
   "solo_regex": [],
   "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:05 PM se afectan 60 MW distribuidos en 25 circuitos de distribución. A continuación, s"
+ },
+ "129397": {
+  "fecha": "2026-12-26T23:32:35+00:00",
+  "tipo_llm": "otro",
+  "solo_llm": [
+   "S514"
+  ],
+  "solo_regex": [
+   "A425"
+  ],
+  "extracto": "⭕️⚡️Consumidores del municipio Arroyo Naranjo, a partir de las 7:25 PM por Vía Libre por mantenimiento se afecta el servicio eléctrico en una parte del siguient"
  }
 }

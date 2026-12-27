@@ -1436,5 +1436,30 @@
   ],
   "solo_regex": [],
   "extracto": "‼️Consumidores del municipio 10 de Octubre,a partir de las 10:13 AM por avería secundaria por transformador dañado se afecta el servicio eléctrico en la siguien"
+ },
+ "129493": {
+  "fecha": "2026-12-27T13:03:12+00:00",
+  "tipo_llm": "deficit",
+  "solo_llm": [
+   "1175",
+   "1249",
+   "2074",
+   "A1380",
+   "A1425",
+   "A1516",
+   "C10",
+   "C7",
+   "GC14",
+   "GC19",
+   "H341",
+   "OP319",
+   "P318",
+   "PZ13",
+   "PZ16",
+   "R461",
+   "S513"
+  ],
+  "solo_regex": [],
+  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 09:02 AM se afectan 46 MW distribuidos en 18 circuitos de distribución. A continuación, s"
  }
 }

@@ -1,32 +1,4 @@
 {
- "127029": {
-  "fecha": "2026-12-20T20:20:37+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "OP329"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito OP329 a partir de las 4:20 PM✅"
- },
- "127028": {
-  "fecha": "2026-12-20T20:20:13+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SF581"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulación en la líneas pertenecientes al circuito SF581 a partir de las 4:18 PM✅"
- },
- "127019": {
-  "fecha": "2026-12-20T20:09:39+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "D632",
-   "D633"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulación en la líneas pertenecientes a los circuitos D632 y D633 a partir de las 4:08 PM✅"
- },
  "127091": {
   "fecha": "2026-12-21T00:01:05+00:00",
   "tipo_llm": "restablecimiento",

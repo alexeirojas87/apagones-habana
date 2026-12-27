@@ -1,14 +1,4 @@
 {
- "126949": {
-  "fecha": "2026-12-20T16:40:21+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1470",
-   "D1100"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Concluida la Vía Libre y restablecido el servicio eléctrico a los clientes pertenecientes al circuito D1100 y A1470 a partir de las 12:39 PM✅"
- },
  "126966": {
   "fecha": "2026-12-20T17:16:01+00:00",
   "tipo_llm": "restablecimiento",

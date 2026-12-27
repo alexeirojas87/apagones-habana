@@ -1427,5 +1427,14 @@
   ],
   "solo_regex": [],
   "extracto": "🛑⚡️Consumidores del municipio San Miguel del Padrón , se localizó una avería secundaria por transformador dañado que afecta el servicio eléctrico en el siguient"
+ },
+ "129517": {
+  "fecha": "2026-12-27T14:33:25+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "D631"
+  ],
+  "solo_regex": [],
+  "extracto": "‼️Consumidores del municipio 10 de Octubre,a partir de las 10:13 AM por avería secundaria por transformador dañado se afecta el servicio eléctrico en la siguien"
  }
 }

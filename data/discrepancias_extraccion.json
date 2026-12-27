@@ -1,13 +1,4 @@
 {
- "126862": {
-  "fecha": "2026-12-20T11:59:32+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "‼️Consumidores del municipio Playa, a partir de las 7:57AM se afecta el servicio eléctrico por mantenimiento en las líneas en el siguiente circuito: 👉A1218(A122"
- },
  "126864": {
   "fecha": "2026-12-20T12:16:07+00:00",
   "tipo_llm": "restablecimiento",

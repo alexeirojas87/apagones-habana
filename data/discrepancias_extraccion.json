@@ -1356,5 +1356,16 @@
   ],
   "solo_regex": [],
   "extracto": "‼️Consumidores del municipio 10 de Octubre,a partir de las 11:59 AM por avería secundaria por transformador dañado se afecta el servicio eléctrico en la siguien"
+ },
+ "129584": {
+  "fecha": "2026-12-27T21:53:27+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 5:47 PM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉P325: Alrededores d"
  }
 }

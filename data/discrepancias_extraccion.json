@@ -1456,5 +1456,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Reiteramos a los consumidores del municipio Arroyo Naranjo que se mantiene restablecido el servicio eléctrico en los siguientes circuitos: 👉PG930: Repartos Ave"
+ },
+ "129469": {
+  "fecha": "2026-12-27T11:15:11+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "OP306"
+  ],
+  "solo_regex": [],
+  "extracto": "🛑⚡️Consumidores del municipio San Miguel del Padrón , se localizó una avería secundaria por transformador dañado que afecta el servicio eléctrico en el siguient"
  }
 }

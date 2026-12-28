@@ -1491,5 +1491,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Concluida la Vía Libre y restablecido el servicio eléctrico a los clientes pertenecientes al circuito H341 a partir de las 5:58 PM✅"
+ },
+ "129864": {
+  "fecha": "2026-12-28T22:28:47+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1009"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados pertenecientes al circuito A1009✅"
  }
 }

@@ -1451,5 +1451,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito A1218 a partir de las 9:05 AM✅"
+ },
+ "129774": {
+  "fecha": "2026-12-28T13:57:37+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "GC17"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados pertenecientes al circuito GC17 a partir de las 9: 49 AM✅"
  }
 }

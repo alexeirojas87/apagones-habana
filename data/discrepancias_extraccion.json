@@ -1433,5 +1433,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔔📣Informamos a los clientes del municipio Regla pertenecientes los circuitos A1425 y A1516, que a partir de las 08:10 AM se ha transferido temporalmente la carg"
+ },
+ "129762": {
+  "fecha": "2026-12-28T12:47:35+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "2204"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico parcialmente a los clientes afectados por disparo del circuito por posible avería pertenecientes al circuito 2204 a partir d"
  }
 }

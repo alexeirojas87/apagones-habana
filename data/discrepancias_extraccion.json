@@ -1393,5 +1393,36 @@
   ],
   "solo_regex": [],
   "extracto": "🚨📣Informamos a la población que a partir de las 06:08 pm se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉2076: Calle 81 "
+ },
+ "129646": {
+  "fecha": "2026-12-28T00:46:08+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 8:46 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325: Alrededores de calles Infanta,"
+ },
+ "129641": {
+  "fecha": "2026-12-28T00:38:37+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1470",
+   "D1100"
+  ],
+  "solo_regex": [],
+  "extracto": "✅ Consumidores del municipio Arroyo Naranjo a partir de las 8:30PM queda restablecido el servicio eléctrico que se encontraba afectado por una avería secundaria"
+ },
+ "129639": {
+  "fecha": "2026-12-28T00:33:45+00:00",
+  "tipo_llm": "averia",
+  "solo_llm": [
+   "A1470",
+   "D1100"
+  ],
+  "solo_regex": [],
+  "extracto": "🔴⚡️Consumidores del municipio Arroyo Naranjo, a partir de las 8:10 PM, por avería secundaria por transformador dañado se afecta el servicio eléctrico en la sigu"
  }
 }

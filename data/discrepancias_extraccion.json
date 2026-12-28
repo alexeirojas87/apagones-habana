@@ -1,33 +1,4 @@
 {
- "127380": {
-  "fecha": "2026-12-21T19:45:50+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1218",
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "✅ Consumidores del municipio Lisa a partir de las 3:44 PM, queda restablecido el servicio en el siguiente circuito : 👉(A1218/A1223): Repartos Los Avioncitos, Cu"
- },
- "127376": {
-  "fecha": "2026-12-21T19:41:16+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218",
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "‼️Consumidores del municipio Lisa, a partir de las 12:20 PM, por disparo del circuito se afecta el servicio eléctrico en el siguiente circuito: 👉(A1218/A1223): "
- },
- "127373": {
-  "fecha": "2026-12-21T19:34:18+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 3:34PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉A1219(A1218): Ave"
- },
  "127389": {
   "fecha": "2026-12-21T20:11:52+00:00",
   "tipo_llm": "deficit",
@@ -1494,5 +1465,15 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes pertenecientes al circuito SF581 a partir de las 2:40 PM✅"
+ },
+ "129819": {
+  "fecha": "2026-12-28T19:39:56+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L317",
+   "L322"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes a los circuitos L322 y L317 a partir de las 3:39PM✅"
  }
 }

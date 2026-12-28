@@ -1442,5 +1442,42 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados pertenecientes al circuito GC17 a partir de las 9: 49 AM✅"
+ },
+ "129794": {
+  "fecha": "2026-12-28T15:50:58+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A465"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito A465 a partir de las 11:49 AM✅"
+ },
+ "129793": {
+  "fecha": "2026-12-28T15:50:26+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "L317",
+   "L322"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes a los circuitos L322 y L317 a partir de las 11:48 A"
+ },
+ "129792": {
+  "fecha": "2026-12-28T15:47:53+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "1247"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito 1247 a partir de las 11:46 AM✅"
+ },
+ "129788": {
+  "fecha": "2026-12-28T15:40:37+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "D740"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito D740 a partir de las 11:38 AM✅"
  }
 }

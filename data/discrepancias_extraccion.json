@@ -1464,5 +1464,23 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes a los circuitos L322 y L317 a partir de las 3:39PM✅"
+ },
+ "129832": {
+  "fecha": "2026-12-28T21:28:53+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "H446"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados pertenecientes al circuito H446✅"
+ },
+ "129830": {
+  "fecha": "2026-12-28T21:09:38+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A845"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico PARCIALMENTE a los clientes pertenecientes al circuito A845 a partir de las 4:49 PM (se realizan trabajos de Vía Libre en la"
  }
 }

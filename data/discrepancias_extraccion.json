@@ -1468,5 +1468,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito D740 a partir de las 11:38 AM✅"
+ },
+ "129798": {
+  "fecha": "2026-12-28T16:52:38+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "H341"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico parcialmente a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito H341 a partir de las 12:52"
  }
 }

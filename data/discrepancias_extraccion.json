@@ -1,13 +1,4 @@
 {
- "127129": {
-  "fecha": "2026-12-21T01:25:10+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "L316"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por el disparo del circuito por posible avería pertenecientes al circuito L316 a partir de las 9:24"
- },
  "127136": {
   "fecha": "2026-12-21T02:07:26+00:00",
   "tipo_llm": "deficit",
@@ -1424,5 +1415,14 @@
   ],
   "solo_regex": [],
   "extracto": "🔴⚡️Consumidores del municipio Arroyo Naranjo, a partir de las 8:10 PM, por avería secundaria por transformador dañado se afecta el servicio eléctrico en la sigu"
+ },
+ "129660": {
+  "fecha": "2026-12-28T01:12:40+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A1009"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Consumidores del municipio 10 de octubre,a partir de las 8:50pm queda restablecido el servicio eléctrico que se encontraba afectado por una avería secundaria p"
  }
 }

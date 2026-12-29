@@ -1376,5 +1376,14 @@
    "H341"
   ],
   "extracto": "🚨📣Informamos a la población que a partir de las 4:45 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉H341(D631): Alre"
+ },
+ "130022": {
+  "fecha": "2026-12-29T21:05:26+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG940"
+  ],
+  "solo_regex": [],
+  "extracto": "✅📉Restablecido el servicio eléctrico a partir de las 5:05 PM a los clientes afectados por Disparo Automático por Frecuencia (DAF) en el circuito PG940✅📉"
  }
 }

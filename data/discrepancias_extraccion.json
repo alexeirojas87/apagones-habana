@@ -1396,5 +1396,16 @@
    "H341"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 5:40 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉H341(D631): Alrededores de calles Ag"
+ },
+ "130062": {
+  "fecha": "2026-12-29T22:50:26+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 6:50 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉PZ17: Hotel Gran"
  }
 }

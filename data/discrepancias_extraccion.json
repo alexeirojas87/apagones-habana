@@ -1385,5 +1385,16 @@
   ],
   "solo_regex": [],
   "extracto": "✅📉Restablecido el servicio eléctrico a partir de las 5:05 PM a los clientes afectados por Disparo Automático por Frecuencia (DAF) en el circuito PG940✅📉"
+ },
+ "130042": {
+  "fecha": "2026-12-29T21:41:04+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "OP408"
+  ],
+  "solo_regex": [
+   "H341"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 5:40 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉H341(D631): Alrededores de calles Ag"
  }
 }

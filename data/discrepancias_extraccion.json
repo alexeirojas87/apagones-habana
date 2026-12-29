@@ -1,22 +1,4 @@
 {
- "127553": {
-  "fecha": "2026-12-22T04:25:19+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1218"
-  ],
-  "solo_regex": [],
-  "extracto": "🚨📣Informamos a la población que a partir de las 12:20 AM se afectó el servicio eléctrico por déficit de generación en el siguiente circuito: 👉A1219(A1218): Aven"
- },
- "127552": {
-  "fecha": "2026-12-22T04:20:54+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "A1380"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 12:20 AM se afectan 161 MW distribuidos en 69 circuitos de distribución. A continuación, "
- },
  "127556": {
   "fecha": "2026-12-22T04:32:34+00:00",
   "tipo_llm": "afectacion",

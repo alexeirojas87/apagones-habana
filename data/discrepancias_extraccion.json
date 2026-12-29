@@ -1479,5 +1479,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimientos en las líneas pertenecientes al circuito H446 a partir de las 10:40 PM✅"
+ },
+ "129923": {
+  "fecha": "2026-12-29T03:44:32+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "PG980"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimientos en las líneas pertenecientes al circuito PG980 a partir de las 11:44 PM✅"
  }
 }

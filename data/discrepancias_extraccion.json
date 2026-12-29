@@ -1470,5 +1470,14 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito por posible avería pertenecientes al circuito L323 a partir de las 9:06PM✅"
+ },
+ "129914": {
+  "fecha": "2026-12-29T02:41:44+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "H446"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimientos en las líneas pertenecientes al circuito H446 a partir de las 10:40 PM✅"
  }
 }

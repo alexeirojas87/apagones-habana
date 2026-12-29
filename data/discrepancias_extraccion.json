@@ -1356,5 +1356,25 @@
   ],
   "solo_regex": [],
   "extracto": "✅Se le informa a los clientes del municipio Playa pertenecientes al circuito L317, que se encontraba transferida su carga temporalmente al circuito L322, ya se "
+ },
+ "130014": {
+  "fecha": "2026-12-29T20:55:46+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "L316"
+  ],
+  "solo_regex": [],
+  "extracto": "🚨📣Informamos a la población que a partir de las 04:55 PM se afecta el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉2076: Calle 81 "
+ },
+ "130000": {
+  "fecha": "2026-12-29T20:45:22+00:00",
+  "tipo_llm": "afectacion",
+  "solo_llm": [
+   "OP408"
+  ],
+  "solo_regex": [
+   "H341"
+  ],
+  "extracto": "🚨📣Informamos a la población que a partir de las 4:45 PM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉H341(D631): Alre"
  }
 }

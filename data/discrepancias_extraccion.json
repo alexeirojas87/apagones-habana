@@ -1,15 +1,4 @@
 {
- "128147": {
-  "fecha": "2026-12-23T10:29:49+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "✅📣Informamos a la población que a partir de las 6:29 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325/P327,P324: Alrededores de calle"
- },
  "128198": {
   "fecha": "2026-12-23T13:10:06+00:00",
   "tipo_llm": "afectacion",

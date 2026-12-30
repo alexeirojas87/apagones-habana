@@ -1,15 +1,4 @@
 {
- "128100": {
-  "fecha": "2026-12-23T06:36:33+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "🚨📣Informamos a la población que a partir de las 2:35 AM se afectó el servicio eléctrico por déficit de generación en los siguientes circuitos: 👉P325/P327/P324: "
- },
  "128114": {
   "fecha": "2026-12-23T07:06:55+00:00",
   "tipo_llm": "afectacion",

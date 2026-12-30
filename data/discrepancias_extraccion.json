@@ -10,18 +10,6 @@
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 6:29 AM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325/P327,P324: Alrededores de calle"
  },
- "128137": {
-  "fecha": "2026-12-23T10:01:03+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [
-   "D1050",
-   "D1055",
-   "MB910",
-   "MB930"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 06:00 AM se afectan 112 MW distribuidos en 47 circuitos de distribución. A continuación, "
- },
  "128198": {
   "fecha": "2026-12-23T13:10:06+00:00",
   "tipo_llm": "afectacion",

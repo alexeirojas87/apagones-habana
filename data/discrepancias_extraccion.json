@@ -1,22 +1,4 @@
 {
- "128114": {
-  "fecha": "2026-12-23T07:06:55+00:00",
-  "tipo_llm": "afectacion",
-  "solo_llm": [],
-  "solo_regex": [
-   "D634"
-  ],
-  "extracto": "📉📣Informamos a los clientes de los municipios Diez de Octubre y Arroyo Naranjo pertenecientes a la SUBESTACIÓN APOLO, que en el proceso de rotación se encuentra"
- },
- "128115": {
-  "fecha": "2026-12-23T07:07:02+00:00",
-  "tipo_llm": "deficit",
-  "solo_llm": [
-   "D1050"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔⚡️Actualización de afectaciones por déficit en la capital. Siendo las 03:06 AM se afectan 118 MW distribuidos en 46 circuitos de distribución. A continuación, "
- },
  "128147": {
   "fecha": "2026-12-23T10:29:49+00:00",
   "tipo_llm": "restablecimiento",

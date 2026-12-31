@@ -1,23 +1,4 @@
 {
- "128771": {
-  "fecha": "2026-12-24T19:10:40+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "SG312",
-   "SG314"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes a los circuitos SG312 y SG314 a partir de las 3:09 PM✅"
- },
- "128770": {
-  "fecha": "2026-12-24T19:10:02+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "PZ7"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por manipulaciones en las líneas pertenecientes al circuito PZ7 a partir de las 3:09PM✅"
- },
  "128781": {
   "fecha": "2026-12-24T19:59:11+00:00",
   "tipo_llm": "restablecimiento",

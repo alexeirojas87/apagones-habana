@@ -1246,5 +1246,16 @@
   ],
   "solo_regex": [],
   "extracto": "✅📣Informamos a la población que a partir de las 8:14 PM quedó restablecido el servicio eléctrico en los siguientes circuitos: 👉PZ1: Cuadrantes calle Línea hasta"
+ },
+ "130344": {
+  "fecha": "2026-12-31T02:24:37+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "P325"
+  ],
+  "solo_regex": [
+   "OP325"
+  ],
+  "extracto": "✅📣Informamos a la población que a partir de las 10:23 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325/P327,P324: Alrededores de call"
  }
 }

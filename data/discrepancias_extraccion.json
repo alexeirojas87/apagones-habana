@@ -723,5 +723,15 @@
    "OP325"
   ],
   "extracto": "✅📣Informamos a la población que a partir de las 10:23 PM quedó restablecido el servicio eléctrico en el siguiente circuito: 👉P325/P327,P324: Alrededores de call"
+ },
+ "130487": {
+  "fecha": "2027-01-01T13:53:42+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A980",
+   "H446"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico parcialmente a los clientes afectados por mantenimiento en las líneas pertenecientes a los circuitos A980 y H446 a partir de"
  }
 }

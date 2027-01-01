@@ -1,14 +1,4 @@
 {
- "128970": {
-  "fecha": "2026-12-25T12:47:17+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "2076",
-   "D1280"
-  ],
-  "solo_regex": [],
-  "extracto": "🔔📣Se le informa a los clientes del municipio Marianao pertenecientes al circuito D1280, que se ha transferido temporalmente la carga al circuito 2076 el siguien"
- },
  "129001": {
   "fecha": "2026-12-25T14:15:48+00:00",
   "tipo_llm": "averia",

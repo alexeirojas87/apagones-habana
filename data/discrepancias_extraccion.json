@@ -1,15 +1,4 @@
 {
- "129001": {
-  "fecha": "2026-12-25T14:15:48+00:00",
-  "tipo_llm": "averia",
-  "solo_llm": [
-   "P325"
-  ],
-  "solo_regex": [
-   "OP325"
-  ],
-  "extracto": "‼️Consumidores de los municipios Centro Habana, Cerro y Plaza, a partir de las 10:15 AM, por disparo del circuito se afecta el servicio eléctrico en el siguient"
- },
  "129028": {
   "fecha": "2026-12-25T15:17:53+00:00",
   "tipo_llm": "restablecimiento",
@@ -733,5 +722,16 @@
   ],
   "solo_regex": [],
   "extracto": "✅Restablecido el servicio eléctrico parcialmente a los clientes afectados por mantenimiento en las líneas pertenecientes a los circuitos A980 y H446 a partir de"
+ },
+ "130491": {
+  "fecha": "2027-01-01T14:03:52+00:00",
+  "tipo_llm": "restablecimiento",
+  "solo_llm": [
+   "A820",
+   "A960",
+   "D836"
+  ],
+  "solo_regex": [],
+  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes a los circuitos A820, D836 y A960 a partir de las 10"
  }
 }

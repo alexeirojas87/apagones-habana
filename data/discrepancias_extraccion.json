@@ -1,40 +1,4 @@
 {
- "128831": {
-  "fecha": "2026-12-25T01:26:45+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "D1372"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito D1372 a partir de las 9:25 PM✅"
- },
- "128830": {
-  "fecha": "2026-12-25T01:25:10+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1217"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito A1217 a partir de las 9:25PM✅"
- },
- "128829": {
-  "fecha": "2026-12-25T01:23:03+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "PG940"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Reparada la avería primaria y restablecido el servicio eléctrico a los clientes pertenecientes al circuito PG940 partir de las 9:22 PM✅"
- },
- "128823": {
-  "fecha": "2026-12-25T01:10:17+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "CPP20"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por mantenimiento en las líneas pertenecientes al circuito CPP20 a partir de las 8:40PM✅"
- },
  "128835": {
   "fecha": "2026-12-25T01:57:55+00:00",
   "tipo_llm": "restablecimiento",

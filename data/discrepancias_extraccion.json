@@ -1,13 +1,4 @@
 {
- "129028": {
-  "fecha": "2026-12-25T15:17:53+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "L322"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Se le informa a los clientes del municipio Playa pertenecientes al circuito L317, que se encontraba transferida su carga temporalmente al circuito L322, ya se "
- },
  "129047": {
   "fecha": "2026-12-25T15:50:32+00:00",
   "tipo_llm": "restablecimiento",

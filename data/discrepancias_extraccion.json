@@ -1,13 +1,4 @@
 {
- "128820": {
-  "fecha": "2026-12-25T00:42:17+00:00",
-  "tipo_llm": "restablecimiento",
-  "solo_llm": [
-   "A1223"
-  ],
-  "solo_regex": [],
-  "extracto": "✅Restablecido el servicio eléctrico a los clientes afectados por disparo del circuito pertenecientes al circuito A1223 a partir de las 8:41PM✅"
- },
  "128831": {
   "fecha": "2026-12-25T01:26:45+00:00",
   "tipo_llm": "restablecimiento",
